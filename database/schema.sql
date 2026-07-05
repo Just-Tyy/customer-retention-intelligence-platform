@@ -1,4 +1,4 @@
--- CUSTOMERS TABLE
+-- CUSTOMERS DIMENSION TABLE
 CREATE TABLE IF NOT EXISTS customers (
     customer_id TEXT PRIMARY KEY,
     gender TEXT,
@@ -9,19 +9,19 @@ CREATE TABLE IF NOT EXISTS customers (
     state TEXT
 );
 
--- CONTRACTS TABLE
+-- CONTRACTS INFORMATION TABLE
 CREATE TABLE IF NOT EXISTS contracts (
     customer_id TEXT,
-    tenure_months INTEGER,
-    contract_type TEXT,
+    tenure_in_months INTEGER,
+    contract TEXT,
     offer TEXT,
     number_of_referrals INTEGER,
 
     FOREIGN KEY(customer_id)
-    REFERENCES customers(customer_id)
+        REFERENCES customers(customer_id)
 );
 
--- SERVICES TABLE
+-- SERVICE SUBSCRIPTION TABLE
 CREATE TABLE IF NOT EXISTS services (
     customer_id TEXT,
     phone_service TEXT,
@@ -41,13 +41,13 @@ CREATE TABLE IF NOT EXISTS services (
     REFERENCES customers(customer_id)
 );
 
--- BILLING TABLE TABLE
+-- BILLING AND REVENUE TABLE
 CREATE TABLE IF NOT EXISTS billing (
     customer_id TEXT,
     monthly_charge REAL,
     total_charges REAL,
     total_refunds REAL,
-    total_revenue,
+    total_revenue REAL,
     payment_method TEXT,
     paperless_billing TEXT,
 
@@ -55,7 +55,7 @@ CREATE TABLE IF NOT EXISTS billing (
     REFERENCES customers(customer_id)
 );
 
--- CHURN TABLE
+-- CHURN OUTCOMES TABLE
 CREATE TABLE IF NOT EXISTS churn (
     customer_id TEXT,
     customer_status TEXT,

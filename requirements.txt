@@ -1,5 +1,37 @@
-numpy==2.4.6
-pandas==3.0.3
-python-dateutil==2.9.0.post0
-six==1.17.0
-tzdata==2026.2
+# ============================================
+# Customer Retention Intelligence Platform
+# Production Dependencies
+# ============================================
+
+# pip install -r requirements.txt
+# pip freeze > requirements-lock.txt -> generate version-pinned requirements.
+
+# Data Processing
+pandas
+numpy
+python-dateutil
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+scipy
+statsmodels
+
+# Gradient Boosting Models
+xgboost
+catboost
+lightgbm
+
+# Model Explainability
+shap
+
+# Model Persistence
+joblib
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# Logging
+loguru

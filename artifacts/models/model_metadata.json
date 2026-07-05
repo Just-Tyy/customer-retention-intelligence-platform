@@ -1,0 +1,29 @@
+{
+    "model_name": "catboost",
+    "metrics": {
+        "accuracy": 0.8041163946061036,
+        "precision": 0.6580645161290323,
+        "recall": 0.5454545454545454,
+        "f1_score": 0.5964912280701754,
+        "roc_auc": 0.8622762148337596
+    },
+    "best_parameters": {
+        "learning_rate": 0.1,
+        "iterations": 100,
+        "depth": 6
+    },
+    "cv_score": 0.8616102406401687,
+    "feature_names": [
+        "tenure_in_months",
+        "monthly_charge",
+        "total_revenue",
+        "contract_Month-to-Month",
+        "contract_One Year",
+        "contract_Two Year",
+        "internet_service_No",
+        "internet_service_Yes",
+        "payment_method_Bank Withdrawal",
+        "payment_method_Credit Card",
+        "payment_method_Mailed Check"
+    ]
+}

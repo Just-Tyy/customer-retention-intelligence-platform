@@ -1,0 +1,101 @@
+customer_id,tenure_in_months,monthly_charge,total_revenue,contract,internet_service,payment_method
+8345-MVDYC,45,81.65,5301.25,Two Year,Yes,Bank Withdrawal
+7695-PKLCZ,68,20.5,4716.78,Two Year,No,Credit Card
+4135-FRWKJ,55,76.25,6055.9,One Year,Yes,Bank Withdrawal
+3746-EUBYR,1,74.6,119.32999999999998,Month-to-Month,Yes,Bank Withdrawal
+1077-HUUJM,7,71.05,682.15,Month-to-Month,Yes,Bank Withdrawal
+5897-ZYEKH,67,105.6,7910.12,One Year,Yes,Bank Withdrawal
+4302-ZYFEL,69,20.55,3227.46,One Year,No,Credit Card
+4390-KYULV,3,20.55,163.98,Month-to-Month,No,Credit Card
+6916-HIJSE,65,84.85,8172.299999999999,Two Year,Yes,Bank Withdrawal
+3138-BKYAV,6,85.35,561.27,Month-to-Month,Yes,Bank Withdrawal
+5299-SJCZT,3,101.55,363.93,Month-to-Month,Yes,Bank Withdrawal
+1971-DTCZB,72,90.95,9538.68,Two Year,Yes,Bank Withdrawal
+8250-ZNGGW,5,59.9,527.8000000000001,Two Year,Yes,Credit Card
+1769-GRUIK,18,71.1,1447.43,Month-to-Month,Yes,Bank Withdrawal
+9862-KJTYK,19,25.35,566.1,Month-to-Month,Yes,Credit Card
+5666-MBJPT,65,25.1,3052.95,Two Year,No,Bank Withdrawal
+6719-FGEDO,72,97.0,9897.08,Two Year,Yes,Bank Withdrawal
+4194-WHFCB,59,96.65,8416.93,Month-to-Month,Yes,Bank Withdrawal
+8414-MYSHR,5,91.4,472.7,Month-to-Month,Yes,Bank Withdrawal
+2143-LJULT,67,25.25,4100.93,Two Year,No,Credit Card
+5375-XLDOF,69,114.35,10295.73,Two Year,Yes,Bank Withdrawal
+0107-YHINA,1,99.75,140.46,Month-to-Month,Yes,Bank Withdrawal
+3283-WCWXT,6,25.4,343.68,Two Year,No,Mailed Check
+6778-YSNIH,2,59.0,168.19,Month-to-Month,Yes,Bank Withdrawal
+9402-ROUMJ,67,100.25,6892.68,One Year,Yes,Bank Withdrawal
+5202-IVJNU,39,30.1,1281.3,Month-to-Month,Yes,Credit Card
+3190-XFANI,49,100.6,5999.179999999999,One Year,Yes,Bank Withdrawal
+4056-QHXHZ,72,107.45,7771.82,Two Year,Yes,Credit Card
+3404-JNXAX,51,80.75,5624.459999999999,Month-to-Month,Yes,Bank Withdrawal
+7065-YUNRY,1,45.3,85.24,Month-to-Month,Yes,Mailed Check
+0613-WUXUM,70,19.2,4105.5,Two Year,No,Credit Card
+0278-YXOOG,5,21.05,285.15,Month-to-Month,No,Credit Card
+8780-RSYYU,25,19.2,682.1,Month-to-Month,No,Credit Card
+8930-XOTDP,18,55.95,1415.26,Month-to-Month,Yes,Credit Card
+4680-KUTAJ,11,55.6,596.5099999999999,Two Year,Yes,Bank Withdrawal
+6917-YACBP,59,89.75,7005.53,Two Year,Yes,Bank Withdrawal
+3451-VAWLI,35,19.7,1269.75,Two Year,No,Credit Card
+0480-BIXDE,19,96.8,1945.97,Month-to-Month,Yes,Bank Withdrawal
+0253-ZTEOB,48,79.65,4299.42,Two Year,Yes,Bank Withdrawal
+7619-ODSGN,24,54.75,1752.63,Month-to-Month,Yes,Bank Withdrawal
+7587-AOVVU,27,100.75,3173.44,Month-to-Month,Yes,Bank Withdrawal
+6818-WOBHJ,68,89.6,7768.44,Month-to-Month,Yes,Bank Withdrawal
+4980-URKXC,36,20.85,1174.01,One Year,No,Bank Withdrawal
+7797-EJMDP,8,66.05,842.8199999999999,Month-to-Month,Yes,Bank Withdrawal
+2314-TNDJQ,72,55.65,3880.05,Two Year,Yes,Credit Card
+1684-FLBGS,23,69.5,2267.48,Month-to-Month,Yes,Credit Card
+0691-IFBQW,46,110.0,4983.820000000001,One Year,Yes,Bank Withdrawal
+8010-EZLOU,15,80.2,1398.45,Month-to-Month,Yes,Bank Withdrawal
+1094-BKOSX,45,51.0,2264.5,One Year,Yes,Bank Withdrawal
+1525-LNLOJ,66,63.3,6263.719999999999,Two Year,Yes,Bank Withdrawal
+1596-BBVTG,35,75.35,3512.4500000000003,Month-to-Month,Yes,Credit Card
+3500-RMZLT,15,96.3,1863.4,Month-to-Month,Yes,Credit Card
+4023-RTIQM,31,50.4,1580.1,One Year,Yes,Credit Card
+8679-LZBMD,44,90.65,5019.15,One Year,Yes,Bank Withdrawal
+7401-JIXNM,54,91.3,6566.64,Two Year,Yes,Credit Card
+7020-OZKXZ,9,75.5,862.04,Two Year,Yes,Credit Card
+7351-MHQVU,6,50.95,307.6,Month-to-Month,Yes,Credit Card
+2604-IJPDU,20,96.55,2473.05,Month-to-Month,Yes,Bank Withdrawal
+4213-HKBJO,33,25.7,2030.6,Two Year,No,Credit Card
+5760-IFJOZ,3,107.95,456.1,Month-to-Month,Yes,Mailed Check
+5378-IKEEG,1,35.75,35.75,Month-to-Month,Yes,Bank Withdrawal
+5312-IRCFR,64,92.85,8378.83,One Year,Yes,Bank Withdrawal
+0455-XFASS,3,69.55,171.40999999999997,Month-to-Month,Yes,Bank Withdrawal
+9700-ISPUP,10,65.5,875.8,Month-to-Month,Yes,Bank Withdrawal
+6181-AXXYF,72,24.75,5292.78,Two Year,No,Credit Card
+3091-FYHKI,1,35.45,35.45,Month-to-Month,Yes,Bank Withdrawal
+6937-GCDGQ,19,48.95,1178.85,One Year,Yes,Bank Withdrawal
+8904-OPDCK,54,24.95,1364.75,Month-to-Month,Yes,Bank Withdrawal
+1092-WPIVQ,18,25.1,1125.96,Two Year,No,Credit Card
+1409-PHXTF,54,110.45,7835.99,Two Year,Yes,Bank Withdrawal
+3063-QFSZL,1,55.4,68.41,Month-to-Month,Yes,Bank Withdrawal
+4819-HJPIW,18,25.15,476.8,Month-to-Month,Yes,Credit Card
+4104-PVRPS,24,53.6,1459.83,Month-to-Month,Yes,Mailed Check
+9631-XEYKE,3,50.4,226.47,Month-to-Month,Yes,Bank Withdrawal
+6599-CEBNN,34,73.95,2577.15,Month-to-Month,Yes,Credit Card
+4800-VHZKI,1,19.9,56.53,Month-to-Month,No,Credit Card
+9174-FKWZE,1,19.45,42.370000000000005,Month-to-Month,No,Bank Withdrawal
+3795-CAWEX,70,116.55,11006.2,Two Year,Yes,Credit Card
+7721-DVEKZ,1,19.65,43.32,Month-to-Month,No,Credit Card
+6762-QVYJO,58,59.75,3624.35,Two Year,Yes,Credit Card
+3623-FQBOX,21,19.95,1340.61,Month-to-Month,No,Credit Card
+0930-EHUZA,36,76.35,4221.67,One Year,Yes,Credit Card
+8219-VYBVI,39,25.0,2952.4,Two Year,No,Credit Card
+4121-AGSIN,58,24.5,3602.7800000000007,One Year,No,Credit Card
+2239-CGBUZ,51,60.5,5551.33,One Year,Yes,Bank Withdrawal
+2188-SXWVT,34,55.0,3352.9300000000003,One Year,Yes,Credit Card
+4480-QQRHC,8,74.05,617.59,Two Year,Yes,Bank Withdrawal
+8963-MQVYN,22,20.55,1437.19,Month-to-Month,No,Bank Withdrawal
+4584-LBNMK,45,24.7,3195.3,One Year,No,Credit Card
+6402-EJMWF,4,55.3,322.62,Month-to-Month,Yes,Credit Card
+1591-XWLGB,71,19.85,2686.71,Two Year,No,Credit Card
+6368-TZZDT,4,19.5,111.13,Two Year,No,Credit Card
+0274-JKUJR,7,58.85,465.7,Month-to-Month,Yes,Credit Card
+4785-FCIFB,61,24.4,2643.3900000000003,Two Year,No,Mailed Check
+4654-ULTTN,70,74.8,5895.4,Two Year,Yes,Credit Card
+6116-RFVHN,34,100.45,4614.51,Month-to-Month,Yes,Bank Withdrawal
+3106-ULWFW,8,85.2,838.68,Month-to-Month,Yes,Credit Card
+4439-JMPMT,5,85.75,432.39,Month-to-Month,Yes,Bank Withdrawal
+4607-CHPCA,25,90.4,3200.35,One Year,Yes,Bank Withdrawal
+5228-EXCET,13,80.85,1171.72,Month-to-Month,Yes,Bank Withdrawal

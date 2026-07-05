@@ -1,0 +1,33 @@
+# ============================================
+# Development Dependencies
+# ============================================
+
+# pip install -r requirements-dev.txt
+# pip freeze > requirements-dev-lock.txt -> generate version-pinned requirements.
+
+# Data Validation
+great-expectations
+pandera
+
+# Visualization
+matplotlib
+seaborn
+plotly
+tabulate
+
+# Dashboard
+streamlit
+
+# Notebook Environment
+jupyter
+ipykernel
+
+# Environment Variables
+python-dotenv
+
+# Code Formatting
+black
+flake8
+
+# Testing
+pytest

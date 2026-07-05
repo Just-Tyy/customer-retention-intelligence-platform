@@ -1,5 +1,36 @@
-venv/
+# Python
 __pycache__/
-*.__pycache__.ipynb_checkpoints/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
 .env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# CatBoost
+catboost_info/
+
+# Model artifacts
+artifacts/models/*.pkl
+artifacts/preprocessing/*.pkl
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Pytest
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
