@@ -7,9 +7,11 @@ This module:
 - Encodes categorical variables
 - Scales numerical variables
 - Saves preprocessing artifacts
+- Saves preprocessing metadata
 - Returns final ML-ready datasets
 """
 
+import json
 import joblib
 import pandas as pd
 
@@ -17,6 +19,7 @@ from config import (
     TRAIN_DATA_PATH,
     TEST_DATA_PATH,
     PREPROCESSING_DIR,
+    PREPROCESSING_METADATA_PATH,
     TARGET_COLUMN,
     IDENTIFIER_COLUMNS,
 )
@@ -34,6 +37,7 @@ class PreprocessorPipeline:
     """
     End-to-end preprocessing pipeline.
     """
+
     def __init__(self):
 
         self.encoder = FeatureEncoder()
@@ -46,13 +50,22 @@ class PreprocessorPipeline:
         """
         Split dataframe into features and target.
         """
-        # Remove identifier columns first
-        X = df.drop(
-            columns=IDENTIFIER_COLUMNS + [TARGET_COLUMN],
+
+        # Build list of columns to remove
+        columns_to_drop = [TARGET_COLUMN]
+
+        # Only drop identifier columns that actually exist
+        columns_to_drop.extend(
+            column
+            for column in IDENTIFIER_COLUMNS
+            if column in df.columns
         )
 
+        # Split features and target
+        X = df.drop(columns=columns_to_drop)
+
         y = df[TARGET_COLUMN]
-        
+
         y = (
             y.astype(str)
             .str.strip()
@@ -76,7 +89,7 @@ class PreprocessorPipeline:
         y = y.astype(int)
 
         return X, y
-    
+
     def _separate_columns(
         self,
         X: pd.DataFrame,
@@ -84,6 +97,7 @@ class PreprocessorPipeline:
         """
         Separate categorical and numerical columns.
         """
+
         categorical = X.select_dtypes(
             include="object",
         )
@@ -104,6 +118,7 @@ class PreprocessorPipeline:
         """
         Save preprocessing artifacts.
         """
+
         logger.info(
             "Saving preprocessing artifacts..."
         )
@@ -132,10 +147,53 @@ class PreprocessorPipeline:
             "Preprocessing artifacts saved."
         )
 
+    def _save_metadata(
+        self,
+        numerical_columns,
+        categorical_columns,
+        feature_order,
+    ):
+        """
+        Save preprocessing metadata.
+        """
+
+        logger.info(
+            "Saving preprocessing metadata..."
+        )
+
+        metadata = {
+            "numerical_columns": list(
+                numerical_columns
+            ),
+            "categorical_columns": list(
+                categorical_columns
+            ),
+            "feature_order": list(
+                feature_order
+            ),
+        }
+
+        with open(
+            PREPROCESSING_METADATA_PATH,
+            "w",
+            encoding="utf-8",
+        ) as file:
+
+            json.dump(
+                metadata,
+                file,
+                indent=4,
+            )
+
+        logger.info(
+            "Preprocessing metadata saved."
+        )
+
     def fit_transform(self):
         """
         Run preprocessing pipeline.
         """
+
         logger.info(
             "Loading training and test datasets..."
         )
@@ -225,6 +283,12 @@ class PreprocessorPipeline:
             X_test_processed,
             y_train,
             y_test,
+        )
+
+        self._save_metadata(
+            numerical_columns=X_train_num.columns,
+            categorical_columns=self.encoder.encoder.feature_names_in_,
+            feature_order=X_train_processed.columns,
         )
 
         logger.info(

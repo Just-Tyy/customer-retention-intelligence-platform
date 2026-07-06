@@ -13,6 +13,7 @@ from config import (
     ENCODER_PATH,
     SCALER_PATH,
     MODEL_METADATA_PATH,
+    PREPROCESSING_METADATA_PATH,
 )
 
 from src.utils.logger import (
@@ -26,13 +27,14 @@ class ModelLoader:
     """
     Load and store trained artifacts.
     """
+
     def __init__(self):
 
         self.model = None
         self.encoder = None
         self.scaler = None
         self.metadata = None
-
+        self.preprocessing_metadata = None
 
     def load(self):
         """
@@ -65,9 +67,20 @@ class ModelLoader:
                 file
             )
 
+        with open(
+            PREPROCESSING_METADATA_PATH,
+            "r",
+            encoding="utf-8",
+        ) as file:
+
+            self.preprocessing_metadata = json.load(
+                file
+            )
+
         logger.info(
             "Artifacts loaded successfully."
         )
+
 
 loader = ModelLoader()
 

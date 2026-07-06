@@ -18,9 +18,6 @@ logs/
 # CatBoost
 catboost_info/
 
-# Model artifacts
-artifacts/models/*.pkl
-artifacts/preprocessing/*.pkl
 
 # OS files
 .DS_Store
@@ -34,3 +31,14 @@ Thumbs.db
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated reports
+artifacts/plots/
+artifacts/reports/
+artifacts/predictions/
+
+# Training datasets
+artifacts/preprocessing/X_train.pkl
+artifacts/preprocessing/X_test.pkl
+artifacts/preprocessing/y_train.pkl
+artifacts/preprocessing/y_test.pkl

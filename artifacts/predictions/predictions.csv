@@ -13,7 +13,7 @@ customer_id,tenure_in_months,monthly_charge,total_revenue,contract,internet_serv
 1971-DTCZB,72,90.95,9538.68,Two Year,Yes,Bank Withdrawal,0,0.029930866234741834
 8250-ZNGGW,5,59.9,527.8000000000001,Two Year,Yes,Credit Card,0,0.023079921426913744
 1769-GRUIK,18,71.1,1447.43,Month-to-Month,Yes,Bank Withdrawal,0,0.41311243306090767
-9862-KJTYK,19,25.35,566.1,Month-to-Month,Yes,Credit Card,0,0.18164999193276316
+9862-KJTYK,19,25.35,566.1,Month-to-Month,Yes,Credit Card,0,0.18164999193276313
 5666-MBJPT,65,25.1,3052.95,Two Year,No,Bank Withdrawal,0,0.01610443737420053
 6719-FGEDO,72,97.0,9897.08,Two Year,Yes,Bank Withdrawal,0,0.04099653269017281
 4194-WHFCB,59,96.65,8416.93,Month-to-Month,Yes,Bank Withdrawal,0,0.43683728551317125
@@ -67,10 +67,10 @@ customer_id,tenure_in_months,monthly_charge,total_revenue,contract,internet_serv
 3091-FYHKI,1,35.45,35.45,Month-to-Month,Yes,Bank Withdrawal,1,0.742735560229393
 6937-GCDGQ,19,48.95,1178.85,One Year,Yes,Bank Withdrawal,0,0.09694365019927599
 8904-OPDCK,54,24.95,1364.75,Month-to-Month,Yes,Bank Withdrawal,0,0.16519477853777068
-1092-WPIVQ,18,25.1,1125.96,Two Year,No,Credit Card,0,0.01126486555200622
+1092-WPIVQ,18,25.1,1125.96,Two Year,No,Credit Card,0,0.011264865552006221
 1409-PHXTF,54,110.45,7835.99,Two Year,Yes,Bank Withdrawal,0,0.13007654310437686
 3063-QFSZL,1,55.4,68.41,Month-to-Month,Yes,Bank Withdrawal,1,0.6888421869409287
-4819-HJPIW,18,25.15,476.8,Month-to-Month,Yes,Credit Card,0,0.18164999193276316
+4819-HJPIW,18,25.15,476.8,Month-to-Month,Yes,Credit Card,0,0.18164999193276313
 4104-PVRPS,24,53.6,1459.83,Month-to-Month,Yes,Mailed Check,0,0.30281165946359
 9631-XEYKE,3,50.4,226.47,Month-to-Month,Yes,Bank Withdrawal,1,0.5343392859793974
 6599-CEBNN,34,73.95,2577.15,Month-to-Month,Yes,Credit Card,0,0.29123536356616136

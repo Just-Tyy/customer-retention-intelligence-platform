@@ -197,6 +197,7 @@ TEST_SIZE = 0.20
 TARGET_COLUMN = "churn_label"
 IDENTIFIER_COLUMNS = [
     "customer_id",
+    "account_id",
 ]
 
 
@@ -206,3 +207,23 @@ TOP_FEATURES = 15
 
 # PREDICTION SETTINGS
 SAMPLE_INPUT_SIZE = 100
+
+
+# API CONFIGURATION
+PROJECT_NAME = "Customer Retention Intelligence Platform"
+
+PROJECT_DESCRIPTION = (
+    """
+    Production-ready Machine Learning API for predicting customer churn.
+
+    Features:
+
+    - Customer churn prediction
+    - Probability estimation
+    - Business risk classification
+    - Actionable retention recommendations
+    """
+)
+PROJECT_VERSION = "1.0.0"
+MODEL_NAME = "CatBoost"
+MODEL_VERSION = "1.0.0"

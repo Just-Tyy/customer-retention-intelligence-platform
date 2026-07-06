@@ -20,24 +20,21 @@ def build_ml_dataset(df: pd.DataFrame) -> pd.DataFrame:
     """
     Build the machine-learning dataset.
 
-    This dataset is created from the feature dataset
-    extracted from the database.
+    Keep every predictive feature while removing
+    identifier columns only.
     """
     logger.info(
         "Building ML dataset..."
     )
-    ml_df = df[
-        [
-            "customer_id",
-            "tenure_in_months",
-            "monthly_charge",
-            "total_revenue",
-            "contract",
-            "internet_service",
-            "payment_method",
-            "churn_label",
-        ]
-    ].copy()
+
+    ml_df = df.copy()
+
+    # Remove identifier columns
+    ml_df.drop(
+        columns=["customer_id"],
+        inplace=True,
+        errors="ignore",
+    )
 
     logger.info(
         "Selected %s features.",

@@ -1,1410 +1,1410 @@
-customer_id,tenure_in_months,monthly_charge,total_revenue,contract,internet_service,payment_method,churn_label
-0668-OGMHD,21,28.5,629.35,Month-to-Month,Yes,Bank Withdrawal,No
-3292-PBZEJ,11,111.4,1251.98,Two Year,Yes,Bank Withdrawal,No
-3223-DWFIO,4,69.35,382.09,Two Year,Yes,Bank Withdrawal,No
-6377-KSLXC,5,19.95,227.85,Month-to-Month,No,Credit Card,No
-5360-XGYAZ,72,65.65,4724.5,Two Year,Yes,Bank Withdrawal,No
-8146-QQKZH,71,81.85,6366.73,Two Year,Yes,Bank Withdrawal,No
-5146-YYFRZ,67,19.95,2338.19,Two Year,No,Bank Withdrawal,No
-4312-GVYNH,70,49.85,3370.2,Two Year,Yes,Bank Withdrawal,No
-8404-FYDIB,26,86.65,3505.37,Month-to-Month,Yes,Credit Card,No
-2369-UAPKZ,5,104.1,736.3499999999999,Month-to-Month,Yes,Mailed Check,Yes
-2995-YWTCD,19,24.9,1067.72,Two Year,No,Bank Withdrawal,No
-1927-QEWMY,72,20.5,4663.77,Two Year,No,Credit Card,No
-1027-LKKQQ,72,80.45,6819.97,Two Year,Yes,Bank Withdrawal,No
-4763-PGDPO,4,70.4,515.48,Month-to-Month,Yes,Bank Withdrawal,Yes
-7531-GQHME,12,20.05,732.97,Month-to-Month,No,Credit Card,No
-0743-HNPFG,51,69.75,4477.95,One Year,Yes,Credit Card,No
-8717-VCTXJ,42,19.55,2860.46,One Year,No,Credit Card,No
-3082-VQXNH,3,29.8,94.4,Month-to-Month,Yes,Credit Card,No
-9281-CEDRU,68,64.1,4893.29,Two Year,Yes,Bank Withdrawal,No
-7629-WFGLW,56,95.65,6096.84,One Year,Yes,Bank Withdrawal,No
-9172-ANCRX,10,98.7,1346.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-1852-QSWCD,64,24.8,3770.85,Two Year,No,Credit Card,No
-2360-RDGRO,65,104.25,9490.95,Month-to-Month,Yes,Bank Withdrawal,No
-7219-TLZHO,4,20.85,222.46,Month-to-Month,No,Credit Card,No
-7663-YJHSN,72,103.95,10814.34,Two Year,Yes,Bank Withdrawal,No
-5701-YVSVF,11,82.9,1200.6999999999998,One Year,Yes,Bank Withdrawal,No
-0952-KMEEH,13,98.15,1313.93,Month-to-Month,Yes,Mailed Check,Yes
-8519-QJGJD,14,75.35,1288.31,Month-to-Month,Yes,Bank Withdrawal,Yes
-8617-ENBDS,3,73.6,324.52,Month-to-Month,Yes,Credit Card,No
-7619-ODSGN,24,54.75,1752.63,Month-to-Month,Yes,Bank Withdrawal,Yes
-2683-JXWQQ,61,33.6,2227.2,Month-to-Month,Yes,Bank Withdrawal,No
-9917-KWRBE,41,78.35,3983.64,One Year,Yes,Credit Card,No
-6203-HBZPA,52,63.9,3334.95,Two Year,Yes,Credit Card,No
-5133-VRSAB,8,29.35,226.45,Month-to-Month,Yes,Credit Card,No
-0495-ZBNGW,5,79.9,397.25,Month-to-Month,Yes,Bank Withdrawal,Yes
-5197-LQXXH,71,83.3,6809.17,Two Year,Yes,Credit Card,No
-1273-MTETI,4,88.85,423.89,Month-to-Month,Yes,Bank Withdrawal,Yes
-5306-BVTKJ,48,55.8,4489.599999999999,One Year,Yes,Credit Card,No
-9360-AHGNL,43,109.55,5206.5,One Year,Yes,Credit Card,Yes
-3426-NIYYL,15,51.55,832.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-6917-IAYHD,1,33.6,83.6,Month-to-Month,Yes,Credit Card,No
-3638-DIMPH,13,43.8,976.02,One Year,Yes,Bank Withdrawal,No
-7672-VFMXZ,57,55.7,4019.37,Month-to-Month,Yes,Bank Withdrawal,No
-2239-CGBUZ,51,60.5,5551.33,One Year,Yes,Bank Withdrawal,No
-5312-IRCFR,64,92.85,8378.83,One Year,Yes,Bank Withdrawal,No
-1196-AMORA,7,73.6,786.49,Month-to-Month,Yes,Bank Withdrawal,Yes
-5074-FBGHB,64,104.65,8550.6,One Year,Yes,Credit Card,No
-8707-RMEZH,69,87.3,8439.5,One Year,Yes,Credit Card,No
-4770-QAZXN,13,19.45,834.0,Month-to-Month,No,Credit Card,No
-0691-IFBQW,46,110.0,4983.820000000001,One Year,Yes,Bank Withdrawal,Yes
-1534-OULXE,61,49.7,5575.25,One Year,Yes,Bank Withdrawal,No
-3138-BKYAV,6,85.35,561.27,Month-to-Month,Yes,Bank Withdrawal,Yes
-8739-QOTTN,2,20.35,52.69,Month-to-Month,No,Credit Card,No
-5780-INQIK,8,49.4,575.45,Month-to-Month,Yes,Bank Withdrawal,No
-3258-ZKPAI,72,116.6,9843.63,Two Year,Yes,Bank Withdrawal,No
-8808-ELEHO,8,81.25,626.11,Month-to-Month,Yes,Bank Withdrawal,Yes
-8461-EFQYM,38,24.25,2633.63,One Year,No,Bank Withdrawal,No
-7976-CICYS,4,20.7,191.91,Month-to-Month,No,Credit Card,No
-7964-ZRKKG,67,88.4,8317.5,One Year,Yes,Bank Withdrawal,No
-3566-HJGPK,1,45.55,61.89,Month-to-Month,Yes,Mailed Check,No
-6997-UVGOX,71,85.45,7650.83,Two Year,Yes,Bank Withdrawal,No
-6927-WTFIV,20,71.3,1503.4,Month-to-Month,Yes,Credit Card,Yes
-1325-USMEC,70,99.35,10304.5,Two Year,Yes,Credit Card,No
-0219-QAERP,30,19.8,870.95,One Year,No,Credit Card,No
-4640-UHDOS,13,55.95,982.0,Month-to-Month,Yes,Bank Withdrawal,Yes
-4607-CHPCA,25,90.4,3200.35,One Year,Yes,Bank Withdrawal,Yes
-9947-OTFQU,15,74.4,1510.9499999999998,Month-to-Month,Yes,Bank Withdrawal,Yes
-4390-KYULV,3,20.55,163.98,Month-to-Month,No,Credit Card,Yes
-8290-YWKHZ,32,93.2,3992.8,Month-to-Month,Yes,Bank Withdrawal,Yes
-7240-FQLHE,18,99.75,2291.11,Month-to-Month,Yes,Bank Withdrawal,Yes
-6778-YSNIH,2,59.0,168.19,Month-to-Month,Yes,Bank Withdrawal,No
-6362-QHAFM,42,108.3,6369.049999999999,One Year,Yes,Bank Withdrawal,No
-0404-SWRVG,3,74.4,264.61,Month-to-Month,Yes,Bank Withdrawal,Yes
-5913-INRQV,34,90.15,4029.46,One Year,Yes,Credit Card,No
-5298-GSTLM,60,101.4,9111.8,One Year,Yes,Bank Withdrawal,No
-2516-XSJKX,41,78.45,4450.34,Two Year,Yes,Bank Withdrawal,No
-7401-JIXNM,54,91.3,6566.64,Two Year,Yes,Credit Card,No
-2108-YKQTY,4,50.7,190.54,Month-to-Month,Yes,Credit Card,Yes
-4680-KUTAJ,11,55.6,596.5099999999999,Two Year,Yes,Bank Withdrawal,No
-6480-YAGIY,45,112.2,6324.25,One Year,Yes,Credit Card,No
-4672-FOTSD,12,67.25,1381.9,Month-to-Month,Yes,Bank Withdrawal,No
-1480-IVEVR,35,81.6,2960.85,One Year,Yes,Bank Withdrawal,No
-2260-USTRB,2,70.2,135.05,Month-to-Month,Yes,Bank Withdrawal,Yes
-0822-GAVAP,2,34.7,62.25,Month-to-Month,Yes,Bank Withdrawal,Yes
-6807-SIWJI,38,104.85,4052.17,One Year,Yes,Bank Withdrawal,No
-5499-ECUTN,47,66.05,3369.77,One Year,Yes,Credit Card,No
-8979-CAMGB,64,102.1,7332.58,One Year,Yes,Bank Withdrawal,No
-4415-IJZTP,1,74.5,88.11,Month-to-Month,Yes,Bank Withdrawal,Yes
-6240-EURKS,18,35.0,623.0,Month-to-Month,Yes,Bank Withdrawal,Yes
-9242-TKFSV,72,65.1,4754.3,Two Year,Yes,Credit Card,No
-5385-SUIRI,52,104.2,7523.55,Month-to-Month,Yes,Bank Withdrawal,Yes
-2178-PMGCJ,22,69.7,1837.34,Month-to-Month,Yes,Credit Card,No
-3278-FSIXX,2,45.25,153.2,Month-to-Month,Yes,Credit Card,No
-2860-RANUS,20,85.8,2313.3,Month-to-Month,Yes,Credit Card,Yes
-3259-FDWOY,71,106.0,11084.84,Two Year,Yes,Bank Withdrawal,Yes
-6734-FQAJX,67,105.05,9465.11,Two Year,Yes,Bank Withdrawal,No
-9251-AWQGT,48,20.0,1404.86,Two Year,No,Credit Card,No
-9860-LISIZ,34,20.35,1922.7,Month-to-Month,No,Credit Card,No
-1934-SJVJK,1,20.15,60.66,Month-to-Month,No,Credit Card,Yes
-7318-EIVKO,8,59.25,822.2,Month-to-Month,Yes,Bank Withdrawal,No
-3376-BMGFE,4,70.9,398.26,Month-to-Month,Yes,Bank Withdrawal,Yes
-3106-ULWFW,8,85.2,838.68,Month-to-Month,Yes,Credit Card,Yes
-0323-XWWTN,3,26.4,222.86,Two Year,No,Credit Card,No
-2372-HWUHI,2,44.35,174.93,Month-to-Month,Yes,Bank Withdrawal,Yes
-1432-FPAXX,29,30.6,856.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-9430-NKQLY,72,25.1,3754.95,Two Year,No,Credit Card,No
-8091-TTVAX,58,100.35,6011.120000000001,One Year,Yes,Credit Card,No
-1728-BQDMA,2,44.45,120.1,Month-to-Month,Yes,Bank Withdrawal,No
-8999-EXMNO,19,20.15,989.88,Two Year,No,Credit Card,No
-5174-ITUMV,67,105.4,9601.11,One Year,Yes,Bank Withdrawal,No
-1575-KRZZE,4,55.2,250.61,Month-to-Month,Yes,Bank Withdrawal,No
-5696-JVVQY,48,70.1,3482.0,Two Year,Yes,Credit Card,No
-4616-ULAOA,65,110.8,10184.55,Two Year,Yes,Credit Card,No
-8734-FNWVH,31,59.7,2776.27,Month-to-Month,Yes,Bank Withdrawal,No
-0306-JAELE,5,96.1,608.8499999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-6692-YQHXC,16,69.95,1644.38,Month-to-Month,Yes,Credit Card,No
-4759-TRPLW,1,70.4,100.03,Month-to-Month,Yes,Bank Withdrawal,Yes
-1760-CAZHT,25,20.8,515.14,Month-to-Month,No,Credit Card,No
-2346-DJQTB,35,24.15,852.5,Month-to-Month,Yes,Bank Withdrawal,No
-2405-LBMUW,61,50.7,3108.75,One Year,Yes,Bank Withdrawal,No
-3148-AOIQT,69,24.95,4831.629999999999,Two Year,No,Credit Card,No
-2609-IAICY,1,77.15,114.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-3307-TLCUD,17,34.4,592.75,Month-to-Month,Yes,Mailed Check,No
-2277-DJJDL,60,99.0,6791.9,Two Year,Yes,Bank Withdrawal,No
-7450-NWRTR,12,99.45,1462.8300000000002,Month-to-Month,Yes,Bank Withdrawal,Yes
-8815-LMFLX,25,25.4,1035.85,Month-to-Month,No,Bank Withdrawal,No
-2842-JTCCU,2,46.05,149.73,Month-to-Month,Yes,Bank Withdrawal,Yes
-7402-PWYJJ,53,91.15,7248.04,One Year,Yes,Bank Withdrawal,No
-5143-WMWOG,1,19.95,37.56,Month-to-Month,No,Bank Withdrawal,Yes
-5995-LFTLE,58,25.3,4303.59,Two Year,No,Credit Card,No
-8943-URTMR,2,79.65,210.78,Month-to-Month,Yes,Mailed Check,Yes
-7083-YNSKY,15,25.4,1087.2,Month-to-Month,No,Credit Card,Yes
-1038-RQOST,19,20.6,504.25,Month-to-Month,No,Credit Card,No
-0454-OKRCT,33,80.6,3801.15,Two Year,Yes,Bank Withdrawal,No
-7241-AJHFS,32,87.65,3066.9300000000003,Month-to-Month,Yes,Bank Withdrawal,No
-8788-DOXSU,59,61.35,4217.8,One Year,Yes,Bank Withdrawal,No
-3262-EIDHV,72,84.7,7686.7,Two Year,Yes,Credit Card,No
-6856-RAURS,2,74.9,218.21,Month-to-Month,Yes,Credit Card,No
-6050-FFXES,69,105.35,8304.26,Two Year,Yes,Bank Withdrawal,No
-0565-IYCGT,69,78.6,7383.67,One Year,Yes,Credit Card,Yes
-1535-VTJOQ,24,25.15,1192.36,Two Year,No,Credit Card,No
-9938-PRCVK,41,19.7,1786.1999999999998,Two Year,No,Bank Withdrawal,No
-1135-HIORI,64,111.45,9786.63,One Year,Yes,Bank Withdrawal,No
-3441-CGZJH,43,60.4,2740.55,One Year,Yes,Credit Card,No
-5317-FLPJF,66,61.35,4323.4,Two Year,Yes,Bank Withdrawal,No
-3951-NJCVI,42,95.05,5820.68,One Year,Yes,Bank Withdrawal,No
-3966-HRMZA,3,75.05,331.73,One Year,Yes,Credit Card,No
-0193-ESZXP,58,105.5,7188.02,One Year,Yes,Credit Card,Yes
-2642-MAWLJ,36,20.25,2248.31,Two Year,No,Bank Withdrawal,No
-1767-TGTKO,8,45.45,452.47,Month-to-Month,Yes,Bank Withdrawal,No
-3855-ONCAR,4,78.9,430.46,Month-to-Month,Yes,Credit Card,No
-5846-QFDFI,33,88.6,3252.03,Month-to-Month,Yes,Credit Card,No
-8871-JLMHM,68,90.2,6529.53,Two Year,Yes,Credit Card,No
-4706-DGAHW,1,45.2,94.54,Two Year,Yes,Bank Withdrawal,No
-6956-SMUCM,3,99.0,397.57,Month-to-Month,Yes,Credit Card,Yes
-3452-SRFEG,49,74.6,4887.53,Month-to-Month,Yes,Bank Withdrawal,No
-6827-IEAUQ,27,66.15,2960.12,One Year,Yes,Credit Card,No
-0280-XJGEX,49,103.7,7208.47,Month-to-Month,Yes,Bank Withdrawal,Yes
-4210-QFJMF,4,79.15,464.89,Month-to-Month,Yes,Bank Withdrawal,Yes
-3506-LCJDC,1,19.95,27.98,Month-to-Month,No,Bank Withdrawal,Yes
-6919-ELBGL,72,114.95,9735.76,Two Year,Yes,Bank Withdrawal,No
-3088-LHEFH,11,79.0,1039.96,Month-to-Month,Yes,Bank Withdrawal,No
-5998-DZLYR,61,94.35,7206.66,Two Year,Yes,Bank Withdrawal,No
-2703-AMTUL,36,53.65,2227.35,One Year,Yes,Credit Card,No
-4636-JGAAI,34,88.85,3475.23,Month-to-Month,Yes,Credit Card,No
-5016-ETTFF,10,29.5,295.25,Month-to-Month,Yes,Credit Card,Yes
-9367-TCUYN,12,20.1,329.44,Month-to-Month,No,Credit Card,No
-4464-JCOLN,2,19.85,66.18,One Year,No,Mailed Check,Yes
-4853-OITSN,5,89.15,491.95,Month-to-Month,Yes,Bank Withdrawal,No
-5947-SGKCL,15,105.35,1622.1,Month-to-Month,Yes,Bank Withdrawal,No
-6522-YRBXD,35,94.55,4080.8,One Year,Yes,Bank Withdrawal,No
-3085-QUOZK,1,43.95,78.43,Month-to-Month,Yes,Credit Card,Yes
-2626-VEEWG,67,19.4,1651.36,Two Year,No,Credit Card,No
-3512-IZIKN,70,65.3,7746.65,Two Year,Yes,Credit Card,Yes
-0310-SUCIN,71,84.8,7683.360000000001,One Year,Yes,Bank Withdrawal,No
-0853-NWIFK,45,100.3,4530.3,One Year,Yes,Bank Withdrawal,No
-8042-RNLKO,66,25.45,3825.67,One Year,No,Bank Withdrawal,No
-3797-FKOGQ,11,86.2,987.44,Month-to-Month,Yes,Bank Withdrawal,No
-3724-UCSHY,6,19.55,342.14,Month-to-Month,No,Credit Card,No
-5804-JMYIO,39,19.75,1378.44,Two Year,No,Credit Card,No
-2207-NHRJK,1,50.8,52.08,Month-to-Month,Yes,Bank Withdrawal,Yes
-7140-ADSMJ,8,20.45,443.98,Month-to-Month,No,Credit Card,No
-5583-SXDAG,1,70.0,99.15,Month-to-Month,Yes,Bank Withdrawal,Yes
-0322-YINQP,1,48.55,59.9,Month-to-Month,Yes,Credit Card,Yes
-3378-AJRAO,44,24.85,2431.28,One Year,No,Bank Withdrawal,No
-9822-WMWVG,41,106.5,5787.099999999999,Month-to-Month,Yes,Bank Withdrawal,No
-0513-RBGPE,37,62.8,2428.28,Two Year,Yes,Credit Card,No
-9912-GVSEQ,26,93.85,2622.83,Month-to-Month,Yes,Bank Withdrawal,Yes
-1345-ZUKID,14,19.35,689.0799999999999,One Year,No,Mailed Check,No
-8639-NHQEI,72,95.9,7807.349999999999,Two Year,Yes,Bank Withdrawal,No
-4223-BKEOR,21,64.85,1985.28,One Year,Yes,Mailed Check,No
-9957-YODKZ,6,80.8,588.32,Two Year,Yes,Bank Withdrawal,No
-3746-EUBYR,1,74.6,119.32999999999998,Month-to-Month,Yes,Bank Withdrawal,Yes
-9261-WDCAF,3,54.65,289.69,Month-to-Month,Yes,Mailed Check,No
-4236-UJPWO,2,24.5,46.4,Month-to-Month,Yes,Bank Withdrawal,No
-5014-GSOUQ,13,19.95,487.14,Two Year,No,Credit Card,No
-9174-IHETN,50,70.35,5339.1,Two Year,Yes,Credit Card,No
-7982-VCELR,36,94.8,4242.43,Month-to-Month,Yes,Credit Card,No
-4104-PVRPS,24,53.6,1459.83,Month-to-Month,Yes,Mailed Check,No
-3027-YNWZU,64,25.0,2020.64,Two Year,No,Credit Card,No
-6351-SCJKT,3,41.35,107.25,Month-to-Month,Yes,Credit Card,No
-4702-HDRKD,67,49.35,3321.35,One Year,Yes,Bank Withdrawal,No
-5650-YLIBA,31,81.15,3944.1,Month-to-Month,Yes,Bank Withdrawal,No
-5249-QYHEX,40,24.8,2362.3,Two Year,No,Credit Card,No
-7963-SHNDT,52,39.1,2112.1,Two Year,Yes,Credit Card,No
-7216-KAOID,41,19.5,2418.9300000000003,One Year,No,Bank Withdrawal,No
-7013-PSXHK,40,80.75,4561.85,One Year,Yes,Credit Card,No
-4667-QONEA,60,74.85,7390.35,One Year,Yes,Credit Card,No
-4878-BUNFV,42,20.7,2173.69,Two Year,No,Mailed Check,No
-8107-RZLNV,72,106.3,8651.83,Two Year,Yes,Bank Withdrawal,No
-5569-OUICF,28,101.3,3272.24,Month-to-Month,Yes,Credit Card,Yes
-5960-MVTUK,3,29.75,96.85,Month-to-Month,Yes,Bank Withdrawal,No
-5196-SGOAK,1,75.7,84.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-2019-HDCZY,63,102.6,6468.11,Two Year,Yes,Bank Withdrawal,No
-0015-UOCOJ,7,48.2,414.06,Two Year,Yes,Bank Withdrawal,No
-7114-AEOZE,60,19.85,2995.3,Two Year,No,Bank Withdrawal,No
-1619-YWUBB,68,24.95,3426.42,Two Year,No,Credit Card,No
-6377-WHAOX,60,106.15,7010.05,Month-to-Month,Yes,Bank Withdrawal,No
-7395-IGJOS,17,81.5,1490.7,Month-to-Month,Yes,Bank Withdrawal,Yes
-5159-YFPKQ,2,75.8,209.37,Month-to-Month,Yes,Bank Withdrawal,Yes
-6701-YVNQG,72,88.7,9733.22,Two Year,Yes,Credit Card,No
-4195-NZGTA,1,25.25,25.25,Month-to-Month,Yes,Bank Withdrawal,No
-6483-OATDN,8,51.3,479.46,Month-to-Month,Yes,Credit Card,No
-2275-RBYQS,1,45.4,94.73,Month-to-Month,Yes,Credit Card,No
-7480-SPLEF,69,26.0,2596.95,Two Year,No,Bank Withdrawal,No
-2057-BOYKM,72,96.6,8849.98,Two Year,Yes,Bank Withdrawal,No
-6047-SUHPR,39,59.8,3022.05,One Year,Yes,Bank Withdrawal,No
-6504-VBLFL,55,58.6,3433.25,Two Year,Yes,Bank Withdrawal,No
-7005-CCBKV,6,84.4,688.1700000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-0531-ZZJWQ,55,74.0,6411.9,Two Year,Yes,Bank Withdrawal,No
-2150-OEGBV,27,20.1,1464.4,One Year,No,Bank Withdrawal,No
-5299-SJCZT,3,101.55,363.93,Month-to-Month,Yes,Bank Withdrawal,Yes
-6772-WFQRD,40,20.4,1878.75,One Year,No,Bank Withdrawal,No
-3795-CAWEX,70,116.55,11006.2,Two Year,Yes,Credit Card,No
-3177-LASXD,1,71.35,111.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-5057-LCOUI,39,50.75,2011.4,Month-to-Month,Yes,Bank Withdrawal,Yes
-9651-GTSAQ,53,106.1,7364.52,One Year,Yes,Bank Withdrawal,Yes
-0253-ZTEOB,48,79.65,4299.42,Two Year,Yes,Bank Withdrawal,No
-4627-MIHJH,69,110.25,9082.15,Two Year,Yes,Credit Card,No
-6937-GCDGQ,19,48.95,1178.85,One Year,Yes,Bank Withdrawal,No
-4208-UFFGW,2,44.95,138.39,Month-to-Month,Yes,Credit Card,Yes
-4391-RESHN,23,104.05,2844.54,Month-to-Month,Yes,Credit Card,Yes
-6258-NGCNG,7,23.5,182.87,Month-to-Month,No,Credit Card,No
-6481-ESCNL,29,100.55,3188.18,Month-to-Month,Yes,Bank Withdrawal,No
-4598-XLKNJ,25,98.5,2995.07,Month-to-Month,Yes,Bank Withdrawal,Yes
-3538-WZPHD,3,29.6,79.45,Month-to-Month,Yes,Bank Withdrawal,Yes
-7341-LXCAF,4,74.65,495.96,Month-to-Month,Yes,Bank Withdrawal,Yes
-8904-OPDCK,54,24.95,1364.75,Month-to-Month,Yes,Bank Withdrawal,No
-1459-QNFQT,70,59.5,4121.08,Two Year,Yes,Bank Withdrawal,No
-5840-NVDCG,16,68.25,1436.77,Two Year,Yes,Bank Withdrawal,No
-2592-HODOV,13,19.3,809.76,One Year,No,Credit Card,No
-5766-FTRTS,72,84.45,8557.42,Two Year,Yes,Credit Card,No
-2159-TURXX,5,20.05,206.35,Month-to-Month,No,Credit Card,No
-9577-WJVCQ,68,54.45,4048.15,Month-to-Month,Yes,Mailed Check,No
-7593-XFKDI,1,46.3,94.52,Month-to-Month,Yes,Credit Card,Yes
-9591-YVTEB,55,44.85,2479.05,Month-to-Month,Yes,Bank Withdrawal,No
-5334-AFQJB,72,25.1,1960.54,Two Year,No,Credit Card,No
-8208-EUMTE,16,54.85,916.15,Two Year,Yes,Credit Card,No
-8041-TMEID,63,108.5,9330.46,Two Year,Yes,Credit Card,No
-4121-AGSIN,58,24.5,3602.7800000000007,One Year,No,Credit Card,No
-5448-VWNAM,19,75.9,1527.98,Month-to-Month,Yes,Credit Card,No
-4302-ZYFEL,69,20.55,3227.46,One Year,No,Credit Card,No
-1091-SOZGA,56,99.8,7888.17,One Year,Yes,Credit Card,No
-6682-VCIXC,43,51.25,2151.6,One Year,Yes,Bank Withdrawal,No
-4039-HEUNW,36,96.5,4034.06,Month-to-Month,Yes,Bank Withdrawal,Yes
-6319-IEJWJ,20,90.2,2770.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-0643-OKLRP,47,80.35,5716.42,Month-to-Month,Yes,Bank Withdrawal,Yes
-1984-GPTEH,29,25.15,833.37,Month-to-Month,No,Bank Withdrawal,No
-5248-YGIJN,72,90.25,7155.69,Two Year,Yes,Credit Card,No
-8016-ZMGMO,66,70.85,7643.51,One Year,Yes,Bank Withdrawal,No
-9648-BCHKM,18,24.65,1257.77,Two Year,No,Credit Card,No
-5939-SXWHM,48,26.3,2240.09,Two Year,No,Bank Withdrawal,No
-5480-XTFFL,31,21.0,1001.5,Two Year,No,Credit Card,No
-8747-UDCOI,65,19.35,4482.849999999999,Two Year,No,Bank Withdrawal,No
-5574-NXZIU,63,109.2,7877.57,Two Year,Yes,Credit Card,No
-8219-VYBVI,39,25.0,2952.4,Two Year,No,Credit Card,No
-3276-HDUEG,1,75.05,107.91,Month-to-Month,Yes,Mailed Check,Yes
-3197-ARFOY,19,105.0,2178.3,One Year,Yes,Mailed Check,No
-3315-TOTBP,15,76.0,1803.75,Month-to-Month,Yes,Mailed Check,Yes
-0795-GMVQO,67,109.9,8882.11,One Year,Yes,Credit Card,No
-5067-DGXLL,2,20.25,68.46,Month-to-Month,No,Credit Card,No
-7113-HIPFI,66,65.85,5873.110000000001,Two Year,Yes,Credit Card,No
-1051-GEJLJ,2,19.5,81.89,Month-to-Month,No,Mailed Check,No
-5439-WIKXB,41,94.55,5796.31,Month-to-Month,Yes,Bank Withdrawal,No
-7088-FBAWU,17,74.55,1979.1,Month-to-Month,Yes,Credit Card,No
-3211-ILJTT,17,70.4,1446.61,Month-to-Month,Yes,Bank Withdrawal,Yes
-6849-OYAMU,19,100.0,2723.7000000000003,One Year,Yes,Bank Withdrawal,Yes
-5245-VDBUR,52,35.45,1958.95,One Year,Yes,Credit Card,No
-3034-ZBEQN,48,34.7,1604.5,One Year,Yes,Mailed Check,Yes
-7799-LGRDP,43,25.7,2285.99,Two Year,No,Credit Card,No
-6870-ZWMNX,70,76.1,7710.15,Two Year,Yes,Credit Card,No
-1830-GGFNM,65,94.55,7348.2,Two Year,Yes,Credit Card,No
-6010-DDPPW,70,25.15,2572.95,Two Year,No,Bank Withdrawal,No
-7184-LRUUR,22,65.25,1480.08,One Year,Yes,Bank Withdrawal,No
-6169-PPETC,35,20.5,2415.9,Two Year,No,Bank Withdrawal,No
-3585-YNADK,57,74.6,4746.86,One Year,Yes,Bank Withdrawal,No
-1334-PDUKM,68,86.45,6576.63,One Year,Yes,Credit Card,No
-0727-IWKVK,9,79.9,914.32,Month-to-Month,Yes,Bank Withdrawal,Yes
-1052-QJIBV,71,19.9,2852.09,Two Year,No,Credit Card,No
-9313-QOLTZ,26,20.9,1343.28,Month-to-Month,No,Credit Card,No
-5016-IBERQ,23,84.25,2374.95,Month-to-Month,Yes,Bank Withdrawal,No
-7892-POOKP,28,104.8,3182.9700000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
-4186-ZBUEW,36,70.7,3625.67,One Year,Yes,Credit Card,No
-4819-HJPIW,18,25.15,476.8,Month-to-Month,Yes,Credit Card,No
-8634-MPHTR,47,100.05,5292.64,Month-to-Month,Yes,Bank Withdrawal,Yes
-8622-ZLFKO,6,90.75,652.35,Month-to-Month,Yes,Bank Withdrawal,No
-2017-CCBLH,8,20.0,329.28,Two Year,No,Credit Card,No
-5760-WRAHC,22,69.75,2644.96,One Year,Yes,Mailed Check,No
-3845-FXCYS,2,19.65,46.8,Month-to-Month,No,Bank Withdrawal,No
-1971-DTCZB,72,90.95,9538.68,Two Year,Yes,Bank Withdrawal,No
-0455-ENTCR,66,85.25,8366.45,Two Year,Yes,Bank Withdrawal,No
-8564-LDKFL,40,106.0,5310.029999999999,One Year,Yes,Bank Withdrawal,No
-2316-ESMLS,12,33.15,444.75,One Year,Yes,Credit Card,No
-5686-CMAWK,17,86.75,2255.32,One Year,Yes,Bank Withdrawal,No
-5956-YHHRX,21,104.35,2924.96,Two Year,Yes,Bank Withdrawal,No
-5575-GNVDE,34,56.95,2470.56,One Year,Yes,Mailed Check,No
-7797-EJMDP,8,66.05,842.8199999999999,Month-to-Month,Yes,Bank Withdrawal,No
-9184-GALIL,38,20.45,889.93,Month-to-Month,No,Credit Card,No
-2718-GAXQD,4,46.0,350.12,Month-to-Month,Yes,Bank Withdrawal,Yes
-4369-HTUIF,6,85.15,680.0600000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-3887-PBQAO,45,25.9,2228.65,One Year,No,Credit Card,No
-8969-PRHFK,18,19.65,436.81,One Year,No,Credit Card,No
-4439-JMPMT,5,85.75,432.39,Month-to-Month,Yes,Bank Withdrawal,Yes
-4102-HLENU,67,65.65,5852.46,Two Year,Yes,Credit Card,No
-9975-GPKZU,46,19.75,1209.32,Two Year,No,Credit Card,No
-2273-QCKXA,1,49.05,74.82,Month-to-Month,Yes,Credit Card,No
-4958-GZWIY,7,48.7,376.16,Month-to-Month,Yes,Bank Withdrawal,Yes
-6087-YPWHO,72,68.15,6055.02,Two Year,Yes,Credit Card,No
-1333-PBMXB,54,24.75,2901.13,One Year,No,Bank Withdrawal,No
-9142-KZXOP,44,68.85,3033.75,Month-to-Month,Yes,Credit Card,No
-4176-FXYBO,54,109.55,8813.55,Month-to-Month,Yes,Bank Withdrawal,No
-2868-MZAGQ,1,79.25,99.23,Month-to-Month,Yes,Bank Withdrawal,Yes
-7779-ORAEL,45,75.15,3902.9,Two Year,Yes,Credit Card,No
-1685-VAYJF,11,45.2,1088.49,Month-to-Month,Yes,Credit Card,No
-7359-WWYJV,72,114.45,8827.929999999998,Two Year,Yes,Credit Card,No
-6296-DDOOR,19,58.2,1507.9,One Year,Yes,Bank Withdrawal,No
-1527-SXDPN,52,96.25,7532.93,Two Year,Yes,Bank Withdrawal,Yes
-7080-TNUWP,70,95.0,8782.0,One Year,Yes,Bank Withdrawal,No
-8319-QBEHW,26,39.95,1023.75,One Year,Yes,Bank Withdrawal,No
-4584-LBNMK,45,24.7,3195.3,One Year,No,Credit Card,No
-4195-PNGZS,69,24.45,4001.41,Two Year,No,Bank Withdrawal,No
-1041-RXHRA,41,70.25,4540.030000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-7989-VCQOH,18,83.25,1796.37,Month-to-Month,Yes,Bank Withdrawal,No
-6393-WRYZE,34,97.65,4680.77,Month-to-Month,Yes,Bank Withdrawal,Yes
-9490-DFPMD,42,84.65,3941.61,Month-to-Month,Yes,Bank Withdrawal,Yes
-9835-ZIITK,66,110.85,10717.17,One Year,Yes,Bank Withdrawal,Yes
-9871-ELEYA,34,67.65,3044.8,Two Year,Yes,Credit Card,No
-2180-DXNEG,12,96.0,1368.58,Month-to-Month,Yes,Bank Withdrawal,Yes
-6339-TBELP,71,86.4,6651.25,Two Year,Yes,Credit Card,No
-1569-TTNYJ,5,78.75,427.9,Month-to-Month,Yes,Bank Withdrawal,Yes
-8679-LZBMD,44,90.65,5019.15,One Year,Yes,Bank Withdrawal,No
-5228-EXCET,13,80.85,1171.72,Month-to-Month,Yes,Bank Withdrawal,Yes
-9978-HYCIN,47,84.95,6085.68,One Year,Yes,Bank Withdrawal,No
-8345-MVDYC,45,81.65,5301.25,Two Year,Yes,Bank Withdrawal,No
-8232-UTFOZ,69,19.95,1894.77,Two Year,No,Credit Card,No
-4821-SJHJV,32,89.6,4453.4800000000005,Month-to-Month,Yes,Bank Withdrawal,No
-5443-SCMKX,58,94.3,6994.639999999999,One Year,Yes,Bank Withdrawal,No
-3717-LNXKW,38,91.7,3962.03,Month-to-Month,Yes,Bank Withdrawal,No
-6578-KRMAW,32,93.4,4461.860000000001,Month-to-Month,Yes,Credit Card,No
-3871-IKPYH,1,69.1,85.28999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-2656-FMOKZ,15,74.45,1806.75,Month-to-Month,Yes,Mailed Check,Yes
-8100-PNJMH,68,88.85,8962.18,Two Year,Yes,Credit Card,No
-5736-YEJAX,69,79.45,7407.6,Two Year,Yes,Credit Card,No
-5348-CAGXB,12,89.55,1422.07,Month-to-Month,Yes,Bank Withdrawal,No
-4781-ZXYGU,1,20.15,38.78,Month-to-Month,No,Bank Withdrawal,No
-9174-FKWZE,1,19.45,42.370000000000005,Month-to-Month,No,Bank Withdrawal,Yes
-4298-OYIFC,15,103.45,1958.8,Month-to-Month,Yes,Bank Withdrawal,No
-1684-FLBGS,23,69.5,2267.48,Month-to-Month,Yes,Credit Card,No
-5895-QSXOD,9,70.05,1091.75,Month-to-Month,Yes,Credit Card,No
-3351-NGXYI,16,54.1,1044.52,One Year,Yes,Bank Withdrawal,No
-8305-VHZBZ,1,20.2,33.47,Month-to-Month,No,Mailed Check,Yes
-6402-EJMWF,4,55.3,322.62,Month-to-Month,Yes,Credit Card,No
-1169-SAOCL,49,106.65,6401.58,One Year,Yes,Bank Withdrawal,No
-5945-AZYHT,71,109.6,11355.87,One Year,Yes,Bank Withdrawal,No
-3763-GCZHZ,66,104.05,8214.62,One Year,Yes,Bank Withdrawal,Yes
-8646-JCOMS,66,90.55,6904.47,One Year,Yes,Bank Withdrawal,No
-4976-LNFVV,19,34.3,577.15,Month-to-Month,Yes,Credit Card,No
-0468-YRPXN,29,98.8,4204.9,Month-to-Month,Yes,Credit Card,No
-3331-HQDTW,34,109.8,3858.91,Month-to-Month,Yes,Credit Card,Yes
-1845-ZLLIG,1,50.15,70.45,Month-to-Month,Yes,Credit Card,No
-4915-BFSXL,70,68.95,6445.6,Two Year,Yes,Credit Card,No
-8859-DZTGQ,33,20.35,1167.59,Two Year,No,Credit Card,No
-7839-NUIAA,61,59.8,5370.2,Month-to-Month,Yes,Bank Withdrawal,No
-5968-HYJRZ,47,24.55,1897.41,Two Year,No,Credit Card,No
-2265-CYWIV,4,99.6,397.5,Month-to-Month,Yes,Bank Withdrawal,Yes
-7826-VVKWT,24,96.55,2762.17,Two Year,Yes,Bank Withdrawal,No
-8861-HGGKB,10,86.45,1007.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-7029-RPUAV,17,100.45,2101.51,Month-to-Month,Yes,Credit Card,Yes
-9494-MRNYX,10,75.05,966.1,Month-to-Month,Yes,Bank Withdrawal,No
-0117-LFRMW,37,40.2,1448.8,Month-to-Month,Yes,Bank Withdrawal,Yes
-2984-AFWNC,3,95.4,344.17999999999995,Month-to-Month,Yes,Bank Withdrawal,No
-1212-GLHMD,3,86.05,299.63,Month-to-Month,Yes,Credit Card,No
-0018-NYROU,5,68.95,444.75,Month-to-Month,Yes,Bank Withdrawal,No
-1310-QRITU,18,50.3,1603.06,Month-to-Month,Yes,Bank Withdrawal,No
-8695-WDYEA,1,51.25,90.55,Month-to-Month,Yes,Credit Card,No
-6661-EIPZC,48,29.5,1423.05,Month-to-Month,Yes,Credit Card,No
-9073-ZZIAY,62,86.1,7893.65,Two Year,Yes,Bank Withdrawal,No
-7746-AWNQW,28,35.75,961.4,Month-to-Month,Yes,Mailed Check,No
-1400-WIVLL,57,107.95,6926.31,Two Year,Yes,Bank Withdrawal,No
-2219-MVUSO,8,45.15,722.64,Month-to-Month,Yes,Credit Card,Yes
-2475-MROZF,30,95.0,2938.5,Month-to-Month,Yes,Credit Card,No
-5986-WWXDV,39,19.35,2674.99,One Year,No,Bank Withdrawal,No
-2400-XIWIO,71,90.1,7896.33,Two Year,Yes,Bank Withdrawal,No
-3865-ZFZIB,19,19.65,1017.07,Two Year,No,Credit Card,No
-1934-MKPXS,33,20.1,2249.76,One Year,No,Credit Card,No
-4011-ARPHK,27,50.35,2061.12,Month-to-Month,Yes,Credit Card,No
-0870-VEMYL,5,53.85,368.44,Month-to-Month,Yes,Credit Card,Yes
-8259-NFJTV,7,34.65,246.6,Month-to-Month,Yes,Credit Card,No
-6689-KXGBO,1,50.55,81.50999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-9619-GSATL,43,55.45,2643.05,One Year,Yes,Bank Withdrawal,No
-7743-EXURX,8,51.05,445.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-6502-HCJTI,7,94.7,741.0,Month-to-Month,Yes,Credit Card,Yes
-6328-ZPBGN,11,95.15,1037.47,Month-to-Month,Yes,Bank Withdrawal,Yes
-6599-CEBNN,34,73.95,2577.15,Month-to-Month,Yes,Credit Card,Yes
-5339-TJFEK,62,105.5,7551.7,Month-to-Month,Yes,Bank Withdrawal,No
-0014-BMAQU,63,84.65,6214.280000000001,Two Year,Yes,Credit Card,No
-8123-QBNAZ,36,104.5,5258.15,Month-to-Month,Yes,Credit Card,No
-6877-TJMBR,1,84.8,122.63,Month-to-Month,Yes,Bank Withdrawal,Yes
-5143-EGQFK,10,29.65,401.4,Month-to-Month,Yes,Bank Withdrawal,Yes
-3207-OYBWH,57,95.25,8259.33,Month-to-Month,Yes,Bank Withdrawal,Yes
-0298-XACET,52,50.2,2526.99,Two Year,Yes,Credit Card,No
-7950-XWOVN,11,34.7,511.02,Month-to-Month,Yes,Credit Card,No
-1536-HBSWP,1,49.9,64.83,Month-to-Month,Yes,Bank Withdrawal,No
-4489-SNOJF,35,72.25,3453.0,Month-to-Month,Yes,Bank Withdrawal,Yes
-3890-RTCMS,16,49.45,1574.2,Month-to-Month,Yes,Credit Card,No
-1159-WFSGR,16,20.4,1050.04,Month-to-Month,No,Bank Withdrawal,No
-8990-YOZLV,69,66.9,5537.69,Two Year,Yes,Credit Card,No
-8048-DSDFQ,1,20.2,33.28,Month-to-Month,No,Credit Card,No
-0274-JKUJR,7,58.85,465.7,Month-to-Month,Yes,Credit Card,No
-3727-OVPRY,66,25.7,4541.99,One Year,No,Credit Card,No
-0613-WUXUM,70,19.2,4105.5,Two Year,No,Credit Card,No
-7339-POGZN,4,50.7,239.63,Month-to-Month,Yes,Bank Withdrawal,No
-8690-ZVLCL,68,88.0,9160.58,Two Year,Yes,Credit Card,No
-5663-QBGIS,72,98.35,10141.32,Two Year,Yes,Bank Withdrawal,No
-6122-LJADA,70,90.15,6412.05,Two Year,Yes,Credit Card,No
-8640-SDGKB,4,74.4,415.26,Month-to-Month,Yes,Bank Withdrawal,Yes
-1240-HCBOH,67,26.1,4660.65,Two Year,No,Credit Card,No
-1215-VFYVK,4,48.25,212.25,Month-to-Month,Yes,Mailed Check,No
-8184-WMOFI,62,71.4,5358.400000000001,One Year,Yes,Credit Card,No
-2277-AXSDC,32,19.75,2025.75,One Year,No,Bank Withdrawal,No
-8727-JQFHV,57,20.75,2812.63,Two Year,No,Credit Card,No
-9728-FTTVZ,1,69.2,92.92,Month-to-Month,Yes,Bank Withdrawal,Yes
-3002-WQZWT,29,74.2,2468.27,Month-to-Month,Yes,Bank Withdrawal,No
-7446-YPODE,11,60.25,1314.58,Two Year,Yes,Bank Withdrawal,No
-5712-PTIWW,2,79.85,184.73,Month-to-Month,Yes,Bank Withdrawal,Yes
-1049-FYSYG,17,35.65,646.05,Month-to-Month,Yes,Credit Card,No
-3569-JFODW,72,90.95,9939.97,Two Year,Yes,Credit Card,No
-1735-XMJVH,8,19.35,431.56,Month-to-Month,No,Mailed Check,No
-3084-DOWLE,72,92.0,9701.28,Two Year,Yes,Bank Withdrawal,No
-4304-TSPVK,68,114.9,9417.07,Two Year,Yes,Bank Withdrawal,No
-5405-ZMYXQ,8,74.6,559.14,Month-to-Month,Yes,Credit Card,No
-5375-XLDOF,69,114.35,10295.73,Two Year,Yes,Bank Withdrawal,No
-9904-EHEVJ,32,91.35,3052.9300000000003,One Year,Yes,Credit Card,No
-6407-GSJNL,51,24.95,3549.85,Two Year,No,Bank Withdrawal,No
-9373-WSLOY,33,50.0,1750.85,Two Year,Yes,Bank Withdrawal,No
-1925-GMVBW,5,20.55,218.75,Month-to-Month,No,Credit Card,No
-8676-TRMJS,3,75.0,312.57,Month-to-Month,Yes,Credit Card,Yes
-1131-QQZEB,71,23.95,3937.32,Two Year,No,Bank Withdrawal,No
-3082-YVEKW,23,77.15,2518.86,Two Year,Yes,Bank Withdrawal,No
-8149-RSOUN,1,93.85,110.0,Month-to-Month,Yes,Bank Withdrawal,Yes
-6156-UZDLF,26,87.15,3466.44,One Year,Yes,Credit Card,No
-3091-FYHKI,1,35.45,35.45,Month-to-Month,Yes,Bank Withdrawal,Yes
-3566-VVORZ,12,45.9,875.4300000000001,Month-to-Month,Yes,Bank Withdrawal,No
-4524-QCSSM,26,44.65,1156.55,Month-to-Month,Yes,Bank Withdrawal,No
-9602-WCXPI,50,20.15,2075.05,One Year,No,Credit Card,No
-2578-JQPHZ,44,100.1,6532.150000000001,Two Year,Yes,Bank Withdrawal,No
-2931-FSOHN,13,59.9,1437.05,Month-to-Month,Yes,Bank Withdrawal,No
-0829-XXPLX,20,89.4,2481.55,Month-to-Month,Yes,Bank Withdrawal,No
-6620-JDYNW,18,60.6,1353.81,Month-to-Month,Yes,Credit Card,No
-1866-DIOQZ,71,66.8,4689.15,One Year,Yes,Bank Withdrawal,No
-9526-JAWYF,26,89.8,2497.54,Month-to-Month,Yes,Bank Withdrawal,Yes
-9862-KJTYK,19,25.35,566.1,Month-to-Month,Yes,Credit Card,No
-1207-BLKSA,52,23.05,2254.02,Two Year,No,Credit Card,No
-5777-ZPQNC,12,20.15,580.74,One Year,No,Bank Withdrawal,No
-6022-KOUQO,2,29.05,44.75,Month-to-Month,Yes,Bank Withdrawal,No
-9129-UXERG,18,103.6,1839.21,Month-to-Month,Yes,Credit Card,No
-3716-UVSPD,1,49.3,74.27,Month-to-Month,Yes,Bank Withdrawal,No
-3283-WCWXT,6,25.4,343.68,Two Year,No,Mailed Check,No
-0616-ATFGB,1,25.05,25.05,Month-to-Month,Yes,Bank Withdrawal,Yes
-2696-NARTR,11,73.85,1420.59,Month-to-Month,Yes,Bank Withdrawal,Yes
-5135-GRQJV,72,114.5,8735.150000000001,Two Year,Yes,Mailed Check,No
-4785-FCIFB,61,24.4,2643.3900000000003,Two Year,No,Mailed Check,No
-8215-NGSPE,42,20.0,965.43,Two Year,No,Credit Card,No
-3627-FCRDW,9,71.0,884.8799999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-2293-IJWPS,57,100.75,6197.04,One Year,Yes,Credit Card,No
-4194-WHFCB,59,96.65,8416.93,Month-to-Month,Yes,Bank Withdrawal,No
-3404-JNXAX,51,80.75,5624.459999999999,Month-to-Month,Yes,Bank Withdrawal,No
-2696-ECXKC,55,100.9,7713.5,One Year,Yes,Credit Card,No
-1564-NTYXF,13,82.0,1185.05,Month-to-Month,Yes,Bank Withdrawal,Yes
-8812-ZRHFP,30,86.45,3990.95,One Year,Yes,Bank Withdrawal,No
-0970-QXPXW,1,19.65,62.07,Month-to-Month,No,Credit Card,No
-5215-LNLDJ,7,24.7,149.05,Month-to-Month,Yes,Bank Withdrawal,No
-4039-PIMHX,49,49.8,2480.23,Two Year,Yes,Credit Card,No
-8096-LOIST,19,56.2,1857.58,Month-to-Month,Yes,Bank Withdrawal,No
-1525-LNLOJ,66,63.3,6263.719999999999,Two Year,Yes,Bank Withdrawal,No
-9795-NREXC,64,85.0,6242.799999999999,Two Year,Yes,Credit Card,No
-7581-EBBOU,60,70.15,6557.5,One Year,Yes,Credit Card,No
-0637-KVDLV,2,76.5,196.89,Month-to-Month,Yes,Bank Withdrawal,Yes
-0516-QREYC,24,20.3,901.31,Two Year,No,Credit Card,No
-6103-BOCOU,26,80.7,2729.64,Month-to-Month,Yes,Bank Withdrawal,No
-4522-AKYLR,13,54.8,867.93,One Year,Yes,Bank Withdrawal,No
-7623-HKYRK,6,19.7,278.33000000000004,Month-to-Month,No,Mailed Check,No
-2061-VVFST,37,19.5,2477.23,Month-to-Month,No,Bank Withdrawal,No
-1448-CYWKC,58,105.2,8685.15,One Year,Yes,Credit Card,No
-1016-DJTSV,8,69.7,907.65,Two Year,Yes,Bank Withdrawal,No
-0530-IJVDB,70,114.6,9749.4,Two Year,Yes,Bank Withdrawal,No
-6419-ZTTLE,23,20.75,1501.65,One Year,No,Bank Withdrawal,No
-5793-YOLJN,55,21.0,3328.3499999999995,Two Year,No,Credit Card,No
-4895-TMWIR,11,19.95,539.69,Month-to-Month,No,Mailed Check,Yes
-2478-EEWWM,59,44.3,2686.75,Month-to-Month,Yes,Bank Withdrawal,No
-1264-BYWMS,55,96.8,7889.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-5748-RNCJT,69,106.5,9203.52,Two Year,Yes,Bank Withdrawal,Yes
-0961-ZWLVI,49,109.2,5523.69,One Year,Yes,Credit Card,No
-2486-WYVVE,31,79.3,2580.72,One Year,Yes,Credit Card,No
-5204-QZXPU,19,39.65,733.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-9895-VFOXH,1,24.4,34.4,Month-to-Month,Yes,Credit Card,No
-5702-KVQRD,71,82.55,7835.559999999999,Two Year,Yes,Bank Withdrawal,No
-2746-DIJLO,41,56.3,3859.27,One Year,Yes,Credit Card,No
-5537-UXXVS,20,19.25,1335.85,Month-to-Month,No,Bank Withdrawal,No
-3370-GQEAL,30,85.45,3258.42,Month-to-Month,Yes,Bank Withdrawal,No
-9585-KKMFD,41,20.0,1536.62,Two Year,No,Credit Card,No
-6339-RZCBJ,48,78.9,3943.82,Two Year,Yes,Credit Card,No
-4526-ZJJTM,25,88.4,2677.15,Two Year,Yes,Bank Withdrawal,No
-7074-IEVOJ,3,79.4,330.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-5949-EBSQK,4,61.45,338.51,Month-to-Month,Yes,Credit Card,Yes
-1363-TXLSL,1,70.3,109.4,Month-to-Month,Yes,Bank Withdrawal,Yes
-6619-RPLQZ,45,20.85,2700.7,Two Year,No,Mailed Check,No
-0181-RITDD,62,108.15,6934.77,Two Year,Yes,Credit Card,No
-2072-ZVJJX,68,25.25,3280.64,Two Year,No,Bank Withdrawal,No
-5897-ZYEKH,67,105.6,7910.12,One Year,Yes,Bank Withdrawal,No
-3058-WQDRE,13,25.15,283.26,Month-to-Month,Yes,Bank Withdrawal,No
-2408-PSJVE,44,61.9,4581.97,Month-to-Month,Yes,Credit Card,No
-8947-YRTDV,32,94.8,4559.39,One Year,Yes,Credit Card,No
-5419-JPRRN,1,101.45,111.83,Month-to-Month,Yes,Bank Withdrawal,Yes
-6142-VSJQO,1,44.35,84.77000000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-9122-UMROB,1,20.3,31.14,Month-to-Month,No,Credit Card,No
-3298-QEICA,23,34.6,813.45,Two Year,Yes,Credit Card,No
-4879-GZLFH,42,92.15,4620.9,Month-to-Month,Yes,Bank Withdrawal,No
-9448-REEVD,1,44.7,76.78,Month-to-Month,Yes,Credit Card,Yes
-6400-BWQKW,6,79.05,552.94,Month-to-Month,Yes,Bank Withdrawal,Yes
-8580-QVLOC,72,92.45,8295.69,Two Year,Yes,Credit Card,Yes
-8875-AKBYH,20,84.35,2265.4,Two Year,Yes,Bank Withdrawal,No
-0883-EIBTI,2,19.5,87.59,Month-to-Month,No,Mailed Check,Yes
-6671-NGWON,7,20.35,441.59,Month-to-Month,No,Credit Card,No
-8627-EHGIP,44,53.95,2375.4,One Year,Yes,Credit Card,Yes
-2027-DNKIV,37,58.75,3522.89,One Year,Yes,Credit Card,No
-2692-PFYTJ,1,25.75,40.97,Month-to-Month,No,Credit Card,No
-3892-NXAZG,72,114.05,8707.52,Two Year,Yes,Credit Card,No
-6408-OTUBZ,66,104.55,7860.79,One Year,Yes,Bank Withdrawal,No
-3623-FQBOX,21,19.95,1340.61,Month-to-Month,No,Credit Card,No
-5590-YRFJT,20,24.45,482.8,Month-to-Month,Yes,Bank Withdrawal,Yes
-7075-BNDVQ,4,35.0,185.75,Month-to-Month,Yes,Credit Card,No
-1494-EJZDW,10,20.15,407.0,Two Year,No,Credit Card,No
-5124-EOGYE,31,20.45,1710.22,Two Year,No,Credit Card,No
-0696-UKTOX,23,54.15,1545.65,Month-to-Month,Yes,Bank Withdrawal,No
-6637-KYRCV,5,30.5,167.2,Month-to-Month,Yes,Bank Withdrawal,No
-4229-CZMLL,6,74.9,507.72,Month-to-Month,Yes,Bank Withdrawal,Yes
-2189-UXTKY,22,79.2,2031.17,Month-to-Month,Yes,Bank Withdrawal,Yes
-1409-PHXTF,54,110.45,7835.99,Two Year,Yes,Bank Withdrawal,No
-6527-PZFPV,24,20.8,1089.81,One Year,No,Credit Card,No
-0480-BIXDE,19,96.8,1945.97,Month-to-Month,Yes,Bank Withdrawal,No
-9560-ARGQJ,16,81.0,1518.87,Month-to-Month,Yes,Bank Withdrawal,Yes
-1343-EHPYB,63,103.4,9686.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-3873-WOSBC,67,25.6,2571.48,Two Year,No,Credit Card,No
-1194-SPVSP,1,19.65,47.53,Month-to-Month,No,Bank Withdrawal,No
-0258-NOKBL,3,90.4,362.89,Month-to-Month,Yes,Bank Withdrawal,No
-9117-SHLZX,1,45.7,56.11,Month-to-Month,Yes,Mailed Check,Yes
-0354-WYROK,31,98.9,4397.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-3494-JCHRQ,1,70.05,97.94,Month-to-Month,Yes,Bank Withdrawal,Yes
-4154-AQUGT,13,89.05,1188.4599999999998,Month-to-Month,Yes,Bank Withdrawal,Yes
-0411-EZJZE,3,60.25,300.8,Month-to-Month,Yes,Bank Withdrawal,No
-2603-HVKCG,31,101.4,3744.43,Month-to-Month,Yes,Bank Withdrawal,No
-1205-WNWPJ,7,59.5,431.63,Month-to-Month,Yes,Credit Card,Yes
-4816-LXZYW,23,79.15,2446.07,Month-to-Month,Yes,Bank Withdrawal,Yes
-8908-NMQTX,72,65.6,4566.5,Two Year,Yes,Bank Withdrawal,No
-7666-WKRON,39,80.45,4155.1,Two Year,Yes,Bank Withdrawal,Yes
-5394-MEITZ,60,80.6,5786.7,Two Year,Yes,Bank Withdrawal,No
-0731-EBJQB,52,20.4,1384.45,One Year,No,Bank Withdrawal,No
-9680-NIAUV,72,109.7,9472.82,Two Year,Yes,Credit Card,No
-9134-WYRVP,51,86.35,5659.45,One Year,Yes,Credit Card,No
-5382-SOYZL,22,95.1,2407.9,Month-to-Month,Yes,Bank Withdrawal,No
-9356-AXGMP,38,110.7,6027.64,One Year,Yes,Bank Withdrawal,No
-4323-ELYYB,13,20.0,273.93,One Year,No,Credit Card,No
-1996-DBMUS,48,70.65,4149.85,One Year,Yes,Bank Withdrawal,No
-2582-FFFZR,22,50.6,1073.3,Month-to-Month,Yes,Bank Withdrawal,No
-5229-DTFYB,41,98.8,4352.72,Two Year,Yes,Bank Withdrawal,No
-9866-QEVEE,19,86.0,1950.24,Month-to-Month,Yes,Bank Withdrawal,Yes
-7905-NJMXS,7,64.2,497.33,Two Year,Yes,Bank Withdrawal,No
-2796-NNUFI,46,19.95,2328.72,Two Year,No,Credit Card,No
-1450-SKCVI,56,73.85,6085.89,Month-to-Month,Yes,Bank Withdrawal,Yes
-9337-SRRNI,66,25.3,3245.26,Two Year,No,Credit Card,No
-8229-BUJHX,71,20.5,2291.1800000000003,Two Year,No,Bank Withdrawal,No
-7161-DFHUF,71,23.85,3176.59,Two Year,No,Credit Card,No
-9894-EZEWG,1,74.3,113.96,Month-to-Month,Yes,Credit Card,Yes
-2568-BRGYX,4,70.2,290.03,Month-to-Month,Yes,Bank Withdrawal,Yes
-7206-PQBBZ,11,70.2,1103.3200000000002,Two Year,Yes,Bank Withdrawal,No
-3108-PCCGG,72,84.45,7103.6900000000005,Two Year,Yes,Credit Card,No
-8645-KWHJO,14,55.0,771.95,Month-to-Month,Yes,Bank Withdrawal,No
-7065-YUNRY,1,45.3,85.24,Month-to-Month,Yes,Mailed Check,Yes
-2143-LJULT,67,25.25,4100.93,Two Year,No,Credit Card,No
-9488-FVZCC,72,79.5,8008.18,Two Year,Yes,Bank Withdrawal,No
-9614-RMGHA,65,91.85,8329.6,Month-to-Month,Yes,Bank Withdrawal,Yes
-0114-IGABW,71,58.25,4145.9,Two Year,Yes,Bank Withdrawal,No
-0691-JVSYA,53,94.85,7134.509999999999,One Year,Yes,Bank Withdrawal,Yes
-0134-XWXCE,44,74.85,3589.82,One Year,Yes,Bank Withdrawal,No
-6762-QVYJO,58,59.75,3624.35,Two Year,Yes,Credit Card,No
-7207-RMRDB,65,105.5,9204.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-2691-NZETQ,9,85.35,1200.86,Month-to-Month,Yes,Bank Withdrawal,Yes
-9506-UXUSK,13,70.15,1590.96,Month-to-Month,Yes,Bank Withdrawal,No
-5968-VXZLG,2,46.6,91.64,Month-to-Month,Yes,Bank Withdrawal,No
-0336-PIKEI,72,74.4,5880.19,Two Year,Yes,Bank Withdrawal,No
-7978-DKUQH,25,74.6,2725.25,Month-to-Month,Yes,Bank Withdrawal,No
-1855-CFULU,4,20.05,259.37,Two Year,No,Credit Card,No
-6474-FVJLC,2,86.0,252.39,Month-to-Month,Yes,Bank Withdrawal,Yes
-2911-WDXMV,18,80.55,2146.09,Month-to-Month,Yes,Credit Card,No
-2164-SOQXL,20,20.05,701.8499999999999,Month-to-Month,No,Credit Card,No
-4979-HPRFL,56,24.15,3482.36,Two Year,No,Bank Withdrawal,No
-0744-BIKKF,72,86.65,7046.32,Two Year,Yes,Bank Withdrawal,No
-9306-CPCBC,3,74.25,316.92,Month-to-Month,Yes,Bank Withdrawal,Yes
-5498-TXHLF,34,87.45,4260.67,Month-to-Month,Yes,Bank Withdrawal,Yes
-7639-LIAYI,52,79.75,5734.12,Two Year,Yes,Credit Card,No
-4282-YMKNA,9,74.75,854.9200000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-5294-CDGWY,51,59.3,3014.65,One Year,Yes,Bank Withdrawal,Yes
-6621-YOBKI,5,20.35,251.65,Month-to-Month,No,Credit Card,No
-0678-RLHVP,53,105.55,6367.01,Two Year,Yes,Bank Withdrawal,No
-8614-VGMMV,15,49.1,825.1999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-9513-DXHDA,27,81.7,3542.3,One Year,Yes,Bank Withdrawal,No
-5027-XWQHA,6,44.75,527.91,Month-to-Month,Yes,Bank Withdrawal,Yes
-1704-NRWYE,9,80.85,1141.71,Month-to-Month,Yes,Bank Withdrawal,Yes
-4227-OJHAL,68,73.0,6533.2,One Year,Yes,Credit Card,No
-5378-IKEEG,1,35.75,35.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-0027-KWYKW,23,83.75,2652.88,Month-to-Month,Yes,Bank Withdrawal,No
-7694-VLBWQ,67,104.1,7588.91,One Year,Yes,Bank Withdrawal,Yes
-6648-INWPS,16,20.15,958.15,Month-to-Month,No,Bank Withdrawal,No
-1591-XWLGB,71,19.85,2686.71,Two Year,No,Credit Card,No
-3508-VLHCZ,71,90.55,9200.46,Two Year,Yes,Credit Card,No
-8752-GHJFU,71,92.0,9183.8,One Year,Yes,Bank Withdrawal,No
-1142-IHLOO,51,87.55,5208.77,One Year,Yes,Credit Card,No
-5835-BEQEU,3,76.95,353.54,Month-to-Month,Yes,Bank Withdrawal,Yes
-1336-EZFZY,4,20.05,186.5,Month-to-Month,No,Credit Card,No
-7710-JSYOA,69,93.3,8366.62,Two Year,Yes,Bank Withdrawal,No
-1360-JYXKQ,54,99.1,6627.8,One Year,Yes,Bank Withdrawal,No
-5371-VYLSX,50,83.4,6513.2,Month-to-Month,Yes,Bank Withdrawal,No
-9534-NSXEM,26,20.65,1415.28,One Year,No,Credit Card,No
-1035-IPQPU,63,103.5,7622.219999999999,Month-to-Month,Yes,Bank Withdrawal,No
-8705-WZCYL,1,44.8,72.25999999999999,Month-to-Month,Yes,Bank Withdrawal,No
-4868-AADLV,66,116.25,8078.07,One Year,Yes,Bank Withdrawal,No
-3870-MQAMG,54,110.35,6010.87,One Year,Yes,Bank Withdrawal,Yes
-6960-HVYXR,1,76.0,111.01,Month-to-Month,Yes,Bank Withdrawal,Yes
-1320-HTRDR,3,75.5,363.13,Month-to-Month,Yes,Bank Withdrawal,Yes
-6946-LMSQS,25,89.05,3018.2,One Year,Yes,Bank Withdrawal,Yes
-1092-WPIVQ,18,25.1,1125.96,Two Year,No,Credit Card,No
-4910-GMJOT,1,94.6,95.77,Month-to-Month,Yes,Bank Withdrawal,Yes
-7580-UGXNC,2,54.85,155.68,Month-to-Month,Yes,Credit Card,Yes
-2460-FPSYH,40,55.8,2189.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-0815-MFZGM,42,99.0,4190.02,Two Year,Yes,Credit Card,No
-3589-PPVKW,9,44.4,696.0,Month-to-Month,Yes,Credit Card,No
-0704-VCUMB,61,20.25,1940.99,Two Year,No,Credit Card,No
-0657-DOGUM,48,60.6,5231.81,One Year,Yes,Bank Withdrawal,No
-3284-SVCRO,45,25.5,3025.45,Two Year,No,Credit Card,No
-3451-VAWLI,35,19.7,1269.75,Two Year,No,Credit Card,No
-6461-SZMCV,71,87.95,7008.610000000001,Two Year,Yes,Bank Withdrawal,No
-4324-AHJKS,5,55.8,424.55,Month-to-Month,Yes,Credit Card,No
-2676-ISHSF,1,20.3,49.49,Month-to-Month,No,Credit Card,No
-4877-TSOFF,55,75.75,5153.05,One Year,Yes,Bank Withdrawal,No
-6917-YACBP,59,89.75,7005.53,Two Year,Yes,Bank Withdrawal,No
-5196-WPYOW,67,60.05,4431.56,One Year,Yes,Credit Card,No
-7765-LWVVH,72,95.1,8192.43,Two Year,Yes,Bank Withdrawal,No
-6199-IWKGC,46,100.25,5741.01,One Year,Yes,Bank Withdrawal,No
-6368-TZZDT,4,19.5,111.13,Two Year,No,Credit Card,No
-1867-TJHTS,58,79.8,5844.030000000001,Month-to-Month,Yes,Bank Withdrawal,No
-8902-ZEOVF,47,20.05,1257.52,One Year,No,Credit Card,No
-0254-WWRKD,67,50.55,6574.049999999999,One Year,Yes,Credit Card,No
-5084-OOVCJ,17,55.35,1264.41,Month-to-Month,Yes,Credit Card,No
-5236-PERKL,57,112.95,9250.02,Two Year,Yes,Bank Withdrawal,Yes
-4397-FRLTA,4,20.15,214.66,Month-to-Month,No,Credit Card,No
-4060-LDNLU,7,96.2,961.21,Month-to-Month,Yes,Bank Withdrawal,No
-0023-XUOPT,13,94.1,1781.88,Month-to-Month,Yes,Bank Withdrawal,Yes
-1010-DIAUQ,5,96.5,596.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-9249-FXSCK,52,111.25,7667.059999999999,One Year,Yes,Credit Card,Yes
-5709-LVOEQ,10,80.85,1119.4,Two Year,Yes,Mailed Check,No
-1557-EMYVT,43,115.05,5952.89,Two Year,Yes,Credit Card,No
-9046-DQMTP,35,20.75,1367.1,Month-to-Month,No,Bank Withdrawal,No
-3813-DHBBB,67,50.95,3521.7,Two Year,Yes,Bank Withdrawal,No
-9054-FOWNV,22,88.75,2135.73,Month-to-Month,Yes,Bank Withdrawal,No
-7893-IXHRQ,1,20.55,36.46,Month-to-Month,No,Bank Withdrawal,Yes
-8780-YRMTT,66,47.4,3177.25,Two Year,Yes,Mailed Check,No
-6121-VZNQB,1,19.1,53.89,Month-to-Month,No,Credit Card,Yes
-3896-RCYYE,67,53.4,3579.15,Month-to-Month,Yes,Credit Card,No
-5243-SAOTC,54,79.85,4720.81,Month-to-Month,Yes,Bank Withdrawal,No
-8996-ZROXE,57,53.5,4656.88,One Year,Yes,Bank Withdrawal,No
-3823-KYNQY,12,24.95,587.24,One Year,No,Credit Card,No
-5321-NTRKC,66,79.85,7545.61,Two Year,Yes,Bank Withdrawal,No
-5673-FSSMF,1,60.15,113.63,Month-to-Month,Yes,Bank Withdrawal,Yes
-8022-BECSI,22,19.6,872.62,One Year,No,Credit Card,No
-1184-PJVDB,10,79.95,970.2,Month-to-Month,Yes,Bank Withdrawal,Yes
-6732-FZUGP,47,94.9,6507.0,One Year,Yes,Credit Card,No
-4455-BFSPD,61,101.15,8587.83,One Year,Yes,Bank Withdrawal,No
-2649-HWLYB,65,76.15,6332.25,Two Year,Yes,Bank Withdrawal,No
-3865-QBWSJ,38,80.45,4877.59,Two Year,Yes,Credit Card,No
-8075-GXIUB,9,19.85,388.26,One Year,No,Credit Card,No
-7421-ZLUPA,8,29.25,226.95,Month-to-Month,Yes,Credit Card,No
-5286-YHCVC,72,104.8,10385.38,Two Year,Yes,Bank Withdrawal,No
-1728-CXQBE,64,94.25,7574.519999999999,Two Year,Yes,Bank Withdrawal,No
-7925-PNRGI,45,81.3,4000.55,Month-to-Month,Yes,Credit Card,No
-9778-OGKQZ,72,92.0,7175.19,Two Year,Yes,Credit Card,No
-9308-ANMVE,47,55.3,3840.8,Month-to-Month,Yes,Bank Withdrawal,No
-0195-IESCP,10,85.25,975.5,Month-to-Month,Yes,Bank Withdrawal,Yes
-3620-EHIMZ,52,19.35,1544.94,Two Year,No,Credit Card,No
-3195-TQDZX,3,20.25,66.16,Month-to-Month,No,Bank Withdrawal,No
-3804-RVTGV,50,103.85,7128.4,Month-to-Month,Yes,Bank Withdrawal,Yes
-1641-BYBTK,6,20.2,199.81,Month-to-Month,No,Credit Card,No
-0567-GGCAC,7,61.4,549.78,Month-to-Month,Yes,Bank Withdrawal,No
-2027-OAQQC,43,49.05,2055.91,Month-to-Month,Yes,Bank Withdrawal,Yes
-8854-CCVSQ,18,80.65,2181.56,Month-to-Month,Yes,Bank Withdrawal,Yes
-9761-XUJWD,5,65.6,382.9,Month-to-Month,Yes,Bank Withdrawal,No
-7998-WNZEM,71,80.6,6579.37,Two Year,Yes,Bank Withdrawal,No
-8111-RKSPX,4,72.2,425.47,Month-to-Month,Yes,Bank Withdrawal,Yes
-1852-XEMDW,22,65.05,2400.71,Month-to-Month,Yes,Credit Card,No
-8573-CGOCC,16,19.75,691.54,Month-to-Month,No,Credit Card,No
-8402-OOOHJ,41,20.65,2131.57,Two Year,No,Credit Card,No
-8400-WZICQ,55,55.7,5100.1900000000005,Month-to-Month,Yes,Bank Withdrawal,No
-6522-OIQSX,69,54.95,3772.5,Two Year,Yes,Credit Card,No
-2896-TBNBE,40,80.8,3651.55,One Year,Yes,Bank Withdrawal,No
-3604-WLABM,10,54.25,712.6,Month-to-Month,Yes,Bank Withdrawal,No
-9447-YPTBX,50,19.85,2348.1,One Year,No,Bank Withdrawal,No
-2155-AMQRX,28,54.9,1596.15,Month-to-Month,Yes,Credit Card,No
-5465-BUBFA,41,19.3,1644.88,Two Year,No,Bank Withdrawal,No
-7739-LAXOG,32,91.05,4525.9400000000005,Month-to-Month,Yes,Bank Withdrawal,Yes
-4192-GORJT,5,94.45,694.9000000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-1707-HABPF,46,91.3,4675.13,One Year,Yes,Bank Withdrawal,No
-0618-XWMSS,28,74.9,3308.3900000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
-6048-QBXKL,2,56.55,181.73,Month-to-Month,Yes,Credit Card,No
-5119-KEPFY,36,95.0,3655.89,Month-to-Month,Yes,Bank Withdrawal,No
-9153-BTBVV,71,25.0,5161.71,Two Year,No,Bank Withdrawal,No
-4283-FUTGF,19,79.85,1790.5700000000002,Month-to-Month,Yes,Bank Withdrawal,Yes
-5119-NZPTV,2,70.1,211.63,Month-to-Month,Yes,Bank Withdrawal,No
-9752-ZNQUT,1,48.6,56.59,Month-to-Month,Yes,Bank Withdrawal,No
-9494-BDNNC,66,95.3,7978.179999999999,One Year,Yes,Bank Withdrawal,No
-3969-JQABI,58,65.25,6230.879999999999,Month-to-Month,Yes,Credit Card,No
-4925-LMHOK,15,58.6,1161.55,Month-to-Month,Yes,Credit Card,Yes
-7021-XSNYE,7,49.65,305.55,Two Year,Yes,Credit Card,No
-4815-GBTCD,4,25.15,99.95,Month-to-Month,Yes,Bank Withdrawal,No
-6839-ITVZJ,26,60.05,2196.73,Month-to-Month,Yes,Bank Withdrawal,Yes
-4701-AHWMW,55,54.55,3028.3,Month-to-Month,Yes,Bank Withdrawal,Yes
-0867-MKZVY,20,82.4,2290.92,Month-to-Month,Yes,Bank Withdrawal,Yes
-3594-BDSOA,24,20.4,1343.44,One Year,No,Credit Card,No
-6024-RUGGH,72,25.2,3819.22,Two Year,No,Bank Withdrawal,No
-8099-MZPUJ,48,111.8,6047.009999999999,Two Year,Yes,Credit Card,No
-3988-RQIXO,1,91.3,134.91,Month-to-Month,Yes,Bank Withdrawal,Yes
-4501-UYKBC,46,69.1,3993.19,One Year,Yes,Credit Card,No
-3950-VPYJB,57,59.6,4408.75,One Year,Yes,Credit Card,No
-6823-SIDFQ,28,18.25,1665.62,One Year,No,Credit Card,No
-9968-FFVVH,63,68.8,6528.66,One Year,Yes,Bank Withdrawal,No
-4323-OHFOW,70,105.55,9557.15,One Year,Yes,Bank Withdrawal,No
-5129-JLPIS,25,105.5,2946.05,Month-to-Month,Yes,Bank Withdrawal,No
-6116-RFVHN,34,100.45,4614.51,Month-to-Month,Yes,Bank Withdrawal,No
-5167-ZFFMM,1,90.85,99.41,Month-to-Month,Yes,Credit Card,Yes
-4529-CKBCL,2,80.2,255.63,Month-to-Month,Yes,Bank Withdrawal,Yes
-0270-THENM,72,69.85,7119.750000000001,Two Year,Yes,Bank Withdrawal,No
-4132-KALRO,4,100.85,441.01,Month-to-Month,Yes,Credit Card,No
-2270-CHBFN,44,95.1,5500.23,Month-to-Month,Yes,Credit Card,No
-8245-UMPYT,16,96.4,2047.76,Month-to-Month,Yes,Bank Withdrawal,Yes
-9089-UOWJG,12,58.35,836.1899999999999,Month-to-Month,Yes,Credit Card,No
-5930-GBIWP,69,81.5,5776.81,Two Year,Yes,Credit Card,No
-9798-OPFEM,46,21.1,2444.98,Two Year,No,Bank Withdrawal,No
-9906-NHHVC,65,53.5,3517.9,Two Year,Yes,Bank Withdrawal,No
-7691-XVTZH,68,89.95,7902.780000000001,Two Year,Yes,Bank Withdrawal,No
-7182-OVLBJ,62,101.15,8444.03,Two Year,Yes,Bank Withdrawal,No
-1386-ZIKUV,7,18.95,362.81,Month-to-Month,No,Credit Card,No
-7272-QDCKA,28,100.2,2991.89,One Year,Yes,Bank Withdrawal,No
-5293-WXJAK,11,104.05,1323.4,Month-to-Month,Yes,Bank Withdrawal,Yes
-4906-ZHGPK,54,70.7,6386.3,One Year,Yes,Bank Withdrawal,No
-3798-EPWRR,2,43.95,123.28,Month-to-Month,Yes,Bank Withdrawal,No
-5087-SUURX,18,39.05,669.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-6738-ISCBM,44,54.0,2434.78,One Year,Yes,Bank Withdrawal,No
-8844-TONUD,13,96.65,1755.65,Month-to-Month,Yes,Mailed Check,Yes
-6266-QHOJZ,65,89.85,8336.099999999999,One Year,Yes,Bank Withdrawal,No
-4213-HKBJO,33,25.7,2030.6,Two Year,No,Credit Card,No
-7952-OBOYL,3,89.85,319.75,Month-to-Month,Yes,Credit Card,No
-2542-HYGIQ,1,19.95,58.790000000000006,Month-to-Month,No,Credit Card,No
-1297-VQDRP,68,107.15,9613.28,One Year,Yes,Credit Card,No
-1077-HUUJM,7,71.05,682.15,Month-to-Month,Yes,Bank Withdrawal,No
-5287-QWLKY,71,105.1,10718.96,Month-to-Month,Yes,Credit Card,Yes
-1935-IMVBB,56,89.7,5123.53,Month-to-Month,Yes,Credit Card,No
-3709-OIJEA,26,85.2,2957.32,One Year,Yes,Bank Withdrawal,No
-4001-TSBTV,58,91.55,7874.57,Month-to-Month,Yes,Bank Withdrawal,No
-2604-IJPDU,20,96.55,2473.05,Month-to-Month,Yes,Bank Withdrawal,No
-3791-LGQCY,56,100.65,7711.41,Month-to-Month,Yes,Bank Withdrawal,Yes
-5828-DWPIL,62,89.1,5913.42,Month-to-Month,Yes,Bank Withdrawal,No
-2320-TZRRH,20,19.5,1177.95,One Year,No,Credit Card,No
-7883-ROJOC,19,44.9,1495.34,Month-to-Month,Yes,Credit Card,No
-3373-YZZYM,1,19.2,51.98,Month-to-Month,No,Credit Card,No
-0619-OLYUR,72,111.9,11514.81,Two Year,Yes,Credit Card,No
-4248-QPAVC,17,85.35,2089.3900000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
-0269-XFESX,23,24.35,1642.96,One Year,No,Credit Card,No
-5202-IVJNU,39,30.1,1281.3,Month-to-Month,Yes,Credit Card,Yes
-4918-QLLIW,3,53.4,331.74,Month-to-Month,Yes,Credit Card,Yes
-5365-LLFYV,2,45.85,116.54,Month-to-Month,Yes,Credit Card,No
-9462-MJUAW,4,50.4,328.36,Month-to-Month,Yes,Credit Card,Yes
-4183-MYFRB,21,90.05,2029.19,Month-to-Month,Yes,Bank Withdrawal,No
-9586-JGQKH,64,105.4,9915.15,Two Year,Yes,Bank Withdrawal,No
-6103-LIANB,59,99.5,8286.060000000001,Two Year,Yes,Credit Card,No
-4990-ALDGW,57,20.75,3326.41,Two Year,No,Credit Card,No
-9776-OJUZI,65,95.45,8329.95,Two Year,Yes,Bank Withdrawal,No
-5386-THSLQ,66,45.55,3027.25,One Year,Yes,Bank Withdrawal,No
-3745-HRPHI,66,54.65,3585.25,Two Year,Yes,Bank Withdrawal,No
-2740-TVLFN,1,50.15,90.02,Month-to-Month,Yes,Bank Withdrawal,No
-4359-INNWN,17,20.05,359.5,One Year,No,Credit Card,No
-8778-LMWTJ,9,74.85,825.6500000000001,Month-to-Month,Yes,Bank Withdrawal,No
-5232-NXPAY,47,74.45,3673.39,Two Year,Yes,Credit Card,No
-6900-RBKER,52,89.45,5344.06,Two Year,Yes,Credit Card,No
-1640-PLFMP,1,70.25,90.3,Month-to-Month,Yes,Bank Withdrawal,No
-7881-EVUAD,2,42.6,72.4,Month-to-Month,Yes,Bank Withdrawal,Yes
-3402-XRIUO,22,63.55,1760.64,Two Year,Yes,Credit Card,No
-8007-YYPWD,15,25.05,983.65,Two Year,No,Bank Withdrawal,No
-3500-RMZLT,15,96.3,1863.4,Month-to-Month,Yes,Credit Card,Yes
-6719-FGEDO,72,97.0,9897.08,Two Year,Yes,Bank Withdrawal,No
-0107-YHINA,1,99.75,140.46,Month-to-Month,Yes,Bank Withdrawal,Yes
-2878-RMWXY,72,102.65,9602.3,Two Year,Yes,Credit Card,No
-0930-EHUZA,36,76.35,4221.67,One Year,Yes,Credit Card,No
-3317-VLGQT,14,78.1,1184.7,Month-to-Month,Yes,Bank Withdrawal,No
-9659-QEQSY,45,115.65,6643.35,Month-to-Month,Yes,Bank Withdrawal,No
-7020-OZKXZ,9,75.5,862.04,Two Year,Yes,Credit Card,No
-1265-HVPZB,59,66.4,4905.74,One Year,Yes,Credit Card,No
-5318-YKDPV,43,79.15,5333.04,Two Year,Yes,Credit Card,No
-0203-HHYIJ,25,25.3,815.6,One Year,No,Bank Withdrawal,Yes
-6322-HRPFA,49,59.6,3229.51,Month-to-Month,Yes,Credit Card,No
-6304-IJFSQ,3,49.9,269.81,Month-to-Month,Yes,Credit Card,Yes
-4800-VHZKI,1,19.9,56.53,Month-to-Month,No,Credit Card,Yes
-4145-UQXUQ,8,92.1,1073.39,Month-to-Month,Yes,Bank Withdrawal,Yes
-5599-HVLTW,14,80.35,1128.15,Two Year,Yes,Bank Withdrawal,No
-6942-LBFDP,2,20.55,67.0,Month-to-Month,No,Mailed Check,No
-5229-PRWKT,8,86.55,847.73,Month-to-Month,Yes,Bank Withdrawal,Yes
-0402-OAMEN,72,24.45,3189.42,Two Year,No,Bank Withdrawal,No
-6950-TWMYB,54,79.95,6883.85,Two Year,Yes,Bank Withdrawal,No
-9800-OUIGR,66,20.0,1890.98,Two Year,No,Credit Card,No
-0307-BCOPK,16,19.05,990.81,One Year,No,Credit Card,No
-8845-LWKGE,30,64.5,3087.3500000000004,One Year,Yes,Bank Withdrawal,No
-4806-DXQCE,70,113.65,10167.59,Two Year,Yes,Bank Withdrawal,No
-2639-UGMAZ,71,56.45,3985.35,One Year,Yes,Bank Withdrawal,No
-4614-NUVZD,1,81.1,103.96,Month-to-Month,Yes,Bank Withdrawal,Yes
-2236-HILPA,62,20.65,1909.75,Two Year,No,Credit Card,No
-6353-BRMMA,54,104.1,7932.700000000001,Month-to-Month,Yes,Bank Withdrawal,No
-6664-FPDAC,56,111.95,7508.66,One Year,Yes,Bank Withdrawal,Yes
-4710-NKCAW,5,64.4,403.75,Month-to-Month,Yes,Credit Card,No
-4342-HFXWS,48,69.7,5167.33,One Year,Yes,Bank Withdrawal,No
-3063-QFSZL,1,55.4,68.41,Month-to-Month,Yes,Bank Withdrawal,Yes
-9470-RTWDV,26,82.0,2995.13,One Year,Yes,Credit Card,No
-5515-AKOAJ,54,100.1,7699.719999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-9489-UTFKA,8,60.9,714.5699999999999,One Year,Yes,Bank Withdrawal,No
-5311-IHLEI,12,50.95,605.75,Month-to-Month,Yes,Bank Withdrawal,No
-5666-MBJPT,65,25.1,3052.95,Two Year,No,Bank Withdrawal,No
-1338-CECEE,41,68.5,3358.36,One Year,Yes,Bank Withdrawal,No
-6635-MYYYZ,30,85.35,3840.7,One Year,Yes,Bank Withdrawal,Yes
-0224-NIJLP,8,20.15,188.46,Two Year,No,Credit Card,No
-5027-QPKTE,7,69.35,564.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-5989-AXPUC,68,118.6,8039.200000000001,Two Year,Yes,Credit Card,No
-7426-WEIJX,60,80.95,5903.370000000001,Two Year,Yes,Bank Withdrawal,No
-5297-MDOIR,63,81.15,7398.629999999999,One Year,Yes,Credit Card,No
-7249-WBIYX,10,85.6,1114.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-5760-IFJOZ,3,107.95,456.1,Month-to-Month,Yes,Mailed Check,No
-9258-CNWAC,71,113.65,8473.52,Two Year,Yes,Credit Card,No
-3199-XGZCY,8,75.25,727.26,Month-to-Month,Yes,Bank Withdrawal,No
-7695-PKLCZ,68,20.5,4716.78,Two Year,No,Credit Card,No
-4106-HADHQ,39,80.0,4575.25,One Year,Yes,Credit Card,Yes
-7996-BPXHY,13,25.0,789.97,Two Year,No,Bank Withdrawal,No
-9385-EHGDO,35,19.85,1053.46,Two Year,No,Credit Card,No
-9135-MGVPY,69,84.7,9216.43,Two Year,Yes,Credit Card,No
-5701-GUXDC,26,35.4,978.6,One Year,Yes,Credit Card,No
-2773-MADBQ,36,53.1,1901.25,Two Year,Yes,Credit Card,No
-7564-GHCVB,72,79.05,6335.58,Two Year,Yes,Bank Withdrawal,No
-0524-IAVZO,30,85.0,2768.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-4693-VWVBO,3,19.55,183.99,Month-to-Month,No,Bank Withdrawal,No
-8565-CLBZW,24,89.85,2836.33,Month-to-Month,Yes,Mailed Check,Yes
-6961-VCPMC,46,80.4,5861.719999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-0422-OHQHQ,15,20.55,815.4000000000001,One Year,No,Credit Card,No
-5640-CAXOA,30,40.35,1187.05,One Year,Yes,Credit Card,No
-7136-IHZJA,40,71.35,4012.8,Month-to-Month,Yes,Credit Card,No
-3696-XRIEN,50,82.5,5220.25,One Year,Yes,Credit Card,No
-8999-BOHSE,11,89.7,1091.26,Month-to-Month,Yes,Bank Withdrawal,Yes
-3537-RYBHH,47,67.45,5450.1900000000005,Two Year,Yes,Credit Card,No
-6599-RCLCJ,47,109.55,5482.6900000000005,Month-to-Month,Yes,Bank Withdrawal,Yes
-4923-ADWXJ,25,65.8,1680.86,Month-to-Month,Yes,Bank Withdrawal,No
-6218-KNUBD,6,59.45,422.88,Month-to-Month,Yes,Bank Withdrawal,No
-2595-KIWPV,27,19.7,1380.86,Two Year,No,Credit Card,No
-3621-CHYVB,57,49.9,2782.4,Month-to-Month,Yes,Bank Withdrawal,No
-5656-MJEFC,42,48.15,2032.3,Two Year,Yes,Credit Card,No
-1094-BKOSX,45,51.0,2264.5,One Year,Yes,Bank Withdrawal,No
-4836-WNFNO,72,25.0,4727.76,Two Year,No,Credit Card,No
-1623-NLDOT,42,33.55,1495.3,One Year,Yes,Mailed Check,Yes
-6621-NRZAK,63,20.0,4163.95,Two Year,No,Credit Card,No
-2481-SBOYW,61,25.0,3453.4,Two Year,No,Credit Card,No
-3549-ZTMNH,12,24.0,583.69,Two Year,No,Bank Withdrawal,No
-4588-YBNIB,1,19.6,24.96,Month-to-Month,No,Credit Card,Yes
-7315-WYOAW,13,100.75,2010.84,Month-to-Month,Yes,Bank Withdrawal,No
-2884-GBPFB,35,70.3,2861.6000000000004,Month-to-Month,Yes,Bank Withdrawal,Yes
-0410-IPFTY,31,83.85,3035.71,Month-to-Month,Yes,Bank Withdrawal,No
-1813-JYWTO,72,80.45,6316.160000000001,Two Year,Yes,Bank Withdrawal,No
-3973-SKMLN,71,19.9,2890.54,Two Year,No,Credit Card,No
-5447-VYTKW,27,53.45,1868.88,Month-to-Month,Yes,Credit Card,No
-3680-CTHUH,60,116.6,9703.9,One Year,Yes,Credit Card,No
-7277-KAMWT,13,20.0,289.38,Two Year,No,Credit Card,No
-6475-VHUIZ,23,54.25,2116.94,Month-to-Month,Yes,Bank Withdrawal,No
-2636-ALXXZ,1,69.6,115.4,Month-to-Month,Yes,Bank Withdrawal,Yes
-5307-UVGNB,53,48.7,2495.2,Month-to-Month,Yes,Bank Withdrawal,No
-1661-CZBAU,48,70.95,5777.68,One Year,Yes,Bank Withdrawal,No
-4274-OWWYO,1,74.35,79.14999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-8080-DDEMJ,1,45.1,60.38,Month-to-Month,Yes,Bank Withdrawal,Yes
-8540-ZQGEA,54,20.05,2869.28,Two Year,No,Credit Card,No
-4795-KTRTH,5,81.0,577.41,Month-to-Month,Yes,Bank Withdrawal,Yes
-6305-YLBMM,69,104.05,7435.88,One Year,Yes,Bank Withdrawal,Yes
-7245-NIIWQ,3,69.85,304.13,Month-to-Month,Yes,Bank Withdrawal,No
-9967-ATRFS,19,19.9,976.12,Month-to-Month,No,Credit Card,No
-5931-FLJJF,7,70.1,559.67,Month-to-Month,Yes,Credit Card,Yes
-9921-QFQUL,23,90.15,2554.86,Month-to-Month,Yes,Credit Card,No
-7721-DVEKZ,1,19.65,43.32,Month-to-Month,No,Credit Card,No
-9415-ZNBSX,70,89.0,8620.0,Two Year,Yes,Bank Withdrawal,No
-8249-THVEC,51,19.4,2916.88,One Year,No,Credit Card,No
-3154-CFSZG,47,90.05,5934.95,Month-to-Month,Yes,Bank Withdrawal,No
-2378-HTWFW,35,91.0,4137.15,Month-to-Month,Yes,Credit Card,No
-5998-VVEJY,26,80.5,2716.96,Month-to-Month,Yes,Bank Withdrawal,Yes
-7820-ZYGNY,63,90.45,6505.73,One Year,Yes,Credit Card,No
-8118-LSUEL,23,106.4,2888.76,Month-to-Month,Yes,Bank Withdrawal,Yes
-9938-EKRGF,15,84.45,1422.4,Month-to-Month,Yes,Mailed Check,No
-2672-HUYVI,6,91.1,526.16,Month-to-Month,Yes,Bank Withdrawal,Yes
-5871-DGTXZ,32,19.8,1936.34,One Year,No,Credit Card,No
-7649-SIJJF,71,80.1,6364.27,Two Year,Yes,Credit Card,No
-8695-ARGXZ,34,75.55,2495.78,Month-to-Month,Yes,Bank Withdrawal,No
-6582-PLFUU,51,19.55,2563.71,Two Year,No,Credit Card,No
-4056-QHXHZ,72,107.45,7771.82,Two Year,Yes,Credit Card,No
-4009-ALQFH,25,99.5,3560.05,Month-to-Month,Yes,Bank Withdrawal,Yes
-6765-MBQNU,26,26.0,1554.27,One Year,No,Credit Card,No
-4611-ANLQC,60,50.05,2911.5,One Year,Yes,Bank Withdrawal,No
-4480-QQRHC,8,74.05,617.59,Two Year,Yes,Bank Withdrawal,No
-0854-UYHZD,13,19.55,814.29,Two Year,No,Mailed Check,No
-1078-TDCRN,3,30.75,82.85,Month-to-Month,Yes,Bank Withdrawal,No
-8203-XJZRC,1,20.25,60.71,Month-to-Month,No,Credit Card,No
-4450-YOOHP,39,50.65,1901.89,Month-to-Month,Yes,Credit Card,No
-5220-AGAAX,68,24.0,1848.58,Two Year,No,Bank Withdrawal,No
-8051-HJRLT,1,70.55,88.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-1936-UAFEH,68,110.25,10629.11,Two Year,Yes,Credit Card,No
-3638-WEABW,58,59.9,6345.94,Two Year,Yes,Credit Card,No
-9053-EJUNL,41,89.2,5359.39,Month-to-Month,Yes,Bank Withdrawal,No
-3258-SYSWS,72,113.8,9622.04,Two Year,Yes,Bank Withdrawal,No
-5201-CBWYG,62,24.8,2498.01,One Year,No,Bank Withdrawal,No
-8780-RSYYU,25,19.2,682.1,Month-to-Month,No,Credit Card,No
-6345-ULYRW,44,88.4,4996.18,One Year,Yes,Credit Card,Yes
-6210-KBBPI,9,99.45,1015.34,Month-to-Month,Yes,Credit Card,Yes
-5561-NWEVX,2,79.2,208.31,Month-to-Month,Yes,Bank Withdrawal,Yes
-4658-HCOHW,21,102.8,2460.2200000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
-3132-TVFDZ,57,44.85,2560.88,Month-to-Month,Yes,Bank Withdrawal,Yes
-8350-NYMVI,39,41.1,1597.05,Month-to-Month,Yes,Bank Withdrawal,No
-3556-BVQGL,20,20.0,799.45,One Year,No,Credit Card,No
-9940-HPQPG,9,91.75,1063.8,Month-to-Month,Yes,Bank Withdrawal,Yes
-3199-NPKCN,67,111.25,9858.66,One Year,Yes,Bank Withdrawal,No
-4316-XCSLJ,17,50.3,1622.17,Month-to-Month,Yes,Credit Card,No
-0794-YVSGE,72,20.3,3356.67,Two Year,No,Bank Withdrawal,No
-5896-NPFWW,3,50.15,208.77,Month-to-Month,Yes,Bank Withdrawal,Yes
-9873-MNDKV,11,44.65,793.01,Month-to-Month,Yes,Credit Card,No
-2302-ANTDP,48,117.45,7504.82,Month-to-Month,Yes,Bank Withdrawal,Yes
-3704-IEAXF,72,53.65,3784.0,Two Year,Yes,Credit Card,No
-2359-QWQUL,39,104.7,4505.740000000001,One Year,Yes,Credit Card,Yes
-4299-SIMNS,9,81.15,1143.5100000000002,Month-to-Month,Yes,Bank Withdrawal,No
-9391-TTOYH,23,19.5,791.74,Month-to-Month,No,Credit Card,No
-4010-YLMVT,56,106.6,7281.07,Month-to-Month,Yes,Credit Card,No
-9681-OXGVC,5,100.5,655.0,Month-to-Month,Yes,Bank Withdrawal,Yes
-5012-YSPJJ,31,54.35,2423.24,Month-to-Month,Yes,Credit Card,No
-8970-ANWXO,23,73.75,2562.29,One Year,Yes,Credit Card,No
-1074-WVEVG,59,20.35,3121.37,One Year,No,Credit Card,No
-6696-YDAYZ,16,20.5,726.39,Two Year,No,Credit Card,No
-8033-VCZGH,50,103.95,6395.3,One Year,Yes,Bank Withdrawal,No
-5198-HQAEN,35,89.7,3219.15,One Year,Yes,Bank Withdrawal,No
-7995-ZHHNZ,42,56.1,3225.32,One Year,Yes,Credit Card,No
-8980-WQFWL,35,62.1,2171.35,Month-to-Month,Yes,Bank Withdrawal,No
-7251-XFOIL,61,89.2,6386.320000000001,Month-to-Month,Yes,Credit Card,No
-4583-PARNH,16,91.55,1787.09,Month-to-Month,Yes,Bank Withdrawal,No
-9867-JCZSP,17,20.75,566.83,One Year,No,Credit Card,No
-3985-HOYPM,26,19.4,687.18,One Year,No,Credit Card,No
-6015-VVHHE,5,83.15,655.2,Month-to-Month,Yes,Credit Card,Yes
-8922-LIEGH,25,89.7,3073.2200000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
-8883-GRDWQ,20,54.0,1502.1,One Year,Yes,Credit Card,No
-0577-WHMEV,16,90.7,1820.18,Month-to-Month,Yes,Bank Withdrawal,No
-3842-QTGDL,16,80.75,2057.3,Month-to-Month,Yes,Bank Withdrawal,No
-4023-RTIQM,31,50.4,1580.1,One Year,Yes,Credit Card,No
-7771-CFQRQ,47,63.8,4500.07,Two Year,Yes,Bank Withdrawal,No
-8573-JGCZW,17,19.65,1163.98,One Year,No,Bank Withdrawal,No
-8835-VSDSE,2,70.7,160.97,Month-to-Month,Yes,Bank Withdrawal,Yes
-2615-YVMYX,71,107.5,10025.44,Month-to-Month,Yes,Bank Withdrawal,No
-5339-PXDVH,4,90.65,494.23,Month-to-Month,Yes,Bank Withdrawal,No
-3387-PLKUI,13,18.8,468.87,Month-to-Month,No,Credit Card,No
-7853-WNZSY,1,19.75,21.36,Month-to-Month,No,Credit Card,No
-4430-UZIPO,3,36.85,108.7,Month-to-Month,Yes,Mailed Check,Yes
-4138-NAXED,51,81.0,6285.18,Month-to-Month,Yes,Bank Withdrawal,No
-3133-PZNSR,72,97.75,8488.48,Two Year,Yes,Credit Card,No
-5795-BKOYE,69,59.1,5133.82,One Year,Yes,Bank Withdrawal,No
-6892-XPFPU,24,104.25,3628.14,Month-to-Month,Yes,Bank Withdrawal,Yes
-5567-WSELE,3,94.6,376.48,Month-to-Month,Yes,Bank Withdrawal,Yes
-6670-MFRPK,69,79.2,6908.289999999999,Two Year,Yes,Credit Card,No
-7351-MHQVU,6,50.95,307.6,Month-to-Month,Yes,Credit Card,No
-5304-EFJLP,72,111.65,9351.09,Two Year,Yes,Bank Withdrawal,No
-4007-NHVHI,56,96.85,7833.17,Two Year,Yes,Bank Withdrawal,No
-9896-UYMIE,66,114.3,7668.82,One Year,Yes,Bank Withdrawal,No
-3744-ZBHON,3,20.2,161.38,Month-to-Month,No,Bank Withdrawal,No
-7850-VWJUU,23,75.0,2331.42,Month-to-Month,Yes,Bank Withdrawal,No
-6032-IGALN,1,25.1,25.1,Month-to-Month,Yes,Mailed Check,Yes
-1293-HHSHJ,35,21.1,1558.7199999999998,One Year,No,Credit Card,No
-5842-POCOP,5,88.9,662.0,Month-to-Month,Yes,Mailed Check,Yes
-5442-BHQNG,2,70.35,228.79,Month-to-Month,Yes,Bank Withdrawal,No
-3452-FLHYD,25,20.95,1122.15,One Year,No,Bank Withdrawal,No
-5575-TPIZQ,46,89.15,5982.05,Month-to-Month,Yes,Credit Card,No
-4900-MSOMT,72,80.2,9250.84,Two Year,Yes,Bank Withdrawal,No
-4059-IIEBK,7,78.55,761.08,Month-to-Month,Yes,Bank Withdrawal,No
-5569-IDSEY,71,105.7,9538.96,One Year,Yes,Bank Withdrawal,No
-1427-VERSM,56,98.7,6061.5,Month-to-Month,Yes,Bank Withdrawal,No
-2190-BCXEC,40,78.85,4725.65,Month-to-Month,Yes,Credit Card,No
-1544-JJMYL,27,69.35,2909.83,One Year,Yes,Credit Card,No
-6542-LWGXJ,3,25.0,78.25,Month-to-Month,Yes,Credit Card,No
-2242-MFOTG,33,80.1,3451.7300000000005,One Year,Yes,Bank Withdrawal,No
-4361-JEIVL,1,44.4,51.54,Month-to-Month,Yes,Bank Withdrawal,Yes
-9140-CZQZZ,68,79.6,8776.400000000001,Two Year,Yes,Bank Withdrawal,No
-6447-GORXK,31,25.0,766.8000000000001,Month-to-Month,Yes,Credit Card,No
-2954-PIBKO,69,64.15,7045.820000000001,Two Year,Yes,Credit Card,No
-6574-MCOEH,33,79.15,3593.87,One Year,Yes,Bank Withdrawal,No
-6386-SZZKH,49,107.95,5609.25,Two Year,Yes,Bank Withdrawal,Yes
-2284-VFLKH,49,99.25,6583.37,One Year,Yes,Credit Card,No
-6234-PFPXL,22,95.9,3018.59,Month-to-Month,Yes,Credit Card,No
-3891-NLXJB,37,40.55,1440.85,Two Year,Yes,Credit Card,No
-0392-BZIUW,72,105.0,8063.56,Two Year,Yes,Credit Card,No
-6885-PKOAM,71,85.75,8397.48,Two Year,Yes,Credit Card,No
-6458-CYIDZ,5,80.7,556.1500000000001,Month-to-Month,Yes,Bank Withdrawal,No
-6051-PTVNS,55,19.15,2521.6,One Year,No,Credit Card,No
-5268-DSMNQ,62,97.95,6643.97,One Year,Yes,Credit Card,No
-3969-GYXEL,11,76.4,1240.42,Month-to-Month,Yes,Bank Withdrawal,No
-2004-OCQXK,1,81.95,126.89,Month-to-Month,Yes,Bank Withdrawal,Yes
-2018-QKYGT,1,81.05,117.37,Month-to-Month,Yes,Bank Withdrawal,No
-8775-ERLNB,1,74.3,92.14,Two Year,Yes,Bank Withdrawal,No
-2845-KDHVX,64,68.3,5869.360000000001,Two Year,Yes,Credit Card,No
-2144-BFDSO,50,108.75,5890.9,Month-to-Month,Yes,Bank Withdrawal,No
-2188-SXWVT,34,55.0,3352.9300000000003,One Year,Yes,Credit Card,No
-9851-KIELU,10,110.1,1223.6,Month-to-Month,Yes,Bank Withdrawal,Yes
-3530-CRZSB,7,20.65,264.68,Month-to-Month,No,Credit Card,No
-3181-VTHOE,70,51.05,3755.15,One Year,Yes,Bank Withdrawal,No
-8709-KRDVL,33,100.0,3867.41,Month-to-Month,Yes,Bank Withdrawal,No
-2001-EWBQU,60,104.7,8612.0,Two Year,Yes,Bank Withdrawal,No
-3387-VATUS,5,94.85,663.55,Month-to-Month,Yes,Bank Withdrawal,Yes
-9074-KGVOX,50,39.45,2021.35,Month-to-Month,Yes,Credit Card,No
-0810-BDHAW,24,78.4,2721.28,One Year,Yes,Bank Withdrawal,No
-8250-ZNGGW,5,59.9,527.8000000000001,Two Year,Yes,Credit Card,No
-5047-LHVLY,1,50.15,89.93,Month-to-Month,Yes,Mailed Check,Yes
-4980-URKXC,36,20.85,1174.01,One Year,No,Bank Withdrawal,No
-8224-KDLKN,72,25.0,3109.78,Two Year,No,Bank Withdrawal,No
-9633-DENPU,47,58.6,2873.8,Month-to-Month,Yes,Bank Withdrawal,No
-5935-FCCNB,17,94.2,2118.98,Two Year,Yes,Bank Withdrawal,No
-4283-IVYCI,9,64.95,795.5699999999999,Month-to-Month,Yes,Credit Card,No
-7609-NRNCA,17,19.55,1001.99,One Year,No,Credit Card,No
-1976-CFOCS,1,46.0,53.74,Month-to-Month,Yes,Bank Withdrawal,Yes
-6486-LHTMA,31,90.7,4207.56,One Year,Yes,Bank Withdrawal,No
-1268-ASBGA,16,85.35,1534.0300000000002,Month-to-Month,Yes,Credit Card,Yes
-9139-TWBAS,26,47.85,1270.5,One Year,Yes,Bank Withdrawal,No
-5961-VUSRV,12,19.35,419.99,One Year,No,Bank Withdrawal,No
-7912-SYRQT,7,75.1,685.88,Month-to-Month,Yes,Bank Withdrawal,Yes
-1226-JZNKR,8,19.8,387.01,One Year,No,Bank Withdrawal,No
-6916-HIJSE,65,84.85,8172.299999999999,Two Year,Yes,Bank Withdrawal,No
-8066-POXGX,13,35.1,446.1,Month-to-Month,Yes,Bank Withdrawal,Yes
-8191-XWSZG,52,20.65,2195.55,One Year,No,Mailed Check,No
-6032-KRXXO,30,90.25,3657.15,Month-to-Month,Yes,Bank Withdrawal,Yes
-9631-XEYKE,3,50.4,226.47,Month-to-Month,Yes,Bank Withdrawal,No
-2739-CACDQ,17,82.65,1488.07,One Year,Yes,Credit Card,No
-0074-HDKDG,25,61.6,1727.35,One Year,Yes,Bank Withdrawal,No
-3227-WLKLI,65,91.55,6621.099999999999,Two Year,Yes,Bank Withdrawal,No
-3523-BRGUW,26,19.3,1271.59,One Year,No,Credit Card,No
-5035-PGZXH,56,106.8,7760.48,One Year,Yes,Bank Withdrawal,No
-5626-MGTUK,20,89.1,2388.42,Month-to-Month,Yes,Bank Withdrawal,No
-9700-ISPUP,10,65.5,875.8,Month-to-Month,Yes,Bank Withdrawal,No
-9552-TGUZV,8,75.0,823.46,Month-to-Month,Yes,Credit Card,No
-6954-OOYZZ,18,44.35,1594.61,Month-to-Month,Yes,Bank Withdrawal,No
-1769-GRUIK,18,71.1,1447.43,Month-to-Month,Yes,Bank Withdrawal,No
-6543-CPZMK,9,29.95,258.95,Month-to-Month,Yes,Bank Withdrawal,Yes
-7684-XSZIY,72,24.3,3113.49,Two Year,No,Bank Withdrawal,No
-6288-CHQJB,54,69.95,5393.03,Two Year,Yes,Bank Withdrawal,No
-6464-KEXXH,8,25.25,186.3,Month-to-Month,Yes,Credit Card,No
-4656-CAURT,69,23.95,3247.66,Two Year,No,Bank Withdrawal,No
-8019-ENHXU,42,99.45,5702.89,Month-to-Month,Yes,Bank Withdrawal,Yes
-6259-WJQLC,32,81.1,2635.84,One Year,Yes,Credit Card,No
-1763-WQFUK,3,50.5,226.89,Month-to-Month,Yes,Mailed Check,No
-9495-REDIY,25,40.65,970.55,One Year,Yes,Credit Card,No
-1134-YWTYF,27,53.8,2509.8099999999995,Month-to-Month,Yes,Bank Withdrawal,No
-9992-RRAMN,22,85.1,2230.1,Month-to-Month,Yes,Bank Withdrawal,Yes
-6139-ZZRBQ,64,20.05,1517.41,Two Year,No,Bank Withdrawal,No
-4628-CTTLA,57,39.3,2191.45,Month-to-Month,Yes,Bank Withdrawal,Yes
-1722-LDZJS,53,20.2,2151.4700000000003,One Year,No,Credit Card,No
-7129-ACFOG,5,53.8,540.95,Month-to-Month,Yes,Bank Withdrawal,No
-7055-VKGDA,54,105.4,8342.32,One Year,Yes,Credit Card,Yes
-5153-RTHKF,34,85.35,3696.96,Month-to-Month,Yes,Bank Withdrawal,No
-9060-HJJRW,51,56.4,2928.5,One Year,Yes,Credit Card,No
-4945-RVMTE,28,59.55,2737.61,Month-to-Month,Yes,Bank Withdrawal,No
-7422-WNBTY,33,93.35,4140.08,Month-to-Month,Yes,Bank Withdrawal,No
-5630-IXDXV,47,106.35,5532.4800000000005,Month-to-Month,Yes,Bank Withdrawal,No
-5923-GXUOC,10,104.4,1165.25,Month-to-Month,Yes,Bank Withdrawal,Yes
-7660-HDPJV,1,69.2,79.28,Month-to-Month,Yes,Bank Withdrawal,Yes
-3190-XFANI,49,100.6,5999.179999999999,One Year,Yes,Bank Withdrawal,Yes
-6181-AXXYF,72,24.75,5292.78,Two Year,No,Credit Card,No
-6559-RAKOZ,49,97.95,5702.879999999999,One Year,Yes,Bank Withdrawal,No
-5351-QESIO,1,24.2,24.2,Month-to-Month,Yes,Mailed Check,No
-0842-IWYCP,46,44.95,4023.62,Month-to-Month,Yes,Bank Withdrawal,No
-7733-UDMTP,57,55.0,3094.05,Two Year,Yes,Bank Withdrawal,No
-2292-XQWSV,40,60.3,2448.5,One Year,Yes,Credit Card,No
-4226-KKDON,8,66.65,767.35,Month-to-Month,Yes,Bank Withdrawal,No
-6235-VDHOM,5,28.45,131.05,Month-to-Month,Yes,Bank Withdrawal,Yes
-3774-VBNXY,64,20.2,3597.11,Two Year,No,Credit Card,No
-2525-GVKQU,60,20.6,3917.2,Two Year,No,Credit Card,No
-6365-HITVU,71,87.25,9742.38,Two Year,Yes,Credit Card,No
-2523-EWWZL,27,76.1,3134.3500000000004,Month-to-Month,Yes,Bank Withdrawal,No
-8739-XNIKG,5,84.0,667.2,Month-to-Month,Yes,Bank Withdrawal,No
-0958-YHXGP,7,69.9,714.23,Month-to-Month,Yes,Credit Card,No
-3473-XIIIT,16,100.0,2140.03,Month-to-Month,Yes,Bank Withdrawal,Yes
-3049-NDXFL,1,85.8,120.27,Month-to-Month,Yes,Credit Card,Yes
-4277-PVRAN,8,80.1,970.42,Month-to-Month,Yes,Bank Withdrawal,Yes
-5619-XZZKR,4,19.95,95.64,One Year,No,Credit Card,No
-9190-MFJLN,19,95.9,2400.53,Month-to-Month,Yes,Credit Card,Yes
-6088-BXMRG,32,98.85,3858.88,Month-to-Month,Yes,Bank Withdrawal,No
-6174-NRBTZ,46,30.75,1489.3,One Year,Yes,Bank Withdrawal,No
-7173-TETGO,72,78.5,7932.889999999999,Two Year,Yes,Bank Withdrawal,No
-0354-VXMJC,23,19.6,1209.57,Two Year,No,Credit Card,No
-4694-PHWFW,8,19.95,537.86,Month-to-Month,No,Mailed Check,No
-0412-UCCNP,55,59.2,3851.25,Two Year,Yes,Bank Withdrawal,No
-0133-BMFZO,2,86.25,255.27,Month-to-Month,Yes,Bank Withdrawal,Yes
-0682-USIXD,21,86.05,2129.91,Month-to-Month,Yes,Bank Withdrawal,No
-6907-FLBER,1,54.3,98.32,Month-to-Month,Yes,Bank Withdrawal,No
-9391-YZEJW,62,94.0,7759.18,One Year,Yes,Bank Withdrawal,No
-4654-ULTTN,70,74.8,5895.4,Two Year,Yes,Credit Card,No
-4013-GUXND,1,20.8,68.94,Month-to-Month,No,Credit Card,No
-0680-DFNNY,15,101.1,2114.55,Month-to-Month,Yes,Bank Withdrawal,Yes
-7673-LPRNY,23,78.55,2947.66,One Year,Yes,Bank Withdrawal,No
-4139-SUGLD,31,35.4,1077.5,Month-to-Month,Yes,Bank Withdrawal,Yes
-1428-IEDPR,52,109.3,6869.15,Two Year,Yes,Bank Withdrawal,No
-4211-MMAZN,1,20.25,43.41,Month-to-Month,No,Mailed Check,Yes
-9734-YWGEX,9,98.3,1272.34,Month-to-Month,Yes,Credit Card,Yes
-3838-OZURD,66,105.0,7613.73,Month-to-Month,Yes,Credit Card,Yes
-6161-ERDGD,71,85.45,7962.96,One Year,Yes,Bank Withdrawal,No
-6521-YYTYI,1,93.3,101.29,Month-to-Month,Yes,Bank Withdrawal,Yes
-2466-FCCPT,20,19.7,541.8,One Year,No,Bank Withdrawal,No
-8143-ETQTI,23,19.65,494.79,Two Year,No,Credit Card,No
-6250-CGGUN,54,84.4,6139.6900000000005,One Year,Yes,Bank Withdrawal,No
-9408-SSNVZ,4,70.15,364.26,Month-to-Month,Yes,Bank Withdrawal,Yes
-0843-WTBXE,53,85.45,5388.04,Month-to-Month,Yes,Bank Withdrawal,Yes
-3932-IJWDZ,45,103.65,5861.6,Month-to-Month,Yes,Bank Withdrawal,No
-6595-COKXZ,1,44.45,92.76,Month-to-Month,Yes,Mailed Check,Yes
-8659-HDIYE,64,74.65,6595.110000000001,Two Year,Yes,Credit Card,No
-2982-IHMFT,1,74.45,114.06,Month-to-Month,Yes,Credit Card,Yes
-7056-IMHCC,53,101.9,5970.219999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-9780-FKVVF,6,59.15,457.36,Month-to-Month,Yes,Bank Withdrawal,No
-6656-JWRQX,1,30.55,70.55,Month-to-Month,Yes,Credit Card,No
-3617-XLSGQ,66,109.25,8489.76,Two Year,Yes,Bank Withdrawal,No
-7359-PTSXY,1,45.75,69.99,Month-to-Month,Yes,Bank Withdrawal,Yes
-8779-YIQQA,21,19.8,728.1,One Year,No,Credit Card,No
-0388-EOPEX,2,74.4,158.98000000000002,Month-to-Month,Yes,Bank Withdrawal,Yes
-9444-JTXHZ,1,76.2,161.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-2013-SGDXK,1,84.3,95.93,Month-to-Month,Yes,Bank Withdrawal,Yes
-7493-TPUWZ,1,79.15,103.63,Month-to-Month,Yes,Bank Withdrawal,Yes
-5850-BDWCY,6,20.2,382.73,Month-to-Month,No,Credit Card,No
-0343-QLUZP,60,39.6,2386.04,Two Year,Yes,Bank Withdrawal,No
-2025-JKFWI,13,99.0,1615.52,Month-to-Month,Yes,Credit Card,Yes
-8884-ADFVN,7,101.95,943.47,Month-to-Month,Yes,Bank Withdrawal,Yes
-7516-GMHUV,50,105.05,7208.3,Two Year,Yes,Credit Card,No
-5756-OZRIO,61,64.05,5991.24,One Year,Yes,Bank Withdrawal,No
-3308-DGHKL,69,19.3,2671.96,Two Year,No,Bank Withdrawal,No
-2480-JZOSN,1,20.65,55.89,Month-to-Month,No,Credit Card,No
-0386-CWRGM,46,19.4,3152.85,Two Year,No,Credit Card,No
-9115-YQHGA,40,51.1,3472.5,Month-to-Month,Yes,Bank Withdrawal,No
-7872-BAAZR,53,19.55,2614.33,One Year,No,Bank Withdrawal,No
-8930-XOTDP,18,55.95,1415.26,Month-to-Month,Yes,Credit Card,No
-6317-YPKDH,1,29.95,29.95,Month-to-Month,Yes,Bank Withdrawal,Yes
-8050-WYBND,22,49.45,1031.4,One Year,Yes,Credit Card,No
-3669-OYSJI,1,46.2,94.78,Month-to-Month,Yes,Credit Card,Yes
-4391-LNRXK,22,94.95,3200.34,Month-to-Month,Yes,Bank Withdrawal,No
-0289-IVARM,35,60.55,3550.95,Month-to-Month,Yes,Bank Withdrawal,No
-1596-BBVTG,35,75.35,3512.4500000000003,Month-to-Month,Yes,Credit Card,Yes
-4002-BQWPQ,25,81.75,2658.8,Month-to-Month,Yes,Bank Withdrawal,No
-6743-HHQPF,42,25.1,1097.15,Month-to-Month,Yes,Credit Card,No
-2091-MJTFX,30,51.2,1561.5,Month-to-Month,Yes,Credit Card,Yes
-2111-DWYHN,1,21.1,39.91,Month-to-Month,No,Credit Card,No
-0281-CNTZX,63,19.95,3651.48,Two Year,No,Bank Withdrawal,No
-8313-NDOIA,24,104.15,3465.61,Month-to-Month,Yes,Bank Withdrawal,No
-2996-XAUVF,70,40.05,2799.75,Two Year,Yes,Mailed Check,No
-1009-IRMNA,7,20.0,249.88,Month-to-Month,No,Bank Withdrawal,Yes
-9046-JBFWA,27,19.15,1357.0700000000002,Month-to-Month,No,Credit Card,No
-1550-LOAHA,32,84.15,3785.31,Month-to-Month,Yes,Bank Withdrawal,Yes
-8069-YQQAJ,14,31.1,419.7,Month-to-Month,Yes,Mailed Check,No
-6549-BTYPG,60,60.8,3603.45,Two Year,Yes,Credit Card,No
-4804-NCPET,19,20.2,989.7,Two Year,No,Credit Card,No
-2080-CAZNM,41,104.4,4393.48,Month-to-Month,Yes,Bank Withdrawal,No
-1958-RNRKS,30,49.9,1708.75,Month-to-Month,Yes,Bank Withdrawal,No
-7409-JURKQ,53,111.8,8026.21,One Year,Yes,Bank Withdrawal,No
-6663-JOCQO,31,75.25,3243.3700000000003,One Year,Yes,Bank Withdrawal,No
-9163-GHAYE,15,48.85,1212.0,Month-to-Month,Yes,Bank Withdrawal,No
-0742-MOABM,4,50.05,218.03,Month-to-Month,Yes,Credit Card,Yes
-0975-UYDTX,26,90.1,2931.1400000000003,One Year,Yes,Credit Card,No
-2055-BFOCC,63,84.0,7890.5,One Year,Yes,Bank Withdrawal,No
-2528-HFYZX,17,76.45,1251.25,Month-to-Month,Yes,Bank Withdrawal,Yes
-5025-GOOKI,20,18.9,1024.85,Month-to-Month,No,Credit Card,No
-9500-IWPXQ,61,79.4,7289.83,One Year,Yes,Bank Withdrawal,No
-3088-FVYWK,53,25.55,3064.16,Two Year,No,Credit Card,No
-1820-DJFPH,72,24.05,5186.030000000001,Two Year,No,Bank Withdrawal,No
-6777-TGHTM,53,106.95,7364.9,One Year,Yes,Credit Card,Yes
-8439-LTUGF,10,20.0,389.6,Month-to-Month,No,Credit Card,No
-3858-XHYJO,40,105.75,5116.55,One Year,Yes,Bank Withdrawal,No
-3308-JSGML,59,64.05,3886.85,Two Year,Yes,Credit Card,No
-3824-RHKVR,17,19.7,718.77,Month-to-Month,No,Credit Card,No
-9512-PHSMG,10,20.55,356.95,Month-to-Month,No,Credit Card,No
-2533-QVMSK,61,94.1,7281.64,Two Year,Yes,Bank Withdrawal,Yes
-3982-DQLUS,65,85.75,6279.56,Two Year,Yes,Bank Withdrawal,No
-4451-RWASJ,15,19.5,980.15,One Year,No,Credit Card,No
-5010-IPEAQ,67,54.2,3623.95,Two Year,Yes,Credit Card,No
-1403-LKLIK,33,20.1,1516.6,One Year,No,Credit Card,No
-1396-QWFBJ,21,74.05,1672.17,Month-to-Month,Yes,Bank Withdrawal,Yes
-2321-OMBXY,38,80.3,4659.97,One Year,Yes,Credit Card,Yes
-6681-ZSEXG,56,59.5,5380.049999999999,Two Year,Yes,Credit Card,No
-1004-NOZNR,56,94.8,5856.22,One Year,Yes,Credit Card,No
-5019-GQVCR,43,84.85,4024.43,Two Year,Yes,Bank Withdrawal,No
-9685-WKZGT,14,74.95,1225.94,Month-to-Month,Yes,Bank Withdrawal,Yes
-2931-VUVJN,59,94.05,6643.16,One Year,Yes,Bank Withdrawal,No
-1513-XNPPH,12,89.4,1305.17,Month-to-Month,Yes,Bank Withdrawal,Yes
-4088-YLDSU,55,104.15,6326.6,One Year,Yes,Bank Withdrawal,Yes
-7156-MXBJE,43,85.1,3799.32,One Year,Yes,Credit Card,No
-6752-APNJL,42,54.5,3096.21,Month-to-Month,Yes,Credit Card,No
-9402-ROUMJ,67,100.25,6892.68,One Year,Yes,Bank Withdrawal,No
-1930-QPBVZ,68,95.1,7315.12,Two Year,Yes,Bank Withdrawal,No
-6818-WOBHJ,68,89.6,7768.44,Month-to-Month,Yes,Bank Withdrawal,Yes
-7750-EYXWZ,12,60.65,702.89,One Year,Yes,Bank Withdrawal,No
-6652-YFFJO,11,64.9,865.26,Month-to-Month,Yes,Bank Withdrawal,No
-6429-SHBCB,19,69.6,1655.99,Month-to-Month,Yes,Mailed Check,No
-0224-HJAPT,5,47.15,333.20000000000005,Month-to-Month,Yes,Bank Withdrawal,Yes
-7246-ZGQDF,1,54.5,87.71000000000001,Month-to-Month,Yes,Bank Withdrawal,No
-9214-EKVXR,1,44.0,70.15,Month-to-Month,Yes,Credit Card,No
-3703-VAVCL,2,90.0,283.89,Month-to-Month,Yes,Credit Card,Yes
-0455-XFASS,3,69.55,171.40999999999997,Month-to-Month,Yes,Bank Withdrawal,No
-3320-VEOYC,14,95.6,1799.98,Month-to-Month,Yes,Bank Withdrawal,No
-6122-EFVKN,24,35.75,830.8,Two Year,Yes,Credit Card,No
-7025-IWFHT,41,89.55,5583.77,One Year,Yes,Bank Withdrawal,No
-8681-ICONS,29,20.65,1369.41,Month-to-Month,No,Mailed Check,No
-8734-DKSTZ,10,85.95,923.6,Month-to-Month,Yes,Bank Withdrawal,No
-1942-OQFRW,1,44.0,57.4,Month-to-Month,Yes,Bank Withdrawal,No
-9805-FILKB,46,20.2,1062.72,One Year,No,Bank Withdrawal,No
-2560-WBWXF,68,24.15,4068.57,Two Year,No,Bank Withdrawal,No
-2314-TNDJQ,72,55.65,3880.05,Two Year,Yes,Credit Card,No
-8010-EZLOU,15,80.2,1398.45,Month-to-Month,Yes,Bank Withdrawal,Yes
-3511-APPBJ,23,99.95,3257.37,One Year,Yes,Credit Card,No
-9027-YFHQJ,7,25.05,468.86,Month-to-Month,No,Bank Withdrawal,No
-8414-MYSHR,5,91.4,472.7,Month-to-Month,Yes,Bank Withdrawal,Yes
-1814-DKOLC,5,25.45,161.8,Month-to-Month,No,Credit Card,No
-2506-TNFCO,1,69.55,82.00999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
-5071-FBJFS,4,50.3,395.66,Month-to-Month,Yes,Bank Withdrawal,No
-2408-WITXK,10,34.7,329.8,Month-to-Month,Yes,Bank Withdrawal,Yes
-8270-RKSAP,9,70.5,964.29,Month-to-Month,Yes,Bank Withdrawal,No
-8152-VETUR,72,97.7,8928.18,Two Year,Yes,Credit Card,No
-8481-YYXWG,5,89.35,512.25,Month-to-Month,Yes,Bank Withdrawal,Yes
-5939-XAIXZ,19,56.1,1734.62,Month-to-Month,Yes,Credit Card,No
-3398-FSHON,12,91.3,1502.62,Month-to-Month,Yes,Bank Withdrawal,Yes
-0486-LGCCH,11,19.65,674.1099999999999,Two Year,No,Credit Card,No
-9323-HGFWY,27,101.9,3221.69,One Year,Yes,Credit Card,No
-5076-YVXCM,51,83.4,6491.61,Month-to-Month,Yes,Bank Withdrawal,No
-9256-JTBNZ,11,20.3,784.4200000000001,Month-to-Month,No,Bank Withdrawal,No
-0774-IFUVM,11,65.15,907.16,Month-to-Month,Yes,Bank Withdrawal,No
-1679-JRFBR,70,108.15,8334.45,One Year,Yes,Credit Card,No
-8067-NIOYM,24,21.1,985.05,Two Year,No,Credit Card,No
-2683-BPJSO,29,84.45,3289.83,Month-to-Month,Yes,Bank Withdrawal,Yes
-7926-IJOOU,1,19.3,35.66,Month-to-Month,No,Credit Card,No
-3097-FQTVJ,41,20.0,1223.99,Two Year,No,Mailed Check,No
-2079-FBMZK,6,69.25,654.56,Month-to-Month,Yes,Mailed Check,Yes
-6506-EYCNH,28,19.55,987.6,Month-to-Month,No,Bank Withdrawal,No
-7587-AOVVU,27,100.75,3173.44,Month-to-Month,Yes,Bank Withdrawal,No
-2674-MIAHT,4,80.3,479.16,Month-to-Month,Yes,Credit Card,No
-8775-CEBBJ,9,44.2,780.6300000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-2999-AANRQ,21,71.05,2012.29,Two Year,Yes,Credit Card,No
-4877-EVATK,1,20.0,66.77000000000001,Month-to-Month,No,Mailed Check,Yes
-0722-TROQR,4,74.9,426.67,Month-to-Month,Yes,Bank Withdrawal,Yes
-8752-IMQOS,5,20.1,111.1,One Year,No,Credit Card,No
-9912-OMZDS,59,106.15,8334.77,One Year,Yes,Bank Withdrawal,No
-7103-ZGVNT,69,73.7,5426.81,One Year,Yes,Credit Card,No
-3221-CJMSG,24,51.1,1325.52,Month-to-Month,Yes,Credit Card,No
-0139-IVFJG,2,90.35,199.8,Month-to-Month,Yes,Bank Withdrawal,No
-2606-PKWJB,40,40.25,1564.05,One Year,Yes,Credit Card,No
-0877-SDMBN,54,103.95,7986.43,One Year,Yes,Bank Withdrawal,Yes
-5549-ZGHFB,50,24.95,2376.45,Two Year,No,Credit Card,No
-3045-XETSH,10,94.85,1386.05,Month-to-Month,Yes,Bank Withdrawal,Yes
-8065-QBYTO,71,99.65,7458.86,One Year,Yes,Credit Card,No
-0107-WESLM,1,19.85,51.620000000000005,Month-to-Month,No,Bank Withdrawal,Yes
-2485-ITVKB,2,35.1,78.75,Month-to-Month,Yes,Bank Withdrawal,Yes
-6143-JQKEA,10,45.8,590.7,Month-to-Month,Yes,Credit Card,No
-0487-CRLZF,49,74.45,4089.89,Two Year,Yes,Bank Withdrawal,No
-1218-VKFPE,12,19.0,467.31,Month-to-Month,No,Credit Card,Yes
-9847-HNVGP,17,19.95,751.07,One Year,No,Credit Card,No
-2146-EGVDT,59,19.3,2701.33,Two Year,No,Credit Card,No
-0956-SYCWG,13,19.65,675.49,One Year,No,Bank Withdrawal,No
-7503-MIOGA,72,89.85,10190.07,Two Year,Yes,Bank Withdrawal,No
-3173-WSSUE,71,19.7,3003.41,Two Year,No,Credit Card,No
-7266-GSSJX,11,20.45,434.17,Month-to-Month,No,Bank Withdrawal,No
-1746-TGTWV,1,75.35,114.24,Month-to-Month,Yes,Credit Card,No
-3801-HMYNL,1,89.15,121.5,Month-to-Month,Yes,Mailed Check,Yes
-4439-YRNVD,10,36.25,374.0,Month-to-Month,Yes,Bank Withdrawal,No
-2921-XWDJH,38,83.45,3252.13,Two Year,Yes,Bank Withdrawal,No
-8285-ABVLB,70,19.85,4158.76,Two Year,No,Credit Card,No
-0799-DDIHE,15,46.3,1003.5,Month-to-Month,Yes,Bank Withdrawal,No
-9360-OMDZZ,24,94.1,3162.93,Month-to-Month,Yes,Bank Withdrawal,No
-1436-ZMJAN,10,67.8,1023.95,Month-to-Month,Yes,Credit Card,No
-0013-SMEOE,71,109.7,8611.41,Two Year,Yes,Bank Withdrawal,No
-6402-SSEJG,25,61.05,1540.2,One Year,Yes,Bank Withdrawal,No
-3092-IGHWF,67,87.4,7821.6,One Year,Yes,Bank Withdrawal,Yes
-4135-FRWKJ,55,76.25,6055.9,One Year,Yes,Bank Withdrawal,No
-4578-PHJYZ,52,68.75,3752.51,One Year,Yes,Bank Withdrawal,No
-8746-BFOAJ,21,20.5,917.38,One Year,No,Bank Withdrawal,No
-8705-DWKTI,52,83.8,4709.24,Month-to-Month,Yes,Credit Card,No
-4800-CZMPC,48,103.25,5342.83,One Year,Yes,Credit Card,Yes
-3569-VLDHH,66,75.1,6960.0,One Year,Yes,Bank Withdrawal,No
-1666-JZPZT,27,49.0,1363.98,Month-to-Month,Yes,Mailed Check,No
-2908-WGAXL,56,24.95,3096.26,Two Year,No,Credit Card,No
-9878-TNQGW,2,80.95,205.81,Month-to-Month,Yes,Bank Withdrawal,Yes
-3580-GICBM,61,24.2,3570.4400000000005,Two Year,No,Credit Card,No
-2737-YNGYW,2,80.55,251.88,Month-to-Month,Yes,Bank Withdrawal,Yes
-5213-TWWJU,28,91.0,3892.87,Month-to-Month,Yes,Bank Withdrawal,No
-3957-LXOLK,28,106.15,3423.26,Month-to-Month,Yes,Bank Withdrawal,Yes
-9313-CDOGY,38,19.6,1635.38,Month-to-Month,No,Bank Withdrawal,No
-3146-MSEGF,72,88.05,7900.209999999999,Two Year,Yes,Credit Card,No
-6569-KTMDU,1,19.1,24.12,Month-to-Month,No,Mailed Check,No
-1269-FOYWN,44,20.0,2482.69,One Year,No,Bank Withdrawal,No
-7760-OYPDY,2,80.65,175.85,Month-to-Month,Yes,Bank Withdrawal,Yes
-8677-HDZEE,56,105.45,6056.95,Month-to-Month,Yes,Bank Withdrawal,No
-6961-MJKBO,47,20.45,1253.67,Two Year,No,Bank Withdrawal,No
-1216-JWVUX,25,75.5,2012.55,Month-to-Month,Yes,Bank Withdrawal,No
-7979-CORPM,24,90.55,3144.87,Month-to-Month,Yes,Credit Card,Yes
-7014-ZZXAW,71,24.25,2315.86,Two Year,No,Credit Card,No
-0733-VUNUW,24,55.65,1676.31,Month-to-Month,Yes,Bank Withdrawal,Yes
-2037-XJFUP,33,95.8,4476.15,One Year,Yes,Bank Withdrawal,Yes
-2181-TIDSV,68,19.95,2646.25,Two Year,No,Bank Withdrawal,No
-6725-TPKJO,44,20.05,2921.26,Two Year,No,Credit Card,No
-2267-FPIMA,50,94.4,5793.9,Month-to-Month,Yes,Credit Card,No
-2484-DGXPZ,31,19.55,1591.12,Month-to-Month,No,Credit Card,Yes
-7486-KSRVI,43,100.0,6044.46,One Year,Yes,Bank Withdrawal,Yes
-5980-BDHPY,72,87.1,7095.54,Two Year,Yes,Bank Withdrawal,No
-5678-VFNEQ,71,104.1,7723.94,One Year,Yes,Credit Card,No
-3982-JGSFD,36,20.35,1153.77,One Year,No,Credit Card,No
-8314-HTWVE,7,19.85,390.97,Two Year,No,Credit Card,No
-2669-OIDSD,48,100.05,4845.51,Month-to-Month,Yes,Credit Card,No
-7268-WNTCP,62,20.45,1413.29,Two Year,No,Bank Withdrawal,No
-6821-BUXUX,13,96.65,1465.76,Month-to-Month,Yes,Bank Withdrawal,Yes
-0278-YXOOG,5,21.05,285.15,Month-to-Month,No,Credit Card,Yes
-5730-RIITO,43,33.45,1540.25,Two Year,Yes,Credit Card,No
-1410-RSCMR,7,71.35,865.6099999999999,Month-to-Month,Yes,Credit Card,No
-1663-MHLHE,1,19.2,55.08,Month-to-Month,No,Credit Card,No
-2300-RQGOI,38,20.05,2323.44,Two Year,No,Credit Card,No
-4765-OXPPD,9,65.0,720.1999999999999,Month-to-Month,Yes,Mailed Check,Yes
-3209-ZPKFI,47,54.25,4382.95,Month-to-Month,Yes,Bank Withdrawal,No
-9173-IVZVP,53,20.9,3462.6800000000003,Two Year,No,Credit Card,No
-1385-TQOZW,9,20.45,561.46,Month-to-Month,No,Credit Card,No
-6344-SFJVH,20,24.9,505.95,Month-to-Month,Yes,Credit Card,No
-6180-YBIQI,5,24.3,100.2,Month-to-Month,Yes,Credit Card,No
-4859-ZSRDZ,58,55.5,3166.9,Two Year,Yes,Credit Card,No
-6543-JXSOO,23,57.75,1579.09,One Year,Yes,Credit Card,No
-1930-WNXSB,58,92.85,8071.07,Month-to-Month,Yes,Bank Withdrawal,No
-0746-JTRFU,2,25.05,56.35,Month-to-Month,Yes,Bank Withdrawal,Yes
-0637-UBJRP,13,84.05,1460.29,Month-to-Month,Yes,Bank Withdrawal,Yes
-0114-PEGZZ,33,107.55,5285.27,Month-to-Month,Yes,Bank Withdrawal,No
-3022-BEXHZ,67,111.2,10275.12,Two Year,Yes,Bank Withdrawal,No
-5647-FXOTP,60,105.9,8713.85,Month-to-Month,Yes,Bank Withdrawal,No
-7825-ECJRF,19,106.6,2491.38,Month-to-Month,Yes,Bank Withdrawal,Yes
-8963-MQVYN,22,20.55,1437.19,Month-to-Month,No,Bank Withdrawal,No
-6695-FRVEC,67,60.4,5412.09,Two Year,Yes,Bank Withdrawal,No
-6833-JMZYP,15,94.0,1734.65,Month-to-Month,Yes,Credit Card,No
-9667-TKTVZ,2,54.35,168.67,Month-to-Month,Yes,Credit Card,No
-4999-IEZLT,66,29.45,1983.15,One Year,Yes,Credit Card,No
-0784-ZQJZX,72,19.9,3828.61,Two Year,No,Credit Card,No
-9253-QXKBE,29,94.45,2834.9,Month-to-Month,Yes,Bank Withdrawal,Yes
-0754-UKWQP,2,95.85,272.56,Month-to-Month,Yes,Bank Withdrawal,Yes
-5481-NTDOH,67,107.05,9719.99,One Year,Yes,Credit Card,No
-9717-QEBGU,2,70.3,147.14,Month-to-Month,Yes,Bank Withdrawal,No
-4971-PUYQO,27,94.55,3024.03,Month-to-Month,Yes,Mailed Check,Yes
-7599-FKVXZ,42,106.15,4613.92,Month-to-Month,Yes,Bank Withdrawal,Yes
-0122-OAHPZ,7,73.85,698.5600000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
-6242-MBHPK,23,95.1,3289.29,One Year,Yes,Bank Withdrawal,No
-6080-LNESI,51,24.75,2156.17,Two Year,No,Credit Card,No
-2379-GYFLQ,46,94.9,5416.849999999999,One Year,Yes,Credit Card,No
-3612-YVGSJ,71,24.45,4024.6,Two Year,No,Credit Card,No
-5018-HEKFO,10,24.5,440.25,Month-to-Month,No,Credit Card,No
-2115-BFTIW,25,70.95,2410.1,Month-to-Month,Yes,Credit Card,Yes
-1545-ACTAS,48,99.7,6713.84,One Year,Yes,Bank Withdrawal,No
-5380-XPJNZ,38,20.05,2222.52,One Year,No,Credit Card,No
-5028-HTLJB,1,20.05,39.92,Month-to-Month,No,Credit Card,Yes
-9424-CMPOG,9,19.6,221.52,Two Year,No,Mailed Check,No
-8874-EJNSR,39,25.2,1787.06,Two Year,No,Credit Card,No
-5527-ACHSO,11,70.5,1353.01,Month-to-Month,Yes,Credit Card,No
-0506-YLVKJ,46,20.2,3029.7700000000004,Two Year,No,Credit Card,No
-4013-TLDHQ,19,78.25,1875.89,Month-to-Month,Yes,Bank Withdrawal,Yes
-9114-AAFQH,48,65.65,5488.89,One Year,Yes,Bank Withdrawal,No
-9094-AZPHK,15,100.15,1896.05,Month-to-Month,Yes,Bank Withdrawal,No
-6040-CGACY,15,19.6,897.4499999999999,Month-to-Month,No,Credit Card,No
-2535-PBCGC,70,64.55,4458.839999999999,Two Year,Yes,Bank Withdrawal,No
-7205-BAIAD,40,20.6,1742.9,Two Year,No,Bank Withdrawal,No
-2055-PDADH,3,70.4,211.48,Month-to-Month,Yes,Bank Withdrawal,Yes
-6789-HJBWG,12,49.4,907.33,Month-to-Month,Yes,Bank Withdrawal,No
-0254-KCJGT,52,81.4,6504.13,One Year,Yes,Credit Card,No
-6723-CEGQI,65,45.25,2933.95,Two Year,Yes,Credit Card,No
-5296-PSYVW,72,24.55,2397.26,Two Year,No,Bank Withdrawal,No
-7302-ZHMHP,1,19.15,41.52,Month-to-Month,No,Credit Card,No
-6357-JJPQT,3,80.5,312.93,Month-to-Month,Yes,Bank Withdrawal,No
-5501-TVMGM,1,55.25,154.44,Month-to-Month,Yes,Bank Withdrawal,No
-6778-EICRF,24,74.8,2029.28,One Year,Yes,Credit Card,No
-7975-TZMLR,47,103.1,5671.38,One Year,Yes,Bank Withdrawal,No
+tenure_in_months,monthly_charge,total_revenue,contract,internet_service,payment_method,churn_label
+21,28.5,629.35,Month-to-Month,Yes,Bank Withdrawal,No
+11,111.4,1251.98,Two Year,Yes,Bank Withdrawal,No
+4,69.35,382.09,Two Year,Yes,Bank Withdrawal,No
+5,19.95,227.85,Month-to-Month,No,Credit Card,No
+72,65.65,4724.5,Two Year,Yes,Bank Withdrawal,No
+71,81.85,6366.73,Two Year,Yes,Bank Withdrawal,No
+67,19.95,2338.19,Two Year,No,Bank Withdrawal,No
+70,49.85,3370.2,Two Year,Yes,Bank Withdrawal,No
+26,86.65,3505.37,Month-to-Month,Yes,Credit Card,No
+5,104.1,736.3499999999999,Month-to-Month,Yes,Mailed Check,Yes
+19,24.9,1067.72,Two Year,No,Bank Withdrawal,No
+72,20.5,4663.77,Two Year,No,Credit Card,No
+72,80.45,6819.97,Two Year,Yes,Bank Withdrawal,No
+4,70.4,515.48,Month-to-Month,Yes,Bank Withdrawal,Yes
+12,20.05,732.97,Month-to-Month,No,Credit Card,No
+51,69.75,4477.95,One Year,Yes,Credit Card,No
+42,19.55,2860.46,One Year,No,Credit Card,No
+3,29.8,94.4,Month-to-Month,Yes,Credit Card,No
+68,64.1,4893.29,Two Year,Yes,Bank Withdrawal,No
+56,95.65,6096.84,One Year,Yes,Bank Withdrawal,No
+10,98.7,1346.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+64,24.8,3770.85,Two Year,No,Credit Card,No
+65,104.25,9490.95,Month-to-Month,Yes,Bank Withdrawal,No
+4,20.85,222.46,Month-to-Month,No,Credit Card,No
+72,103.95,10814.34,Two Year,Yes,Bank Withdrawal,No
+11,82.9,1200.6999999999998,One Year,Yes,Bank Withdrawal,No
+13,98.15,1313.93,Month-to-Month,Yes,Mailed Check,Yes
+14,75.35,1288.31,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,73.6,324.52,Month-to-Month,Yes,Credit Card,No
+24,54.75,1752.63,Month-to-Month,Yes,Bank Withdrawal,Yes
+61,33.6,2227.2,Month-to-Month,Yes,Bank Withdrawal,No
+41,78.35,3983.64,One Year,Yes,Credit Card,No
+52,63.9,3334.95,Two Year,Yes,Credit Card,No
+8,29.35,226.45,Month-to-Month,Yes,Credit Card,No
+5,79.9,397.25,Month-to-Month,Yes,Bank Withdrawal,Yes
+71,83.3,6809.17,Two Year,Yes,Credit Card,No
+4,88.85,423.89,Month-to-Month,Yes,Bank Withdrawal,Yes
+48,55.8,4489.599999999999,One Year,Yes,Credit Card,No
+43,109.55,5206.5,One Year,Yes,Credit Card,Yes
+15,51.55,832.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,33.6,83.6,Month-to-Month,Yes,Credit Card,No
+13,43.8,976.02,One Year,Yes,Bank Withdrawal,No
+57,55.7,4019.37,Month-to-Month,Yes,Bank Withdrawal,No
+51,60.5,5551.33,One Year,Yes,Bank Withdrawal,No
+64,92.85,8378.83,One Year,Yes,Bank Withdrawal,No
+7,73.6,786.49,Month-to-Month,Yes,Bank Withdrawal,Yes
+64,104.65,8550.6,One Year,Yes,Credit Card,No
+69,87.3,8439.5,One Year,Yes,Credit Card,No
+13,19.45,834.0,Month-to-Month,No,Credit Card,No
+46,110.0,4983.820000000001,One Year,Yes,Bank Withdrawal,Yes
+61,49.7,5575.25,One Year,Yes,Bank Withdrawal,No
+6,85.35,561.27,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,20.35,52.69,Month-to-Month,No,Credit Card,No
+8,49.4,575.45,Month-to-Month,Yes,Bank Withdrawal,No
+72,116.6,9843.63,Two Year,Yes,Bank Withdrawal,No
+8,81.25,626.11,Month-to-Month,Yes,Bank Withdrawal,Yes
+38,24.25,2633.63,One Year,No,Bank Withdrawal,No
+4,20.7,191.91,Month-to-Month,No,Credit Card,No
+67,88.4,8317.5,One Year,Yes,Bank Withdrawal,No
+1,45.55,61.89,Month-to-Month,Yes,Mailed Check,No
+71,85.45,7650.83,Two Year,Yes,Bank Withdrawal,No
+20,71.3,1503.4,Month-to-Month,Yes,Credit Card,Yes
+70,99.35,10304.5,Two Year,Yes,Credit Card,No
+30,19.8,870.95,One Year,No,Credit Card,No
+13,55.95,982.0,Month-to-Month,Yes,Bank Withdrawal,Yes
+25,90.4,3200.35,One Year,Yes,Bank Withdrawal,Yes
+15,74.4,1510.9499999999998,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,20.55,163.98,Month-to-Month,No,Credit Card,Yes
+32,93.2,3992.8,Month-to-Month,Yes,Bank Withdrawal,Yes
+18,99.75,2291.11,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,59.0,168.19,Month-to-Month,Yes,Bank Withdrawal,No
+42,108.3,6369.049999999999,One Year,Yes,Bank Withdrawal,No
+3,74.4,264.61,Month-to-Month,Yes,Bank Withdrawal,Yes
+34,90.15,4029.46,One Year,Yes,Credit Card,No
+60,101.4,9111.8,One Year,Yes,Bank Withdrawal,No
+41,78.45,4450.34,Two Year,Yes,Bank Withdrawal,No
+54,91.3,6566.64,Two Year,Yes,Credit Card,No
+4,50.7,190.54,Month-to-Month,Yes,Credit Card,Yes
+11,55.6,596.5099999999999,Two Year,Yes,Bank Withdrawal,No
+45,112.2,6324.25,One Year,Yes,Credit Card,No
+12,67.25,1381.9,Month-to-Month,Yes,Bank Withdrawal,No
+35,81.6,2960.85,One Year,Yes,Bank Withdrawal,No
+2,70.2,135.05,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,34.7,62.25,Month-to-Month,Yes,Bank Withdrawal,Yes
+38,104.85,4052.17,One Year,Yes,Bank Withdrawal,No
+47,66.05,3369.77,One Year,Yes,Credit Card,No
+64,102.1,7332.58,One Year,Yes,Bank Withdrawal,No
+1,74.5,88.11,Month-to-Month,Yes,Bank Withdrawal,Yes
+18,35.0,623.0,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,65.1,4754.3,Two Year,Yes,Credit Card,No
+52,104.2,7523.55,Month-to-Month,Yes,Bank Withdrawal,Yes
+22,69.7,1837.34,Month-to-Month,Yes,Credit Card,No
+2,45.25,153.2,Month-to-Month,Yes,Credit Card,No
+20,85.8,2313.3,Month-to-Month,Yes,Credit Card,Yes
+71,106.0,11084.84,Two Year,Yes,Bank Withdrawal,Yes
+67,105.05,9465.11,Two Year,Yes,Bank Withdrawal,No
+48,20.0,1404.86,Two Year,No,Credit Card,No
+34,20.35,1922.7,Month-to-Month,No,Credit Card,No
+1,20.15,60.66,Month-to-Month,No,Credit Card,Yes
+8,59.25,822.2,Month-to-Month,Yes,Bank Withdrawal,No
+4,70.9,398.26,Month-to-Month,Yes,Bank Withdrawal,Yes
+8,85.2,838.68,Month-to-Month,Yes,Credit Card,Yes
+3,26.4,222.86,Two Year,No,Credit Card,No
+2,44.35,174.93,Month-to-Month,Yes,Bank Withdrawal,Yes
+29,30.6,856.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,25.1,3754.95,Two Year,No,Credit Card,No
+58,100.35,6011.120000000001,One Year,Yes,Credit Card,No
+2,44.45,120.1,Month-to-Month,Yes,Bank Withdrawal,No
+19,20.15,989.88,Two Year,No,Credit Card,No
+67,105.4,9601.11,One Year,Yes,Bank Withdrawal,No
+4,55.2,250.61,Month-to-Month,Yes,Bank Withdrawal,No
+48,70.1,3482.0,Two Year,Yes,Credit Card,No
+65,110.8,10184.55,Two Year,Yes,Credit Card,No
+31,59.7,2776.27,Month-to-Month,Yes,Bank Withdrawal,No
+5,96.1,608.8499999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+16,69.95,1644.38,Month-to-Month,Yes,Credit Card,No
+1,70.4,100.03,Month-to-Month,Yes,Bank Withdrawal,Yes
+25,20.8,515.14,Month-to-Month,No,Credit Card,No
+35,24.15,852.5,Month-to-Month,Yes,Bank Withdrawal,No
+61,50.7,3108.75,One Year,Yes,Bank Withdrawal,No
+69,24.95,4831.629999999999,Two Year,No,Credit Card,No
+1,77.15,114.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+17,34.4,592.75,Month-to-Month,Yes,Mailed Check,No
+60,99.0,6791.9,Two Year,Yes,Bank Withdrawal,No
+12,99.45,1462.8300000000002,Month-to-Month,Yes,Bank Withdrawal,Yes
+25,25.4,1035.85,Month-to-Month,No,Bank Withdrawal,No
+2,46.05,149.73,Month-to-Month,Yes,Bank Withdrawal,Yes
+53,91.15,7248.04,One Year,Yes,Bank Withdrawal,No
+1,19.95,37.56,Month-to-Month,No,Bank Withdrawal,Yes
+58,25.3,4303.59,Two Year,No,Credit Card,No
+2,79.65,210.78,Month-to-Month,Yes,Mailed Check,Yes
+15,25.4,1087.2,Month-to-Month,No,Credit Card,Yes
+19,20.6,504.25,Month-to-Month,No,Credit Card,No
+33,80.6,3801.15,Two Year,Yes,Bank Withdrawal,No
+32,87.65,3066.9300000000003,Month-to-Month,Yes,Bank Withdrawal,No
+59,61.35,4217.8,One Year,Yes,Bank Withdrawal,No
+72,84.7,7686.7,Two Year,Yes,Credit Card,No
+2,74.9,218.21,Month-to-Month,Yes,Credit Card,No
+69,105.35,8304.26,Two Year,Yes,Bank Withdrawal,No
+69,78.6,7383.67,One Year,Yes,Credit Card,Yes
+24,25.15,1192.36,Two Year,No,Credit Card,No
+41,19.7,1786.1999999999998,Two Year,No,Bank Withdrawal,No
+64,111.45,9786.63,One Year,Yes,Bank Withdrawal,No
+43,60.4,2740.55,One Year,Yes,Credit Card,No
+66,61.35,4323.4,Two Year,Yes,Bank Withdrawal,No
+42,95.05,5820.68,One Year,Yes,Bank Withdrawal,No
+3,75.05,331.73,One Year,Yes,Credit Card,No
+58,105.5,7188.02,One Year,Yes,Credit Card,Yes
+36,20.25,2248.31,Two Year,No,Bank Withdrawal,No
+8,45.45,452.47,Month-to-Month,Yes,Bank Withdrawal,No
+4,78.9,430.46,Month-to-Month,Yes,Credit Card,No
+33,88.6,3252.03,Month-to-Month,Yes,Credit Card,No
+68,90.2,6529.53,Two Year,Yes,Credit Card,No
+1,45.2,94.54,Two Year,Yes,Bank Withdrawal,No
+3,99.0,397.57,Month-to-Month,Yes,Credit Card,Yes
+49,74.6,4887.53,Month-to-Month,Yes,Bank Withdrawal,No
+27,66.15,2960.12,One Year,Yes,Credit Card,No
+49,103.7,7208.47,Month-to-Month,Yes,Bank Withdrawal,Yes
+4,79.15,464.89,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,19.95,27.98,Month-to-Month,No,Bank Withdrawal,Yes
+72,114.95,9735.76,Two Year,Yes,Bank Withdrawal,No
+11,79.0,1039.96,Month-to-Month,Yes,Bank Withdrawal,No
+61,94.35,7206.66,Two Year,Yes,Bank Withdrawal,No
+36,53.65,2227.35,One Year,Yes,Credit Card,No
+34,88.85,3475.23,Month-to-Month,Yes,Credit Card,No
+10,29.5,295.25,Month-to-Month,Yes,Credit Card,Yes
+12,20.1,329.44,Month-to-Month,No,Credit Card,No
+2,19.85,66.18,One Year,No,Mailed Check,Yes
+5,89.15,491.95,Month-to-Month,Yes,Bank Withdrawal,No
+15,105.35,1622.1,Month-to-Month,Yes,Bank Withdrawal,No
+35,94.55,4080.8,One Year,Yes,Bank Withdrawal,No
+1,43.95,78.43,Month-to-Month,Yes,Credit Card,Yes
+67,19.4,1651.36,Two Year,No,Credit Card,No
+70,65.3,7746.65,Two Year,Yes,Credit Card,Yes
+71,84.8,7683.360000000001,One Year,Yes,Bank Withdrawal,No
+45,100.3,4530.3,One Year,Yes,Bank Withdrawal,No
+66,25.45,3825.67,One Year,No,Bank Withdrawal,No
+11,86.2,987.44,Month-to-Month,Yes,Bank Withdrawal,No
+6,19.55,342.14,Month-to-Month,No,Credit Card,No
+39,19.75,1378.44,Two Year,No,Credit Card,No
+1,50.8,52.08,Month-to-Month,Yes,Bank Withdrawal,Yes
+8,20.45,443.98,Month-to-Month,No,Credit Card,No
+1,70.0,99.15,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,48.55,59.9,Month-to-Month,Yes,Credit Card,Yes
+44,24.85,2431.28,One Year,No,Bank Withdrawal,No
+41,106.5,5787.099999999999,Month-to-Month,Yes,Bank Withdrawal,No
+37,62.8,2428.28,Two Year,Yes,Credit Card,No
+26,93.85,2622.83,Month-to-Month,Yes,Bank Withdrawal,Yes
+14,19.35,689.0799999999999,One Year,No,Mailed Check,No
+72,95.9,7807.349999999999,Two Year,Yes,Bank Withdrawal,No
+21,64.85,1985.28,One Year,Yes,Mailed Check,No
+6,80.8,588.32,Two Year,Yes,Bank Withdrawal,No
+1,74.6,119.32999999999998,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,54.65,289.69,Month-to-Month,Yes,Mailed Check,No
+2,24.5,46.4,Month-to-Month,Yes,Bank Withdrawal,No
+13,19.95,487.14,Two Year,No,Credit Card,No
+50,70.35,5339.1,Two Year,Yes,Credit Card,No
+36,94.8,4242.43,Month-to-Month,Yes,Credit Card,No
+24,53.6,1459.83,Month-to-Month,Yes,Mailed Check,No
+64,25.0,2020.64,Two Year,No,Credit Card,No
+3,41.35,107.25,Month-to-Month,Yes,Credit Card,No
+67,49.35,3321.35,One Year,Yes,Bank Withdrawal,No
+31,81.15,3944.1,Month-to-Month,Yes,Bank Withdrawal,No
+40,24.8,2362.3,Two Year,No,Credit Card,No
+52,39.1,2112.1,Two Year,Yes,Credit Card,No
+41,19.5,2418.9300000000003,One Year,No,Bank Withdrawal,No
+40,80.75,4561.85,One Year,Yes,Credit Card,No
+60,74.85,7390.35,One Year,Yes,Credit Card,No
+42,20.7,2173.69,Two Year,No,Mailed Check,No
+72,106.3,8651.83,Two Year,Yes,Bank Withdrawal,No
+28,101.3,3272.24,Month-to-Month,Yes,Credit Card,Yes
+3,29.75,96.85,Month-to-Month,Yes,Bank Withdrawal,No
+1,75.7,84.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+63,102.6,6468.11,Two Year,Yes,Bank Withdrawal,No
+7,48.2,414.06,Two Year,Yes,Bank Withdrawal,No
+60,19.85,2995.3,Two Year,No,Bank Withdrawal,No
+68,24.95,3426.42,Two Year,No,Credit Card,No
+60,106.15,7010.05,Month-to-Month,Yes,Bank Withdrawal,No
+17,81.5,1490.7,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,75.8,209.37,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,88.7,9733.22,Two Year,Yes,Credit Card,No
+1,25.25,25.25,Month-to-Month,Yes,Bank Withdrawal,No
+8,51.3,479.46,Month-to-Month,Yes,Credit Card,No
+1,45.4,94.73,Month-to-Month,Yes,Credit Card,No
+69,26.0,2596.95,Two Year,No,Bank Withdrawal,No
+72,96.6,8849.98,Two Year,Yes,Bank Withdrawal,No
+39,59.8,3022.05,One Year,Yes,Bank Withdrawal,No
+55,58.6,3433.25,Two Year,Yes,Bank Withdrawal,No
+6,84.4,688.1700000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+55,74.0,6411.9,Two Year,Yes,Bank Withdrawal,No
+27,20.1,1464.4,One Year,No,Bank Withdrawal,No
+3,101.55,363.93,Month-to-Month,Yes,Bank Withdrawal,Yes
+40,20.4,1878.75,One Year,No,Bank Withdrawal,No
+70,116.55,11006.2,Two Year,Yes,Credit Card,No
+1,71.35,111.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+39,50.75,2011.4,Month-to-Month,Yes,Bank Withdrawal,Yes
+53,106.1,7364.52,One Year,Yes,Bank Withdrawal,Yes
+48,79.65,4299.42,Two Year,Yes,Bank Withdrawal,No
+69,110.25,9082.15,Two Year,Yes,Credit Card,No
+19,48.95,1178.85,One Year,Yes,Bank Withdrawal,No
+2,44.95,138.39,Month-to-Month,Yes,Credit Card,Yes
+23,104.05,2844.54,Month-to-Month,Yes,Credit Card,Yes
+7,23.5,182.87,Month-to-Month,No,Credit Card,No
+29,100.55,3188.18,Month-to-Month,Yes,Bank Withdrawal,No
+25,98.5,2995.07,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,29.6,79.45,Month-to-Month,Yes,Bank Withdrawal,Yes
+4,74.65,495.96,Month-to-Month,Yes,Bank Withdrawal,Yes
+54,24.95,1364.75,Month-to-Month,Yes,Bank Withdrawal,No
+70,59.5,4121.08,Two Year,Yes,Bank Withdrawal,No
+16,68.25,1436.77,Two Year,Yes,Bank Withdrawal,No
+13,19.3,809.76,One Year,No,Credit Card,No
+72,84.45,8557.42,Two Year,Yes,Credit Card,No
+5,20.05,206.35,Month-to-Month,No,Credit Card,No
+68,54.45,4048.15,Month-to-Month,Yes,Mailed Check,No
+1,46.3,94.52,Month-to-Month,Yes,Credit Card,Yes
+55,44.85,2479.05,Month-to-Month,Yes,Bank Withdrawal,No
+72,25.1,1960.54,Two Year,No,Credit Card,No
+16,54.85,916.15,Two Year,Yes,Credit Card,No
+63,108.5,9330.46,Two Year,Yes,Credit Card,No
+58,24.5,3602.7800000000007,One Year,No,Credit Card,No
+19,75.9,1527.98,Month-to-Month,Yes,Credit Card,No
+69,20.55,3227.46,One Year,No,Credit Card,No
+56,99.8,7888.17,One Year,Yes,Credit Card,No
+43,51.25,2151.6,One Year,Yes,Bank Withdrawal,No
+36,96.5,4034.06,Month-to-Month,Yes,Bank Withdrawal,Yes
+20,90.2,2770.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+47,80.35,5716.42,Month-to-Month,Yes,Bank Withdrawal,Yes
+29,25.15,833.37,Month-to-Month,No,Bank Withdrawal,No
+72,90.25,7155.69,Two Year,Yes,Credit Card,No
+66,70.85,7643.51,One Year,Yes,Bank Withdrawal,No
+18,24.65,1257.77,Two Year,No,Credit Card,No
+48,26.3,2240.09,Two Year,No,Bank Withdrawal,No
+31,21.0,1001.5,Two Year,No,Credit Card,No
+65,19.35,4482.849999999999,Two Year,No,Bank Withdrawal,No
+63,109.2,7877.57,Two Year,Yes,Credit Card,No
+39,25.0,2952.4,Two Year,No,Credit Card,No
+1,75.05,107.91,Month-to-Month,Yes,Mailed Check,Yes
+19,105.0,2178.3,One Year,Yes,Mailed Check,No
+15,76.0,1803.75,Month-to-Month,Yes,Mailed Check,Yes
+67,109.9,8882.11,One Year,Yes,Credit Card,No
+2,20.25,68.46,Month-to-Month,No,Credit Card,No
+66,65.85,5873.110000000001,Two Year,Yes,Credit Card,No
+2,19.5,81.89,Month-to-Month,No,Mailed Check,No
+41,94.55,5796.31,Month-to-Month,Yes,Bank Withdrawal,No
+17,74.55,1979.1,Month-to-Month,Yes,Credit Card,No
+17,70.4,1446.61,Month-to-Month,Yes,Bank Withdrawal,Yes
+19,100.0,2723.7000000000003,One Year,Yes,Bank Withdrawal,Yes
+52,35.45,1958.95,One Year,Yes,Credit Card,No
+48,34.7,1604.5,One Year,Yes,Mailed Check,Yes
+43,25.7,2285.99,Two Year,No,Credit Card,No
+70,76.1,7710.15,Two Year,Yes,Credit Card,No
+65,94.55,7348.2,Two Year,Yes,Credit Card,No
+70,25.15,2572.95,Two Year,No,Bank Withdrawal,No
+22,65.25,1480.08,One Year,Yes,Bank Withdrawal,No
+35,20.5,2415.9,Two Year,No,Bank Withdrawal,No
+57,74.6,4746.86,One Year,Yes,Bank Withdrawal,No
+68,86.45,6576.63,One Year,Yes,Credit Card,No
+9,79.9,914.32,Month-to-Month,Yes,Bank Withdrawal,Yes
+71,19.9,2852.09,Two Year,No,Credit Card,No
+26,20.9,1343.28,Month-to-Month,No,Credit Card,No
+23,84.25,2374.95,Month-to-Month,Yes,Bank Withdrawal,No
+28,104.8,3182.9700000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
+36,70.7,3625.67,One Year,Yes,Credit Card,No
+18,25.15,476.8,Month-to-Month,Yes,Credit Card,No
+47,100.05,5292.64,Month-to-Month,Yes,Bank Withdrawal,Yes
+6,90.75,652.35,Month-to-Month,Yes,Bank Withdrawal,No
+8,20.0,329.28,Two Year,No,Credit Card,No
+22,69.75,2644.96,One Year,Yes,Mailed Check,No
+2,19.65,46.8,Month-to-Month,No,Bank Withdrawal,No
+72,90.95,9538.68,Two Year,Yes,Bank Withdrawal,No
+66,85.25,8366.45,Two Year,Yes,Bank Withdrawal,No
+40,106.0,5310.029999999999,One Year,Yes,Bank Withdrawal,No
+12,33.15,444.75,One Year,Yes,Credit Card,No
+17,86.75,2255.32,One Year,Yes,Bank Withdrawal,No
+21,104.35,2924.96,Two Year,Yes,Bank Withdrawal,No
+34,56.95,2470.56,One Year,Yes,Mailed Check,No
+8,66.05,842.8199999999999,Month-to-Month,Yes,Bank Withdrawal,No
+38,20.45,889.93,Month-to-Month,No,Credit Card,No
+4,46.0,350.12,Month-to-Month,Yes,Bank Withdrawal,Yes
+6,85.15,680.0600000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+45,25.9,2228.65,One Year,No,Credit Card,No
+18,19.65,436.81,One Year,No,Credit Card,No
+5,85.75,432.39,Month-to-Month,Yes,Bank Withdrawal,Yes
+67,65.65,5852.46,Two Year,Yes,Credit Card,No
+46,19.75,1209.32,Two Year,No,Credit Card,No
+1,49.05,74.82,Month-to-Month,Yes,Credit Card,No
+7,48.7,376.16,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,68.15,6055.02,Two Year,Yes,Credit Card,No
+54,24.75,2901.13,One Year,No,Bank Withdrawal,No
+44,68.85,3033.75,Month-to-Month,Yes,Credit Card,No
+54,109.55,8813.55,Month-to-Month,Yes,Bank Withdrawal,No
+1,79.25,99.23,Month-to-Month,Yes,Bank Withdrawal,Yes
+45,75.15,3902.9,Two Year,Yes,Credit Card,No
+11,45.2,1088.49,Month-to-Month,Yes,Credit Card,No
+72,114.45,8827.929999999998,Two Year,Yes,Credit Card,No
+19,58.2,1507.9,One Year,Yes,Bank Withdrawal,No
+52,96.25,7532.93,Two Year,Yes,Bank Withdrawal,Yes
+70,95.0,8782.0,One Year,Yes,Bank Withdrawal,No
+26,39.95,1023.75,One Year,Yes,Bank Withdrawal,No
+45,24.7,3195.3,One Year,No,Credit Card,No
+69,24.45,4001.41,Two Year,No,Bank Withdrawal,No
+41,70.25,4540.030000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+18,83.25,1796.37,Month-to-Month,Yes,Bank Withdrawal,No
+34,97.65,4680.77,Month-to-Month,Yes,Bank Withdrawal,Yes
+42,84.65,3941.61,Month-to-Month,Yes,Bank Withdrawal,Yes
+66,110.85,10717.17,One Year,Yes,Bank Withdrawal,Yes
+34,67.65,3044.8,Two Year,Yes,Credit Card,No
+12,96.0,1368.58,Month-to-Month,Yes,Bank Withdrawal,Yes
+71,86.4,6651.25,Two Year,Yes,Credit Card,No
+5,78.75,427.9,Month-to-Month,Yes,Bank Withdrawal,Yes
+44,90.65,5019.15,One Year,Yes,Bank Withdrawal,No
+13,80.85,1171.72,Month-to-Month,Yes,Bank Withdrawal,Yes
+47,84.95,6085.68,One Year,Yes,Bank Withdrawal,No
+45,81.65,5301.25,Two Year,Yes,Bank Withdrawal,No
+69,19.95,1894.77,Two Year,No,Credit Card,No
+32,89.6,4453.4800000000005,Month-to-Month,Yes,Bank Withdrawal,No
+58,94.3,6994.639999999999,One Year,Yes,Bank Withdrawal,No
+38,91.7,3962.03,Month-to-Month,Yes,Bank Withdrawal,No
+32,93.4,4461.860000000001,Month-to-Month,Yes,Credit Card,No
+1,69.1,85.28999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+15,74.45,1806.75,Month-to-Month,Yes,Mailed Check,Yes
+68,88.85,8962.18,Two Year,Yes,Credit Card,No
+69,79.45,7407.6,Two Year,Yes,Credit Card,No
+12,89.55,1422.07,Month-to-Month,Yes,Bank Withdrawal,No
+1,20.15,38.78,Month-to-Month,No,Bank Withdrawal,No
+1,19.45,42.370000000000005,Month-to-Month,No,Bank Withdrawal,Yes
+15,103.45,1958.8,Month-to-Month,Yes,Bank Withdrawal,No
+23,69.5,2267.48,Month-to-Month,Yes,Credit Card,No
+9,70.05,1091.75,Month-to-Month,Yes,Credit Card,No
+16,54.1,1044.52,One Year,Yes,Bank Withdrawal,No
+1,20.2,33.47,Month-to-Month,No,Mailed Check,Yes
+4,55.3,322.62,Month-to-Month,Yes,Credit Card,No
+49,106.65,6401.58,One Year,Yes,Bank Withdrawal,No
+71,109.6,11355.87,One Year,Yes,Bank Withdrawal,No
+66,104.05,8214.62,One Year,Yes,Bank Withdrawal,Yes
+66,90.55,6904.47,One Year,Yes,Bank Withdrawal,No
+19,34.3,577.15,Month-to-Month,Yes,Credit Card,No
+29,98.8,4204.9,Month-to-Month,Yes,Credit Card,No
+34,109.8,3858.91,Month-to-Month,Yes,Credit Card,Yes
+1,50.15,70.45,Month-to-Month,Yes,Credit Card,No
+70,68.95,6445.6,Two Year,Yes,Credit Card,No
+33,20.35,1167.59,Two Year,No,Credit Card,No
+61,59.8,5370.2,Month-to-Month,Yes,Bank Withdrawal,No
+47,24.55,1897.41,Two Year,No,Credit Card,No
+4,99.6,397.5,Month-to-Month,Yes,Bank Withdrawal,Yes
+24,96.55,2762.17,Two Year,Yes,Bank Withdrawal,No
+10,86.45,1007.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+17,100.45,2101.51,Month-to-Month,Yes,Credit Card,Yes
+10,75.05,966.1,Month-to-Month,Yes,Bank Withdrawal,No
+37,40.2,1448.8,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,95.4,344.17999999999995,Month-to-Month,Yes,Bank Withdrawal,No
+3,86.05,299.63,Month-to-Month,Yes,Credit Card,No
+5,68.95,444.75,Month-to-Month,Yes,Bank Withdrawal,No
+18,50.3,1603.06,Month-to-Month,Yes,Bank Withdrawal,No
+1,51.25,90.55,Month-to-Month,Yes,Credit Card,No
+48,29.5,1423.05,Month-to-Month,Yes,Credit Card,No
+62,86.1,7893.65,Two Year,Yes,Bank Withdrawal,No
+28,35.75,961.4,Month-to-Month,Yes,Mailed Check,No
+57,107.95,6926.31,Two Year,Yes,Bank Withdrawal,No
+8,45.15,722.64,Month-to-Month,Yes,Credit Card,Yes
+30,95.0,2938.5,Month-to-Month,Yes,Credit Card,No
+39,19.35,2674.99,One Year,No,Bank Withdrawal,No
+71,90.1,7896.33,Two Year,Yes,Bank Withdrawal,No
+19,19.65,1017.07,Two Year,No,Credit Card,No
+33,20.1,2249.76,One Year,No,Credit Card,No
+27,50.35,2061.12,Month-to-Month,Yes,Credit Card,No
+5,53.85,368.44,Month-to-Month,Yes,Credit Card,Yes
+7,34.65,246.6,Month-to-Month,Yes,Credit Card,No
+1,50.55,81.50999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+43,55.45,2643.05,One Year,Yes,Bank Withdrawal,No
+8,51.05,445.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+7,94.7,741.0,Month-to-Month,Yes,Credit Card,Yes
+11,95.15,1037.47,Month-to-Month,Yes,Bank Withdrawal,Yes
+34,73.95,2577.15,Month-to-Month,Yes,Credit Card,Yes
+62,105.5,7551.7,Month-to-Month,Yes,Bank Withdrawal,No
+63,84.65,6214.280000000001,Two Year,Yes,Credit Card,No
+36,104.5,5258.15,Month-to-Month,Yes,Credit Card,No
+1,84.8,122.63,Month-to-Month,Yes,Bank Withdrawal,Yes
+10,29.65,401.4,Month-to-Month,Yes,Bank Withdrawal,Yes
+57,95.25,8259.33,Month-to-Month,Yes,Bank Withdrawal,Yes
+52,50.2,2526.99,Two Year,Yes,Credit Card,No
+11,34.7,511.02,Month-to-Month,Yes,Credit Card,No
+1,49.9,64.83,Month-to-Month,Yes,Bank Withdrawal,No
+35,72.25,3453.0,Month-to-Month,Yes,Bank Withdrawal,Yes
+16,49.45,1574.2,Month-to-Month,Yes,Credit Card,No
+16,20.4,1050.04,Month-to-Month,No,Bank Withdrawal,No
+69,66.9,5537.69,Two Year,Yes,Credit Card,No
+1,20.2,33.28,Month-to-Month,No,Credit Card,No
+7,58.85,465.7,Month-to-Month,Yes,Credit Card,No
+66,25.7,4541.99,One Year,No,Credit Card,No
+70,19.2,4105.5,Two Year,No,Credit Card,No
+4,50.7,239.63,Month-to-Month,Yes,Bank Withdrawal,No
+68,88.0,9160.58,Two Year,Yes,Credit Card,No
+72,98.35,10141.32,Two Year,Yes,Bank Withdrawal,No
+70,90.15,6412.05,Two Year,Yes,Credit Card,No
+4,74.4,415.26,Month-to-Month,Yes,Bank Withdrawal,Yes
+67,26.1,4660.65,Two Year,No,Credit Card,No
+4,48.25,212.25,Month-to-Month,Yes,Mailed Check,No
+62,71.4,5358.400000000001,One Year,Yes,Credit Card,No
+32,19.75,2025.75,One Year,No,Bank Withdrawal,No
+57,20.75,2812.63,Two Year,No,Credit Card,No
+1,69.2,92.92,Month-to-Month,Yes,Bank Withdrawal,Yes
+29,74.2,2468.27,Month-to-Month,Yes,Bank Withdrawal,No
+11,60.25,1314.58,Two Year,Yes,Bank Withdrawal,No
+2,79.85,184.73,Month-to-Month,Yes,Bank Withdrawal,Yes
+17,35.65,646.05,Month-to-Month,Yes,Credit Card,No
+72,90.95,9939.97,Two Year,Yes,Credit Card,No
+8,19.35,431.56,Month-to-Month,No,Mailed Check,No
+72,92.0,9701.28,Two Year,Yes,Bank Withdrawal,No
+68,114.9,9417.07,Two Year,Yes,Bank Withdrawal,No
+8,74.6,559.14,Month-to-Month,Yes,Credit Card,No
+69,114.35,10295.73,Two Year,Yes,Bank Withdrawal,No
+32,91.35,3052.9300000000003,One Year,Yes,Credit Card,No
+51,24.95,3549.85,Two Year,No,Bank Withdrawal,No
+33,50.0,1750.85,Two Year,Yes,Bank Withdrawal,No
+5,20.55,218.75,Month-to-Month,No,Credit Card,No
+3,75.0,312.57,Month-to-Month,Yes,Credit Card,Yes
+71,23.95,3937.32,Two Year,No,Bank Withdrawal,No
+23,77.15,2518.86,Two Year,Yes,Bank Withdrawal,No
+1,93.85,110.0,Month-to-Month,Yes,Bank Withdrawal,Yes
+26,87.15,3466.44,One Year,Yes,Credit Card,No
+1,35.45,35.45,Month-to-Month,Yes,Bank Withdrawal,Yes
+12,45.9,875.4300000000001,Month-to-Month,Yes,Bank Withdrawal,No
+26,44.65,1156.55,Month-to-Month,Yes,Bank Withdrawal,No
+50,20.15,2075.05,One Year,No,Credit Card,No
+44,100.1,6532.150000000001,Two Year,Yes,Bank Withdrawal,No
+13,59.9,1437.05,Month-to-Month,Yes,Bank Withdrawal,No
+20,89.4,2481.55,Month-to-Month,Yes,Bank Withdrawal,No
+18,60.6,1353.81,Month-to-Month,Yes,Credit Card,No
+71,66.8,4689.15,One Year,Yes,Bank Withdrawal,No
+26,89.8,2497.54,Month-to-Month,Yes,Bank Withdrawal,Yes
+19,25.35,566.1,Month-to-Month,Yes,Credit Card,No
+52,23.05,2254.02,Two Year,No,Credit Card,No
+12,20.15,580.74,One Year,No,Bank Withdrawal,No
+2,29.05,44.75,Month-to-Month,Yes,Bank Withdrawal,No
+18,103.6,1839.21,Month-to-Month,Yes,Credit Card,No
+1,49.3,74.27,Month-to-Month,Yes,Bank Withdrawal,No
+6,25.4,343.68,Two Year,No,Mailed Check,No
+1,25.05,25.05,Month-to-Month,Yes,Bank Withdrawal,Yes
+11,73.85,1420.59,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,114.5,8735.150000000001,Two Year,Yes,Mailed Check,No
+61,24.4,2643.3900000000003,Two Year,No,Mailed Check,No
+42,20.0,965.43,Two Year,No,Credit Card,No
+9,71.0,884.8799999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+57,100.75,6197.04,One Year,Yes,Credit Card,No
+59,96.65,8416.93,Month-to-Month,Yes,Bank Withdrawal,No
+51,80.75,5624.459999999999,Month-to-Month,Yes,Bank Withdrawal,No
+55,100.9,7713.5,One Year,Yes,Credit Card,No
+13,82.0,1185.05,Month-to-Month,Yes,Bank Withdrawal,Yes
+30,86.45,3990.95,One Year,Yes,Bank Withdrawal,No
+1,19.65,62.07,Month-to-Month,No,Credit Card,No
+7,24.7,149.05,Month-to-Month,Yes,Bank Withdrawal,No
+49,49.8,2480.23,Two Year,Yes,Credit Card,No
+19,56.2,1857.58,Month-to-Month,Yes,Bank Withdrawal,No
+66,63.3,6263.719999999999,Two Year,Yes,Bank Withdrawal,No
+64,85.0,6242.799999999999,Two Year,Yes,Credit Card,No
+60,70.15,6557.5,One Year,Yes,Credit Card,No
+2,76.5,196.89,Month-to-Month,Yes,Bank Withdrawal,Yes
+24,20.3,901.31,Two Year,No,Credit Card,No
+26,80.7,2729.64,Month-to-Month,Yes,Bank Withdrawal,No
+13,54.8,867.93,One Year,Yes,Bank Withdrawal,No
+6,19.7,278.33000000000004,Month-to-Month,No,Mailed Check,No
+37,19.5,2477.23,Month-to-Month,No,Bank Withdrawal,No
+58,105.2,8685.15,One Year,Yes,Credit Card,No
+8,69.7,907.65,Two Year,Yes,Bank Withdrawal,No
+70,114.6,9749.4,Two Year,Yes,Bank Withdrawal,No
+23,20.75,1501.65,One Year,No,Bank Withdrawal,No
+55,21.0,3328.3499999999995,Two Year,No,Credit Card,No
+11,19.95,539.69,Month-to-Month,No,Mailed Check,Yes
+59,44.3,2686.75,Month-to-Month,Yes,Bank Withdrawal,No
+55,96.8,7889.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+69,106.5,9203.52,Two Year,Yes,Bank Withdrawal,Yes
+49,109.2,5523.69,One Year,Yes,Credit Card,No
+31,79.3,2580.72,One Year,Yes,Credit Card,No
+19,39.65,733.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,24.4,34.4,Month-to-Month,Yes,Credit Card,No
+71,82.55,7835.559999999999,Two Year,Yes,Bank Withdrawal,No
+41,56.3,3859.27,One Year,Yes,Credit Card,No
+20,19.25,1335.85,Month-to-Month,No,Bank Withdrawal,No
+30,85.45,3258.42,Month-to-Month,Yes,Bank Withdrawal,No
+41,20.0,1536.62,Two Year,No,Credit Card,No
+48,78.9,3943.82,Two Year,Yes,Credit Card,No
+25,88.4,2677.15,Two Year,Yes,Bank Withdrawal,No
+3,79.4,330.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+4,61.45,338.51,Month-to-Month,Yes,Credit Card,Yes
+1,70.3,109.4,Month-to-Month,Yes,Bank Withdrawal,Yes
+45,20.85,2700.7,Two Year,No,Mailed Check,No
+62,108.15,6934.77,Two Year,Yes,Credit Card,No
+68,25.25,3280.64,Two Year,No,Bank Withdrawal,No
+67,105.6,7910.12,One Year,Yes,Bank Withdrawal,No
+13,25.15,283.26,Month-to-Month,Yes,Bank Withdrawal,No
+44,61.9,4581.97,Month-to-Month,Yes,Credit Card,No
+32,94.8,4559.39,One Year,Yes,Credit Card,No
+1,101.45,111.83,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,44.35,84.77000000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,20.3,31.14,Month-to-Month,No,Credit Card,No
+23,34.6,813.45,Two Year,Yes,Credit Card,No
+42,92.15,4620.9,Month-to-Month,Yes,Bank Withdrawal,No
+1,44.7,76.78,Month-to-Month,Yes,Credit Card,Yes
+6,79.05,552.94,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,92.45,8295.69,Two Year,Yes,Credit Card,Yes
+20,84.35,2265.4,Two Year,Yes,Bank Withdrawal,No
+2,19.5,87.59,Month-to-Month,No,Mailed Check,Yes
+7,20.35,441.59,Month-to-Month,No,Credit Card,No
+44,53.95,2375.4,One Year,Yes,Credit Card,Yes
+37,58.75,3522.89,One Year,Yes,Credit Card,No
+1,25.75,40.97,Month-to-Month,No,Credit Card,No
+72,114.05,8707.52,Two Year,Yes,Credit Card,No
+66,104.55,7860.79,One Year,Yes,Bank Withdrawal,No
+21,19.95,1340.61,Month-to-Month,No,Credit Card,No
+20,24.45,482.8,Month-to-Month,Yes,Bank Withdrawal,Yes
+4,35.0,185.75,Month-to-Month,Yes,Credit Card,No
+10,20.15,407.0,Two Year,No,Credit Card,No
+31,20.45,1710.22,Two Year,No,Credit Card,No
+23,54.15,1545.65,Month-to-Month,Yes,Bank Withdrawal,No
+5,30.5,167.2,Month-to-Month,Yes,Bank Withdrawal,No
+6,74.9,507.72,Month-to-Month,Yes,Bank Withdrawal,Yes
+22,79.2,2031.17,Month-to-Month,Yes,Bank Withdrawal,Yes
+54,110.45,7835.99,Two Year,Yes,Bank Withdrawal,No
+24,20.8,1089.81,One Year,No,Credit Card,No
+19,96.8,1945.97,Month-to-Month,Yes,Bank Withdrawal,No
+16,81.0,1518.87,Month-to-Month,Yes,Bank Withdrawal,Yes
+63,103.4,9686.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+67,25.6,2571.48,Two Year,No,Credit Card,No
+1,19.65,47.53,Month-to-Month,No,Bank Withdrawal,No
+3,90.4,362.89,Month-to-Month,Yes,Bank Withdrawal,No
+1,45.7,56.11,Month-to-Month,Yes,Mailed Check,Yes
+31,98.9,4397.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,70.05,97.94,Month-to-Month,Yes,Bank Withdrawal,Yes
+13,89.05,1188.4599999999998,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,60.25,300.8,Month-to-Month,Yes,Bank Withdrawal,No
+31,101.4,3744.43,Month-to-Month,Yes,Bank Withdrawal,No
+7,59.5,431.63,Month-to-Month,Yes,Credit Card,Yes
+23,79.15,2446.07,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,65.6,4566.5,Two Year,Yes,Bank Withdrawal,No
+39,80.45,4155.1,Two Year,Yes,Bank Withdrawal,Yes
+60,80.6,5786.7,Two Year,Yes,Bank Withdrawal,No
+52,20.4,1384.45,One Year,No,Bank Withdrawal,No
+72,109.7,9472.82,Two Year,Yes,Credit Card,No
+51,86.35,5659.45,One Year,Yes,Credit Card,No
+22,95.1,2407.9,Month-to-Month,Yes,Bank Withdrawal,No
+38,110.7,6027.64,One Year,Yes,Bank Withdrawal,No
+13,20.0,273.93,One Year,No,Credit Card,No
+48,70.65,4149.85,One Year,Yes,Bank Withdrawal,No
+22,50.6,1073.3,Month-to-Month,Yes,Bank Withdrawal,No
+41,98.8,4352.72,Two Year,Yes,Bank Withdrawal,No
+19,86.0,1950.24,Month-to-Month,Yes,Bank Withdrawal,Yes
+7,64.2,497.33,Two Year,Yes,Bank Withdrawal,No
+46,19.95,2328.72,Two Year,No,Credit Card,No
+56,73.85,6085.89,Month-to-Month,Yes,Bank Withdrawal,Yes
+66,25.3,3245.26,Two Year,No,Credit Card,No
+71,20.5,2291.1800000000003,Two Year,No,Bank Withdrawal,No
+71,23.85,3176.59,Two Year,No,Credit Card,No
+1,74.3,113.96,Month-to-Month,Yes,Credit Card,Yes
+4,70.2,290.03,Month-to-Month,Yes,Bank Withdrawal,Yes
+11,70.2,1103.3200000000002,Two Year,Yes,Bank Withdrawal,No
+72,84.45,7103.6900000000005,Two Year,Yes,Credit Card,No
+14,55.0,771.95,Month-to-Month,Yes,Bank Withdrawal,No
+1,45.3,85.24,Month-to-Month,Yes,Mailed Check,Yes
+67,25.25,4100.93,Two Year,No,Credit Card,No
+72,79.5,8008.18,Two Year,Yes,Bank Withdrawal,No
+65,91.85,8329.6,Month-to-Month,Yes,Bank Withdrawal,Yes
+71,58.25,4145.9,Two Year,Yes,Bank Withdrawal,No
+53,94.85,7134.509999999999,One Year,Yes,Bank Withdrawal,Yes
+44,74.85,3589.82,One Year,Yes,Bank Withdrawal,No
+58,59.75,3624.35,Two Year,Yes,Credit Card,No
+65,105.5,9204.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+9,85.35,1200.86,Month-to-Month,Yes,Bank Withdrawal,Yes
+13,70.15,1590.96,Month-to-Month,Yes,Bank Withdrawal,No
+2,46.6,91.64,Month-to-Month,Yes,Bank Withdrawal,No
+72,74.4,5880.19,Two Year,Yes,Bank Withdrawal,No
+25,74.6,2725.25,Month-to-Month,Yes,Bank Withdrawal,No
+4,20.05,259.37,Two Year,No,Credit Card,No
+2,86.0,252.39,Month-to-Month,Yes,Bank Withdrawal,Yes
+18,80.55,2146.09,Month-to-Month,Yes,Credit Card,No
+20,20.05,701.8499999999999,Month-to-Month,No,Credit Card,No
+56,24.15,3482.36,Two Year,No,Bank Withdrawal,No
+72,86.65,7046.32,Two Year,Yes,Bank Withdrawal,No
+3,74.25,316.92,Month-to-Month,Yes,Bank Withdrawal,Yes
+34,87.45,4260.67,Month-to-Month,Yes,Bank Withdrawal,Yes
+52,79.75,5734.12,Two Year,Yes,Credit Card,No
+9,74.75,854.9200000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+51,59.3,3014.65,One Year,Yes,Bank Withdrawal,Yes
+5,20.35,251.65,Month-to-Month,No,Credit Card,No
+53,105.55,6367.01,Two Year,Yes,Bank Withdrawal,No
+15,49.1,825.1999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+27,81.7,3542.3,One Year,Yes,Bank Withdrawal,No
+6,44.75,527.91,Month-to-Month,Yes,Bank Withdrawal,Yes
+9,80.85,1141.71,Month-to-Month,Yes,Bank Withdrawal,Yes
+68,73.0,6533.2,One Year,Yes,Credit Card,No
+1,35.75,35.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+23,83.75,2652.88,Month-to-Month,Yes,Bank Withdrawal,No
+67,104.1,7588.91,One Year,Yes,Bank Withdrawal,Yes
+16,20.15,958.15,Month-to-Month,No,Bank Withdrawal,No
+71,19.85,2686.71,Two Year,No,Credit Card,No
+71,90.55,9200.46,Two Year,Yes,Credit Card,No
+71,92.0,9183.8,One Year,Yes,Bank Withdrawal,No
+51,87.55,5208.77,One Year,Yes,Credit Card,No
+3,76.95,353.54,Month-to-Month,Yes,Bank Withdrawal,Yes
+4,20.05,186.5,Month-to-Month,No,Credit Card,No
+69,93.3,8366.62,Two Year,Yes,Bank Withdrawal,No
+54,99.1,6627.8,One Year,Yes,Bank Withdrawal,No
+50,83.4,6513.2,Month-to-Month,Yes,Bank Withdrawal,No
+26,20.65,1415.28,One Year,No,Credit Card,No
+63,103.5,7622.219999999999,Month-to-Month,Yes,Bank Withdrawal,No
+1,44.8,72.25999999999999,Month-to-Month,Yes,Bank Withdrawal,No
+66,116.25,8078.07,One Year,Yes,Bank Withdrawal,No
+54,110.35,6010.87,One Year,Yes,Bank Withdrawal,Yes
+1,76.0,111.01,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,75.5,363.13,Month-to-Month,Yes,Bank Withdrawal,Yes
+25,89.05,3018.2,One Year,Yes,Bank Withdrawal,Yes
+18,25.1,1125.96,Two Year,No,Credit Card,No
+1,94.6,95.77,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,54.85,155.68,Month-to-Month,Yes,Credit Card,Yes
+40,55.8,2189.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+42,99.0,4190.02,Two Year,Yes,Credit Card,No
+9,44.4,696.0,Month-to-Month,Yes,Credit Card,No
+61,20.25,1940.99,Two Year,No,Credit Card,No
+48,60.6,5231.81,One Year,Yes,Bank Withdrawal,No
+45,25.5,3025.45,Two Year,No,Credit Card,No
+35,19.7,1269.75,Two Year,No,Credit Card,No
+71,87.95,7008.610000000001,Two Year,Yes,Bank Withdrawal,No
+5,55.8,424.55,Month-to-Month,Yes,Credit Card,No
+1,20.3,49.49,Month-to-Month,No,Credit Card,No
+55,75.75,5153.05,One Year,Yes,Bank Withdrawal,No
+59,89.75,7005.53,Two Year,Yes,Bank Withdrawal,No
+67,60.05,4431.56,One Year,Yes,Credit Card,No
+72,95.1,8192.43,Two Year,Yes,Bank Withdrawal,No
+46,100.25,5741.01,One Year,Yes,Bank Withdrawal,No
+4,19.5,111.13,Two Year,No,Credit Card,No
+58,79.8,5844.030000000001,Month-to-Month,Yes,Bank Withdrawal,No
+47,20.05,1257.52,One Year,No,Credit Card,No
+67,50.55,6574.049999999999,One Year,Yes,Credit Card,No
+17,55.35,1264.41,Month-to-Month,Yes,Credit Card,No
+57,112.95,9250.02,Two Year,Yes,Bank Withdrawal,Yes
+4,20.15,214.66,Month-to-Month,No,Credit Card,No
+7,96.2,961.21,Month-to-Month,Yes,Bank Withdrawal,No
+13,94.1,1781.88,Month-to-Month,Yes,Bank Withdrawal,Yes
+5,96.5,596.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+52,111.25,7667.059999999999,One Year,Yes,Credit Card,Yes
+10,80.85,1119.4,Two Year,Yes,Mailed Check,No
+43,115.05,5952.89,Two Year,Yes,Credit Card,No
+35,20.75,1367.1,Month-to-Month,No,Bank Withdrawal,No
+67,50.95,3521.7,Two Year,Yes,Bank Withdrawal,No
+22,88.75,2135.73,Month-to-Month,Yes,Bank Withdrawal,No
+1,20.55,36.46,Month-to-Month,No,Bank Withdrawal,Yes
+66,47.4,3177.25,Two Year,Yes,Mailed Check,No
+1,19.1,53.89,Month-to-Month,No,Credit Card,Yes
+67,53.4,3579.15,Month-to-Month,Yes,Credit Card,No
+54,79.85,4720.81,Month-to-Month,Yes,Bank Withdrawal,No
+57,53.5,4656.88,One Year,Yes,Bank Withdrawal,No
+12,24.95,587.24,One Year,No,Credit Card,No
+66,79.85,7545.61,Two Year,Yes,Bank Withdrawal,No
+1,60.15,113.63,Month-to-Month,Yes,Bank Withdrawal,Yes
+22,19.6,872.62,One Year,No,Credit Card,No
+10,79.95,970.2,Month-to-Month,Yes,Bank Withdrawal,Yes
+47,94.9,6507.0,One Year,Yes,Credit Card,No
+61,101.15,8587.83,One Year,Yes,Bank Withdrawal,No
+65,76.15,6332.25,Two Year,Yes,Bank Withdrawal,No
+38,80.45,4877.59,Two Year,Yes,Credit Card,No
+9,19.85,388.26,One Year,No,Credit Card,No
+8,29.25,226.95,Month-to-Month,Yes,Credit Card,No
+72,104.8,10385.38,Two Year,Yes,Bank Withdrawal,No
+64,94.25,7574.519999999999,Two Year,Yes,Bank Withdrawal,No
+45,81.3,4000.55,Month-to-Month,Yes,Credit Card,No
+72,92.0,7175.19,Two Year,Yes,Credit Card,No
+47,55.3,3840.8,Month-to-Month,Yes,Bank Withdrawal,No
+10,85.25,975.5,Month-to-Month,Yes,Bank Withdrawal,Yes
+52,19.35,1544.94,Two Year,No,Credit Card,No
+3,20.25,66.16,Month-to-Month,No,Bank Withdrawal,No
+50,103.85,7128.4,Month-to-Month,Yes,Bank Withdrawal,Yes
+6,20.2,199.81,Month-to-Month,No,Credit Card,No
+7,61.4,549.78,Month-to-Month,Yes,Bank Withdrawal,No
+43,49.05,2055.91,Month-to-Month,Yes,Bank Withdrawal,Yes
+18,80.65,2181.56,Month-to-Month,Yes,Bank Withdrawal,Yes
+5,65.6,382.9,Month-to-Month,Yes,Bank Withdrawal,No
+71,80.6,6579.37,Two Year,Yes,Bank Withdrawal,No
+4,72.2,425.47,Month-to-Month,Yes,Bank Withdrawal,Yes
+22,65.05,2400.71,Month-to-Month,Yes,Credit Card,No
+16,19.75,691.54,Month-to-Month,No,Credit Card,No
+41,20.65,2131.57,Two Year,No,Credit Card,No
+55,55.7,5100.1900000000005,Month-to-Month,Yes,Bank Withdrawal,No
+69,54.95,3772.5,Two Year,Yes,Credit Card,No
+40,80.8,3651.55,One Year,Yes,Bank Withdrawal,No
+10,54.25,712.6,Month-to-Month,Yes,Bank Withdrawal,No
+50,19.85,2348.1,One Year,No,Bank Withdrawal,No
+28,54.9,1596.15,Month-to-Month,Yes,Credit Card,No
+41,19.3,1644.88,Two Year,No,Bank Withdrawal,No
+32,91.05,4525.9400000000005,Month-to-Month,Yes,Bank Withdrawal,Yes
+5,94.45,694.9000000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+46,91.3,4675.13,One Year,Yes,Bank Withdrawal,No
+28,74.9,3308.3900000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,56.55,181.73,Month-to-Month,Yes,Credit Card,No
+36,95.0,3655.89,Month-to-Month,Yes,Bank Withdrawal,No
+71,25.0,5161.71,Two Year,No,Bank Withdrawal,No
+19,79.85,1790.5700000000002,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,70.1,211.63,Month-to-Month,Yes,Bank Withdrawal,No
+1,48.6,56.59,Month-to-Month,Yes,Bank Withdrawal,No
+66,95.3,7978.179999999999,One Year,Yes,Bank Withdrawal,No
+58,65.25,6230.879999999999,Month-to-Month,Yes,Credit Card,No
+15,58.6,1161.55,Month-to-Month,Yes,Credit Card,Yes
+7,49.65,305.55,Two Year,Yes,Credit Card,No
+4,25.15,99.95,Month-to-Month,Yes,Bank Withdrawal,No
+26,60.05,2196.73,Month-to-Month,Yes,Bank Withdrawal,Yes
+55,54.55,3028.3,Month-to-Month,Yes,Bank Withdrawal,Yes
+20,82.4,2290.92,Month-to-Month,Yes,Bank Withdrawal,Yes
+24,20.4,1343.44,One Year,No,Credit Card,No
+72,25.2,3819.22,Two Year,No,Bank Withdrawal,No
+48,111.8,6047.009999999999,Two Year,Yes,Credit Card,No
+1,91.3,134.91,Month-to-Month,Yes,Bank Withdrawal,Yes
+46,69.1,3993.19,One Year,Yes,Credit Card,No
+57,59.6,4408.75,One Year,Yes,Credit Card,No
+28,18.25,1665.62,One Year,No,Credit Card,No
+63,68.8,6528.66,One Year,Yes,Bank Withdrawal,No
+70,105.55,9557.15,One Year,Yes,Bank Withdrawal,No
+25,105.5,2946.05,Month-to-Month,Yes,Bank Withdrawal,No
+34,100.45,4614.51,Month-to-Month,Yes,Bank Withdrawal,No
+1,90.85,99.41,Month-to-Month,Yes,Credit Card,Yes
+2,80.2,255.63,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,69.85,7119.750000000001,Two Year,Yes,Bank Withdrawal,No
+4,100.85,441.01,Month-to-Month,Yes,Credit Card,No
+44,95.1,5500.23,Month-to-Month,Yes,Credit Card,No
+16,96.4,2047.76,Month-to-Month,Yes,Bank Withdrawal,Yes
+12,58.35,836.1899999999999,Month-to-Month,Yes,Credit Card,No
+69,81.5,5776.81,Two Year,Yes,Credit Card,No
+46,21.1,2444.98,Two Year,No,Bank Withdrawal,No
+65,53.5,3517.9,Two Year,Yes,Bank Withdrawal,No
+68,89.95,7902.780000000001,Two Year,Yes,Bank Withdrawal,No
+62,101.15,8444.03,Two Year,Yes,Bank Withdrawal,No
+7,18.95,362.81,Month-to-Month,No,Credit Card,No
+28,100.2,2991.89,One Year,Yes,Bank Withdrawal,No
+11,104.05,1323.4,Month-to-Month,Yes,Bank Withdrawal,Yes
+54,70.7,6386.3,One Year,Yes,Bank Withdrawal,No
+2,43.95,123.28,Month-to-Month,Yes,Bank Withdrawal,No
+18,39.05,669.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+44,54.0,2434.78,One Year,Yes,Bank Withdrawal,No
+13,96.65,1755.65,Month-to-Month,Yes,Mailed Check,Yes
+65,89.85,8336.099999999999,One Year,Yes,Bank Withdrawal,No
+33,25.7,2030.6,Two Year,No,Credit Card,No
+3,89.85,319.75,Month-to-Month,Yes,Credit Card,No
+1,19.95,58.790000000000006,Month-to-Month,No,Credit Card,No
+68,107.15,9613.28,One Year,Yes,Credit Card,No
+7,71.05,682.15,Month-to-Month,Yes,Bank Withdrawal,No
+71,105.1,10718.96,Month-to-Month,Yes,Credit Card,Yes
+56,89.7,5123.53,Month-to-Month,Yes,Credit Card,No
+26,85.2,2957.32,One Year,Yes,Bank Withdrawal,No
+58,91.55,7874.57,Month-to-Month,Yes,Bank Withdrawal,No
+20,96.55,2473.05,Month-to-Month,Yes,Bank Withdrawal,No
+56,100.65,7711.41,Month-to-Month,Yes,Bank Withdrawal,Yes
+62,89.1,5913.42,Month-to-Month,Yes,Bank Withdrawal,No
+20,19.5,1177.95,One Year,No,Credit Card,No
+19,44.9,1495.34,Month-to-Month,Yes,Credit Card,No
+1,19.2,51.98,Month-to-Month,No,Credit Card,No
+72,111.9,11514.81,Two Year,Yes,Credit Card,No
+17,85.35,2089.3900000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
+23,24.35,1642.96,One Year,No,Credit Card,No
+39,30.1,1281.3,Month-to-Month,Yes,Credit Card,Yes
+3,53.4,331.74,Month-to-Month,Yes,Credit Card,Yes
+2,45.85,116.54,Month-to-Month,Yes,Credit Card,No
+4,50.4,328.36,Month-to-Month,Yes,Credit Card,Yes
+21,90.05,2029.19,Month-to-Month,Yes,Bank Withdrawal,No
+64,105.4,9915.15,Two Year,Yes,Bank Withdrawal,No
+59,99.5,8286.060000000001,Two Year,Yes,Credit Card,No
+57,20.75,3326.41,Two Year,No,Credit Card,No
+65,95.45,8329.95,Two Year,Yes,Bank Withdrawal,No
+66,45.55,3027.25,One Year,Yes,Bank Withdrawal,No
+66,54.65,3585.25,Two Year,Yes,Bank Withdrawal,No
+1,50.15,90.02,Month-to-Month,Yes,Bank Withdrawal,No
+17,20.05,359.5,One Year,No,Credit Card,No
+9,74.85,825.6500000000001,Month-to-Month,Yes,Bank Withdrawal,No
+47,74.45,3673.39,Two Year,Yes,Credit Card,No
+52,89.45,5344.06,Two Year,Yes,Credit Card,No
+1,70.25,90.3,Month-to-Month,Yes,Bank Withdrawal,No
+2,42.6,72.4,Month-to-Month,Yes,Bank Withdrawal,Yes
+22,63.55,1760.64,Two Year,Yes,Credit Card,No
+15,25.05,983.65,Two Year,No,Bank Withdrawal,No
+15,96.3,1863.4,Month-to-Month,Yes,Credit Card,Yes
+72,97.0,9897.08,Two Year,Yes,Bank Withdrawal,No
+1,99.75,140.46,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,102.65,9602.3,Two Year,Yes,Credit Card,No
+36,76.35,4221.67,One Year,Yes,Credit Card,No
+14,78.1,1184.7,Month-to-Month,Yes,Bank Withdrawal,No
+45,115.65,6643.35,Month-to-Month,Yes,Bank Withdrawal,No
+9,75.5,862.04,Two Year,Yes,Credit Card,No
+59,66.4,4905.74,One Year,Yes,Credit Card,No
+43,79.15,5333.04,Two Year,Yes,Credit Card,No
+25,25.3,815.6,One Year,No,Bank Withdrawal,Yes
+49,59.6,3229.51,Month-to-Month,Yes,Credit Card,No
+3,49.9,269.81,Month-to-Month,Yes,Credit Card,Yes
+1,19.9,56.53,Month-to-Month,No,Credit Card,Yes
+8,92.1,1073.39,Month-to-Month,Yes,Bank Withdrawal,Yes
+14,80.35,1128.15,Two Year,Yes,Bank Withdrawal,No
+2,20.55,67.0,Month-to-Month,No,Mailed Check,No
+8,86.55,847.73,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,24.45,3189.42,Two Year,No,Bank Withdrawal,No
+54,79.95,6883.85,Two Year,Yes,Bank Withdrawal,No
+66,20.0,1890.98,Two Year,No,Credit Card,No
+16,19.05,990.81,One Year,No,Credit Card,No
+30,64.5,3087.3500000000004,One Year,Yes,Bank Withdrawal,No
+70,113.65,10167.59,Two Year,Yes,Bank Withdrawal,No
+71,56.45,3985.35,One Year,Yes,Bank Withdrawal,No
+1,81.1,103.96,Month-to-Month,Yes,Bank Withdrawal,Yes
+62,20.65,1909.75,Two Year,No,Credit Card,No
+54,104.1,7932.700000000001,Month-to-Month,Yes,Bank Withdrawal,No
+56,111.95,7508.66,One Year,Yes,Bank Withdrawal,Yes
+5,64.4,403.75,Month-to-Month,Yes,Credit Card,No
+48,69.7,5167.33,One Year,Yes,Bank Withdrawal,No
+1,55.4,68.41,Month-to-Month,Yes,Bank Withdrawal,Yes
+26,82.0,2995.13,One Year,Yes,Credit Card,No
+54,100.1,7699.719999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+8,60.9,714.5699999999999,One Year,Yes,Bank Withdrawal,No
+12,50.95,605.75,Month-to-Month,Yes,Bank Withdrawal,No
+65,25.1,3052.95,Two Year,No,Bank Withdrawal,No
+41,68.5,3358.36,One Year,Yes,Bank Withdrawal,No
+30,85.35,3840.7,One Year,Yes,Bank Withdrawal,Yes
+8,20.15,188.46,Two Year,No,Credit Card,No
+7,69.35,564.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+68,118.6,8039.200000000001,Two Year,Yes,Credit Card,No
+60,80.95,5903.370000000001,Two Year,Yes,Bank Withdrawal,No
+63,81.15,7398.629999999999,One Year,Yes,Credit Card,No
+10,85.6,1114.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,107.95,456.1,Month-to-Month,Yes,Mailed Check,No
+71,113.65,8473.52,Two Year,Yes,Credit Card,No
+8,75.25,727.26,Month-to-Month,Yes,Bank Withdrawal,No
+68,20.5,4716.78,Two Year,No,Credit Card,No
+39,80.0,4575.25,One Year,Yes,Credit Card,Yes
+13,25.0,789.97,Two Year,No,Bank Withdrawal,No
+35,19.85,1053.46,Two Year,No,Credit Card,No
+69,84.7,9216.43,Two Year,Yes,Credit Card,No
+26,35.4,978.6,One Year,Yes,Credit Card,No
+36,53.1,1901.25,Two Year,Yes,Credit Card,No
+72,79.05,6335.58,Two Year,Yes,Bank Withdrawal,No
+30,85.0,2768.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,19.55,183.99,Month-to-Month,No,Bank Withdrawal,No
+24,89.85,2836.33,Month-to-Month,Yes,Mailed Check,Yes
+46,80.4,5861.719999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+15,20.55,815.4000000000001,One Year,No,Credit Card,No
+30,40.35,1187.05,One Year,Yes,Credit Card,No
+40,71.35,4012.8,Month-to-Month,Yes,Credit Card,No
+50,82.5,5220.25,One Year,Yes,Credit Card,No
+11,89.7,1091.26,Month-to-Month,Yes,Bank Withdrawal,Yes
+47,67.45,5450.1900000000005,Two Year,Yes,Credit Card,No
+47,109.55,5482.6900000000005,Month-to-Month,Yes,Bank Withdrawal,Yes
+25,65.8,1680.86,Month-to-Month,Yes,Bank Withdrawal,No
+6,59.45,422.88,Month-to-Month,Yes,Bank Withdrawal,No
+27,19.7,1380.86,Two Year,No,Credit Card,No
+57,49.9,2782.4,Month-to-Month,Yes,Bank Withdrawal,No
+42,48.15,2032.3,Two Year,Yes,Credit Card,No
+45,51.0,2264.5,One Year,Yes,Bank Withdrawal,No
+72,25.0,4727.76,Two Year,No,Credit Card,No
+42,33.55,1495.3,One Year,Yes,Mailed Check,Yes
+63,20.0,4163.95,Two Year,No,Credit Card,No
+61,25.0,3453.4,Two Year,No,Credit Card,No
+12,24.0,583.69,Two Year,No,Bank Withdrawal,No
+1,19.6,24.96,Month-to-Month,No,Credit Card,Yes
+13,100.75,2010.84,Month-to-Month,Yes,Bank Withdrawal,No
+35,70.3,2861.6000000000004,Month-to-Month,Yes,Bank Withdrawal,Yes
+31,83.85,3035.71,Month-to-Month,Yes,Bank Withdrawal,No
+72,80.45,6316.160000000001,Two Year,Yes,Bank Withdrawal,No
+71,19.9,2890.54,Two Year,No,Credit Card,No
+27,53.45,1868.88,Month-to-Month,Yes,Credit Card,No
+60,116.6,9703.9,One Year,Yes,Credit Card,No
+13,20.0,289.38,Two Year,No,Credit Card,No
+23,54.25,2116.94,Month-to-Month,Yes,Bank Withdrawal,No
+1,69.6,115.4,Month-to-Month,Yes,Bank Withdrawal,Yes
+53,48.7,2495.2,Month-to-Month,Yes,Bank Withdrawal,No
+48,70.95,5777.68,One Year,Yes,Bank Withdrawal,No
+1,74.35,79.14999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,45.1,60.38,Month-to-Month,Yes,Bank Withdrawal,Yes
+54,20.05,2869.28,Two Year,No,Credit Card,No
+5,81.0,577.41,Month-to-Month,Yes,Bank Withdrawal,Yes
+69,104.05,7435.88,One Year,Yes,Bank Withdrawal,Yes
+3,69.85,304.13,Month-to-Month,Yes,Bank Withdrawal,No
+19,19.9,976.12,Month-to-Month,No,Credit Card,No
+7,70.1,559.67,Month-to-Month,Yes,Credit Card,Yes
+23,90.15,2554.86,Month-to-Month,Yes,Credit Card,No
+1,19.65,43.32,Month-to-Month,No,Credit Card,No
+70,89.0,8620.0,Two Year,Yes,Bank Withdrawal,No
+51,19.4,2916.88,One Year,No,Credit Card,No
+47,90.05,5934.95,Month-to-Month,Yes,Bank Withdrawal,No
+35,91.0,4137.15,Month-to-Month,Yes,Credit Card,No
+26,80.5,2716.96,Month-to-Month,Yes,Bank Withdrawal,Yes
+63,90.45,6505.73,One Year,Yes,Credit Card,No
+23,106.4,2888.76,Month-to-Month,Yes,Bank Withdrawal,Yes
+15,84.45,1422.4,Month-to-Month,Yes,Mailed Check,No
+6,91.1,526.16,Month-to-Month,Yes,Bank Withdrawal,Yes
+32,19.8,1936.34,One Year,No,Credit Card,No
+71,80.1,6364.27,Two Year,Yes,Credit Card,No
+34,75.55,2495.78,Month-to-Month,Yes,Bank Withdrawal,No
+51,19.55,2563.71,Two Year,No,Credit Card,No
+72,107.45,7771.82,Two Year,Yes,Credit Card,No
+25,99.5,3560.05,Month-to-Month,Yes,Bank Withdrawal,Yes
+26,26.0,1554.27,One Year,No,Credit Card,No
+60,50.05,2911.5,One Year,Yes,Bank Withdrawal,No
+8,74.05,617.59,Two Year,Yes,Bank Withdrawal,No
+13,19.55,814.29,Two Year,No,Mailed Check,No
+3,30.75,82.85,Month-to-Month,Yes,Bank Withdrawal,No
+1,20.25,60.71,Month-to-Month,No,Credit Card,No
+39,50.65,1901.89,Month-to-Month,Yes,Credit Card,No
+68,24.0,1848.58,Two Year,No,Bank Withdrawal,No
+1,70.55,88.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+68,110.25,10629.11,Two Year,Yes,Credit Card,No
+58,59.9,6345.94,Two Year,Yes,Credit Card,No
+41,89.2,5359.39,Month-to-Month,Yes,Bank Withdrawal,No
+72,113.8,9622.04,Two Year,Yes,Bank Withdrawal,No
+62,24.8,2498.01,One Year,No,Bank Withdrawal,No
+25,19.2,682.1,Month-to-Month,No,Credit Card,No
+44,88.4,4996.18,One Year,Yes,Credit Card,Yes
+9,99.45,1015.34,Month-to-Month,Yes,Credit Card,Yes
+2,79.2,208.31,Month-to-Month,Yes,Bank Withdrawal,Yes
+21,102.8,2460.2200000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
+57,44.85,2560.88,Month-to-Month,Yes,Bank Withdrawal,Yes
+39,41.1,1597.05,Month-to-Month,Yes,Bank Withdrawal,No
+20,20.0,799.45,One Year,No,Credit Card,No
+9,91.75,1063.8,Month-to-Month,Yes,Bank Withdrawal,Yes
+67,111.25,9858.66,One Year,Yes,Bank Withdrawal,No
+17,50.3,1622.17,Month-to-Month,Yes,Credit Card,No
+72,20.3,3356.67,Two Year,No,Bank Withdrawal,No
+3,50.15,208.77,Month-to-Month,Yes,Bank Withdrawal,Yes
+11,44.65,793.01,Month-to-Month,Yes,Credit Card,No
+48,117.45,7504.82,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,53.65,3784.0,Two Year,Yes,Credit Card,No
+39,104.7,4505.740000000001,One Year,Yes,Credit Card,Yes
+9,81.15,1143.5100000000002,Month-to-Month,Yes,Bank Withdrawal,No
+23,19.5,791.74,Month-to-Month,No,Credit Card,No
+56,106.6,7281.07,Month-to-Month,Yes,Credit Card,No
+5,100.5,655.0,Month-to-Month,Yes,Bank Withdrawal,Yes
+31,54.35,2423.24,Month-to-Month,Yes,Credit Card,No
+23,73.75,2562.29,One Year,Yes,Credit Card,No
+59,20.35,3121.37,One Year,No,Credit Card,No
+16,20.5,726.39,Two Year,No,Credit Card,No
+50,103.95,6395.3,One Year,Yes,Bank Withdrawal,No
+35,89.7,3219.15,One Year,Yes,Bank Withdrawal,No
+42,56.1,3225.32,One Year,Yes,Credit Card,No
+35,62.1,2171.35,Month-to-Month,Yes,Bank Withdrawal,No
+61,89.2,6386.320000000001,Month-to-Month,Yes,Credit Card,No
+16,91.55,1787.09,Month-to-Month,Yes,Bank Withdrawal,No
+17,20.75,566.83,One Year,No,Credit Card,No
+26,19.4,687.18,One Year,No,Credit Card,No
+5,83.15,655.2,Month-to-Month,Yes,Credit Card,Yes
+25,89.7,3073.2200000000003,Month-to-Month,Yes,Bank Withdrawal,Yes
+20,54.0,1502.1,One Year,Yes,Credit Card,No
+16,90.7,1820.18,Month-to-Month,Yes,Bank Withdrawal,No
+16,80.75,2057.3,Month-to-Month,Yes,Bank Withdrawal,No
+31,50.4,1580.1,One Year,Yes,Credit Card,No
+47,63.8,4500.07,Two Year,Yes,Bank Withdrawal,No
+17,19.65,1163.98,One Year,No,Bank Withdrawal,No
+2,70.7,160.97,Month-to-Month,Yes,Bank Withdrawal,Yes
+71,107.5,10025.44,Month-to-Month,Yes,Bank Withdrawal,No
+4,90.65,494.23,Month-to-Month,Yes,Bank Withdrawal,No
+13,18.8,468.87,Month-to-Month,No,Credit Card,No
+1,19.75,21.36,Month-to-Month,No,Credit Card,No
+3,36.85,108.7,Month-to-Month,Yes,Mailed Check,Yes
+51,81.0,6285.18,Month-to-Month,Yes,Bank Withdrawal,No
+72,97.75,8488.48,Two Year,Yes,Credit Card,No
+69,59.1,5133.82,One Year,Yes,Bank Withdrawal,No
+24,104.25,3628.14,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,94.6,376.48,Month-to-Month,Yes,Bank Withdrawal,Yes
+69,79.2,6908.289999999999,Two Year,Yes,Credit Card,No
+6,50.95,307.6,Month-to-Month,Yes,Credit Card,No
+72,111.65,9351.09,Two Year,Yes,Bank Withdrawal,No
+56,96.85,7833.17,Two Year,Yes,Bank Withdrawal,No
+66,114.3,7668.82,One Year,Yes,Bank Withdrawal,No
+3,20.2,161.38,Month-to-Month,No,Bank Withdrawal,No
+23,75.0,2331.42,Month-to-Month,Yes,Bank Withdrawal,No
+1,25.1,25.1,Month-to-Month,Yes,Mailed Check,Yes
+35,21.1,1558.7199999999998,One Year,No,Credit Card,No
+5,88.9,662.0,Month-to-Month,Yes,Mailed Check,Yes
+2,70.35,228.79,Month-to-Month,Yes,Bank Withdrawal,No
+25,20.95,1122.15,One Year,No,Bank Withdrawal,No
+46,89.15,5982.05,Month-to-Month,Yes,Credit Card,No
+72,80.2,9250.84,Two Year,Yes,Bank Withdrawal,No
+7,78.55,761.08,Month-to-Month,Yes,Bank Withdrawal,No
+71,105.7,9538.96,One Year,Yes,Bank Withdrawal,No
+56,98.7,6061.5,Month-to-Month,Yes,Bank Withdrawal,No
+40,78.85,4725.65,Month-to-Month,Yes,Credit Card,No
+27,69.35,2909.83,One Year,Yes,Credit Card,No
+3,25.0,78.25,Month-to-Month,Yes,Credit Card,No
+33,80.1,3451.7300000000005,One Year,Yes,Bank Withdrawal,No
+1,44.4,51.54,Month-to-Month,Yes,Bank Withdrawal,Yes
+68,79.6,8776.400000000001,Two Year,Yes,Bank Withdrawal,No
+31,25.0,766.8000000000001,Month-to-Month,Yes,Credit Card,No
+69,64.15,7045.820000000001,Two Year,Yes,Credit Card,No
+33,79.15,3593.87,One Year,Yes,Bank Withdrawal,No
+49,107.95,5609.25,Two Year,Yes,Bank Withdrawal,Yes
+49,99.25,6583.37,One Year,Yes,Credit Card,No
+22,95.9,3018.59,Month-to-Month,Yes,Credit Card,No
+37,40.55,1440.85,Two Year,Yes,Credit Card,No
+72,105.0,8063.56,Two Year,Yes,Credit Card,No
+71,85.75,8397.48,Two Year,Yes,Credit Card,No
+5,80.7,556.1500000000001,Month-to-Month,Yes,Bank Withdrawal,No
+55,19.15,2521.6,One Year,No,Credit Card,No
+62,97.95,6643.97,One Year,Yes,Credit Card,No
+11,76.4,1240.42,Month-to-Month,Yes,Bank Withdrawal,No
+1,81.95,126.89,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,81.05,117.37,Month-to-Month,Yes,Bank Withdrawal,No
+1,74.3,92.14,Two Year,Yes,Bank Withdrawal,No
+64,68.3,5869.360000000001,Two Year,Yes,Credit Card,No
+50,108.75,5890.9,Month-to-Month,Yes,Bank Withdrawal,No
+34,55.0,3352.9300000000003,One Year,Yes,Credit Card,No
+10,110.1,1223.6,Month-to-Month,Yes,Bank Withdrawal,Yes
+7,20.65,264.68,Month-to-Month,No,Credit Card,No
+70,51.05,3755.15,One Year,Yes,Bank Withdrawal,No
+33,100.0,3867.41,Month-to-Month,Yes,Bank Withdrawal,No
+60,104.7,8612.0,Two Year,Yes,Bank Withdrawal,No
+5,94.85,663.55,Month-to-Month,Yes,Bank Withdrawal,Yes
+50,39.45,2021.35,Month-to-Month,Yes,Credit Card,No
+24,78.4,2721.28,One Year,Yes,Bank Withdrawal,No
+5,59.9,527.8000000000001,Two Year,Yes,Credit Card,No
+1,50.15,89.93,Month-to-Month,Yes,Mailed Check,Yes
+36,20.85,1174.01,One Year,No,Bank Withdrawal,No
+72,25.0,3109.78,Two Year,No,Bank Withdrawal,No
+47,58.6,2873.8,Month-to-Month,Yes,Bank Withdrawal,No
+17,94.2,2118.98,Two Year,Yes,Bank Withdrawal,No
+9,64.95,795.5699999999999,Month-to-Month,Yes,Credit Card,No
+17,19.55,1001.99,One Year,No,Credit Card,No
+1,46.0,53.74,Month-to-Month,Yes,Bank Withdrawal,Yes
+31,90.7,4207.56,One Year,Yes,Bank Withdrawal,No
+16,85.35,1534.0300000000002,Month-to-Month,Yes,Credit Card,Yes
+26,47.85,1270.5,One Year,Yes,Bank Withdrawal,No
+12,19.35,419.99,One Year,No,Bank Withdrawal,No
+7,75.1,685.88,Month-to-Month,Yes,Bank Withdrawal,Yes
+8,19.8,387.01,One Year,No,Bank Withdrawal,No
+65,84.85,8172.299999999999,Two Year,Yes,Bank Withdrawal,No
+13,35.1,446.1,Month-to-Month,Yes,Bank Withdrawal,Yes
+52,20.65,2195.55,One Year,No,Mailed Check,No
+30,90.25,3657.15,Month-to-Month,Yes,Bank Withdrawal,Yes
+3,50.4,226.47,Month-to-Month,Yes,Bank Withdrawal,No
+17,82.65,1488.07,One Year,Yes,Credit Card,No
+25,61.6,1727.35,One Year,Yes,Bank Withdrawal,No
+65,91.55,6621.099999999999,Two Year,Yes,Bank Withdrawal,No
+26,19.3,1271.59,One Year,No,Credit Card,No
+56,106.8,7760.48,One Year,Yes,Bank Withdrawal,No
+20,89.1,2388.42,Month-to-Month,Yes,Bank Withdrawal,No
+10,65.5,875.8,Month-to-Month,Yes,Bank Withdrawal,No
+8,75.0,823.46,Month-to-Month,Yes,Credit Card,No
+18,44.35,1594.61,Month-to-Month,Yes,Bank Withdrawal,No
+18,71.1,1447.43,Month-to-Month,Yes,Bank Withdrawal,No
+9,29.95,258.95,Month-to-Month,Yes,Bank Withdrawal,Yes
+72,24.3,3113.49,Two Year,No,Bank Withdrawal,No
+54,69.95,5393.03,Two Year,Yes,Bank Withdrawal,No
+8,25.25,186.3,Month-to-Month,Yes,Credit Card,No
+69,23.95,3247.66,Two Year,No,Bank Withdrawal,No
+42,99.45,5702.89,Month-to-Month,Yes,Bank Withdrawal,Yes
+32,81.1,2635.84,One Year,Yes,Credit Card,No
+3,50.5,226.89,Month-to-Month,Yes,Mailed Check,No
+25,40.65,970.55,One Year,Yes,Credit Card,No
+27,53.8,2509.8099999999995,Month-to-Month,Yes,Bank Withdrawal,No
+22,85.1,2230.1,Month-to-Month,Yes,Bank Withdrawal,Yes
+64,20.05,1517.41,Two Year,No,Bank Withdrawal,No
+57,39.3,2191.45,Month-to-Month,Yes,Bank Withdrawal,Yes
+53,20.2,2151.4700000000003,One Year,No,Credit Card,No
+5,53.8,540.95,Month-to-Month,Yes,Bank Withdrawal,No
+54,105.4,8342.32,One Year,Yes,Credit Card,Yes
+34,85.35,3696.96,Month-to-Month,Yes,Bank Withdrawal,No
+51,56.4,2928.5,One Year,Yes,Credit Card,No
+28,59.55,2737.61,Month-to-Month,Yes,Bank Withdrawal,No
+33,93.35,4140.08,Month-to-Month,Yes,Bank Withdrawal,No
+47,106.35,5532.4800000000005,Month-to-Month,Yes,Bank Withdrawal,No
+10,104.4,1165.25,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,69.2,79.28,Month-to-Month,Yes,Bank Withdrawal,Yes
+49,100.6,5999.179999999999,One Year,Yes,Bank Withdrawal,Yes
+72,24.75,5292.78,Two Year,No,Credit Card,No
+49,97.95,5702.879999999999,One Year,Yes,Bank Withdrawal,No
+1,24.2,24.2,Month-to-Month,Yes,Mailed Check,No
+46,44.95,4023.62,Month-to-Month,Yes,Bank Withdrawal,No
+57,55.0,3094.05,Two Year,Yes,Bank Withdrawal,No
+40,60.3,2448.5,One Year,Yes,Credit Card,No
+8,66.65,767.35,Month-to-Month,Yes,Bank Withdrawal,No
+5,28.45,131.05,Month-to-Month,Yes,Bank Withdrawal,Yes
+64,20.2,3597.11,Two Year,No,Credit Card,No
+60,20.6,3917.2,Two Year,No,Credit Card,No
+71,87.25,9742.38,Two Year,Yes,Credit Card,No
+27,76.1,3134.3500000000004,Month-to-Month,Yes,Bank Withdrawal,No
+5,84.0,667.2,Month-to-Month,Yes,Bank Withdrawal,No
+7,69.9,714.23,Month-to-Month,Yes,Credit Card,No
+16,100.0,2140.03,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,85.8,120.27,Month-to-Month,Yes,Credit Card,Yes
+8,80.1,970.42,Month-to-Month,Yes,Bank Withdrawal,Yes
+4,19.95,95.64,One Year,No,Credit Card,No
+19,95.9,2400.53,Month-to-Month,Yes,Credit Card,Yes
+32,98.85,3858.88,Month-to-Month,Yes,Bank Withdrawal,No
+46,30.75,1489.3,One Year,Yes,Bank Withdrawal,No
+72,78.5,7932.889999999999,Two Year,Yes,Bank Withdrawal,No
+23,19.6,1209.57,Two Year,No,Credit Card,No
+8,19.95,537.86,Month-to-Month,No,Mailed Check,No
+55,59.2,3851.25,Two Year,Yes,Bank Withdrawal,No
+2,86.25,255.27,Month-to-Month,Yes,Bank Withdrawal,Yes
+21,86.05,2129.91,Month-to-Month,Yes,Bank Withdrawal,No
+1,54.3,98.32,Month-to-Month,Yes,Bank Withdrawal,No
+62,94.0,7759.18,One Year,Yes,Bank Withdrawal,No
+70,74.8,5895.4,Two Year,Yes,Credit Card,No
+1,20.8,68.94,Month-to-Month,No,Credit Card,No
+15,101.1,2114.55,Month-to-Month,Yes,Bank Withdrawal,Yes
+23,78.55,2947.66,One Year,Yes,Bank Withdrawal,No
+31,35.4,1077.5,Month-to-Month,Yes,Bank Withdrawal,Yes
+52,109.3,6869.15,Two Year,Yes,Bank Withdrawal,No
+1,20.25,43.41,Month-to-Month,No,Mailed Check,Yes
+9,98.3,1272.34,Month-to-Month,Yes,Credit Card,Yes
+66,105.0,7613.73,Month-to-Month,Yes,Credit Card,Yes
+71,85.45,7962.96,One Year,Yes,Bank Withdrawal,No
+1,93.3,101.29,Month-to-Month,Yes,Bank Withdrawal,Yes
+20,19.7,541.8,One Year,No,Bank Withdrawal,No
+23,19.65,494.79,Two Year,No,Credit Card,No
+54,84.4,6139.6900000000005,One Year,Yes,Bank Withdrawal,No
+4,70.15,364.26,Month-to-Month,Yes,Bank Withdrawal,Yes
+53,85.45,5388.04,Month-to-Month,Yes,Bank Withdrawal,Yes
+45,103.65,5861.6,Month-to-Month,Yes,Bank Withdrawal,No
+1,44.45,92.76,Month-to-Month,Yes,Mailed Check,Yes
+64,74.65,6595.110000000001,Two Year,Yes,Credit Card,No
+1,74.45,114.06,Month-to-Month,Yes,Credit Card,Yes
+53,101.9,5970.219999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+6,59.15,457.36,Month-to-Month,Yes,Bank Withdrawal,No
+1,30.55,70.55,Month-to-Month,Yes,Credit Card,No
+66,109.25,8489.76,Two Year,Yes,Bank Withdrawal,No
+1,45.75,69.99,Month-to-Month,Yes,Bank Withdrawal,Yes
+21,19.8,728.1,One Year,No,Credit Card,No
+2,74.4,158.98000000000002,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,76.2,161.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,84.3,95.93,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,79.15,103.63,Month-to-Month,Yes,Bank Withdrawal,Yes
+6,20.2,382.73,Month-to-Month,No,Credit Card,No
+60,39.6,2386.04,Two Year,Yes,Bank Withdrawal,No
+13,99.0,1615.52,Month-to-Month,Yes,Credit Card,Yes
+7,101.95,943.47,Month-to-Month,Yes,Bank Withdrawal,Yes
+50,105.05,7208.3,Two Year,Yes,Credit Card,No
+61,64.05,5991.24,One Year,Yes,Bank Withdrawal,No
+69,19.3,2671.96,Two Year,No,Bank Withdrawal,No
+1,20.65,55.89,Month-to-Month,No,Credit Card,No
+46,19.4,3152.85,Two Year,No,Credit Card,No
+40,51.1,3472.5,Month-to-Month,Yes,Bank Withdrawal,No
+53,19.55,2614.33,One Year,No,Bank Withdrawal,No
+18,55.95,1415.26,Month-to-Month,Yes,Credit Card,No
+1,29.95,29.95,Month-to-Month,Yes,Bank Withdrawal,Yes
+22,49.45,1031.4,One Year,Yes,Credit Card,No
+1,46.2,94.78,Month-to-Month,Yes,Credit Card,Yes
+22,94.95,3200.34,Month-to-Month,Yes,Bank Withdrawal,No
+35,60.55,3550.95,Month-to-Month,Yes,Bank Withdrawal,No
+35,75.35,3512.4500000000003,Month-to-Month,Yes,Credit Card,Yes
+25,81.75,2658.8,Month-to-Month,Yes,Bank Withdrawal,No
+42,25.1,1097.15,Month-to-Month,Yes,Credit Card,No
+30,51.2,1561.5,Month-to-Month,Yes,Credit Card,Yes
+1,21.1,39.91,Month-to-Month,No,Credit Card,No
+63,19.95,3651.48,Two Year,No,Bank Withdrawal,No
+24,104.15,3465.61,Month-to-Month,Yes,Bank Withdrawal,No
+70,40.05,2799.75,Two Year,Yes,Mailed Check,No
+7,20.0,249.88,Month-to-Month,No,Bank Withdrawal,Yes
+27,19.15,1357.0700000000002,Month-to-Month,No,Credit Card,No
+32,84.15,3785.31,Month-to-Month,Yes,Bank Withdrawal,Yes
+14,31.1,419.7,Month-to-Month,Yes,Mailed Check,No
+60,60.8,3603.45,Two Year,Yes,Credit Card,No
+19,20.2,989.7,Two Year,No,Credit Card,No
+41,104.4,4393.48,Month-to-Month,Yes,Bank Withdrawal,No
+30,49.9,1708.75,Month-to-Month,Yes,Bank Withdrawal,No
+53,111.8,8026.21,One Year,Yes,Bank Withdrawal,No
+31,75.25,3243.3700000000003,One Year,Yes,Bank Withdrawal,No
+15,48.85,1212.0,Month-to-Month,Yes,Bank Withdrawal,No
+4,50.05,218.03,Month-to-Month,Yes,Credit Card,Yes
+26,90.1,2931.1400000000003,One Year,Yes,Credit Card,No
+63,84.0,7890.5,One Year,Yes,Bank Withdrawal,No
+17,76.45,1251.25,Month-to-Month,Yes,Bank Withdrawal,Yes
+20,18.9,1024.85,Month-to-Month,No,Credit Card,No
+61,79.4,7289.83,One Year,Yes,Bank Withdrawal,No
+53,25.55,3064.16,Two Year,No,Credit Card,No
+72,24.05,5186.030000000001,Two Year,No,Bank Withdrawal,No
+53,106.95,7364.9,One Year,Yes,Credit Card,Yes
+10,20.0,389.6,Month-to-Month,No,Credit Card,No
+40,105.75,5116.55,One Year,Yes,Bank Withdrawal,No
+59,64.05,3886.85,Two Year,Yes,Credit Card,No
+17,19.7,718.77,Month-to-Month,No,Credit Card,No
+10,20.55,356.95,Month-to-Month,No,Credit Card,No
+61,94.1,7281.64,Two Year,Yes,Bank Withdrawal,Yes
+65,85.75,6279.56,Two Year,Yes,Bank Withdrawal,No
+15,19.5,980.15,One Year,No,Credit Card,No
+67,54.2,3623.95,Two Year,Yes,Credit Card,No
+33,20.1,1516.6,One Year,No,Credit Card,No
+21,74.05,1672.17,Month-to-Month,Yes,Bank Withdrawal,Yes
+38,80.3,4659.97,One Year,Yes,Credit Card,Yes
+56,59.5,5380.049999999999,Two Year,Yes,Credit Card,No
+56,94.8,5856.22,One Year,Yes,Credit Card,No
+43,84.85,4024.43,Two Year,Yes,Bank Withdrawal,No
+14,74.95,1225.94,Month-to-Month,Yes,Bank Withdrawal,Yes
+59,94.05,6643.16,One Year,Yes,Bank Withdrawal,No
+12,89.4,1305.17,Month-to-Month,Yes,Bank Withdrawal,Yes
+55,104.15,6326.6,One Year,Yes,Bank Withdrawal,Yes
+43,85.1,3799.32,One Year,Yes,Credit Card,No
+42,54.5,3096.21,Month-to-Month,Yes,Credit Card,No
+67,100.25,6892.68,One Year,Yes,Bank Withdrawal,No
+68,95.1,7315.12,Two Year,Yes,Bank Withdrawal,No
+68,89.6,7768.44,Month-to-Month,Yes,Bank Withdrawal,Yes
+12,60.65,702.89,One Year,Yes,Bank Withdrawal,No
+11,64.9,865.26,Month-to-Month,Yes,Bank Withdrawal,No
+19,69.6,1655.99,Month-to-Month,Yes,Mailed Check,No
+5,47.15,333.20000000000005,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,54.5,87.71000000000001,Month-to-Month,Yes,Bank Withdrawal,No
+1,44.0,70.15,Month-to-Month,Yes,Credit Card,No
+2,90.0,283.89,Month-to-Month,Yes,Credit Card,Yes
+3,69.55,171.40999999999997,Month-to-Month,Yes,Bank Withdrawal,No
+14,95.6,1799.98,Month-to-Month,Yes,Bank Withdrawal,No
+24,35.75,830.8,Two Year,Yes,Credit Card,No
+41,89.55,5583.77,One Year,Yes,Bank Withdrawal,No
+29,20.65,1369.41,Month-to-Month,No,Mailed Check,No
+10,85.95,923.6,Month-to-Month,Yes,Bank Withdrawal,No
+1,44.0,57.4,Month-to-Month,Yes,Bank Withdrawal,No
+46,20.2,1062.72,One Year,No,Bank Withdrawal,No
+68,24.15,4068.57,Two Year,No,Bank Withdrawal,No
+72,55.65,3880.05,Two Year,Yes,Credit Card,No
+15,80.2,1398.45,Month-to-Month,Yes,Bank Withdrawal,Yes
+23,99.95,3257.37,One Year,Yes,Credit Card,No
+7,25.05,468.86,Month-to-Month,No,Bank Withdrawal,No
+5,91.4,472.7,Month-to-Month,Yes,Bank Withdrawal,Yes
+5,25.45,161.8,Month-to-Month,No,Credit Card,No
+1,69.55,82.00999999999999,Month-to-Month,Yes,Bank Withdrawal,Yes
+4,50.3,395.66,Month-to-Month,Yes,Bank Withdrawal,No
+10,34.7,329.8,Month-to-Month,Yes,Bank Withdrawal,Yes
+9,70.5,964.29,Month-to-Month,Yes,Bank Withdrawal,No
+72,97.7,8928.18,Two Year,Yes,Credit Card,No
+5,89.35,512.25,Month-to-Month,Yes,Bank Withdrawal,Yes
+19,56.1,1734.62,Month-to-Month,Yes,Credit Card,No
+12,91.3,1502.62,Month-to-Month,Yes,Bank Withdrawal,Yes
+11,19.65,674.1099999999999,Two Year,No,Credit Card,No
+27,101.9,3221.69,One Year,Yes,Credit Card,No
+51,83.4,6491.61,Month-to-Month,Yes,Bank Withdrawal,No
+11,20.3,784.4200000000001,Month-to-Month,No,Bank Withdrawal,No
+11,65.15,907.16,Month-to-Month,Yes,Bank Withdrawal,No
+70,108.15,8334.45,One Year,Yes,Credit Card,No
+24,21.1,985.05,Two Year,No,Credit Card,No
+29,84.45,3289.83,Month-to-Month,Yes,Bank Withdrawal,Yes
+1,19.3,35.66,Month-to-Month,No,Credit Card,No
+41,20.0,1223.99,Two Year,No,Mailed Check,No
+6,69.25,654.56,Month-to-Month,Yes,Mailed Check,Yes
+28,19.55,987.6,Month-to-Month,No,Bank Withdrawal,No
+27,100.75,3173.44,Month-to-Month,Yes,Bank Withdrawal,No
+4,80.3,479.16,Month-to-Month,Yes,Credit Card,No
+9,44.2,780.6300000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+21,71.05,2012.29,Two Year,Yes,Credit Card,No
+1,20.0,66.77000000000001,Month-to-Month,No,Mailed Check,Yes
+4,74.9,426.67,Month-to-Month,Yes,Bank Withdrawal,Yes
+5,20.1,111.1,One Year,No,Credit Card,No
+59,106.15,8334.77,One Year,Yes,Bank Withdrawal,No
+69,73.7,5426.81,One Year,Yes,Credit Card,No
+24,51.1,1325.52,Month-to-Month,Yes,Credit Card,No
+2,90.35,199.8,Month-to-Month,Yes,Bank Withdrawal,No
+40,40.25,1564.05,One Year,Yes,Credit Card,No
+54,103.95,7986.43,One Year,Yes,Bank Withdrawal,Yes
+50,24.95,2376.45,Two Year,No,Credit Card,No
+10,94.85,1386.05,Month-to-Month,Yes,Bank Withdrawal,Yes
+71,99.65,7458.86,One Year,Yes,Credit Card,No
+1,19.85,51.620000000000005,Month-to-Month,No,Bank Withdrawal,Yes
+2,35.1,78.75,Month-to-Month,Yes,Bank Withdrawal,Yes
+10,45.8,590.7,Month-to-Month,Yes,Credit Card,No
+49,74.45,4089.89,Two Year,Yes,Bank Withdrawal,No
+12,19.0,467.31,Month-to-Month,No,Credit Card,Yes
+17,19.95,751.07,One Year,No,Credit Card,No
+59,19.3,2701.33,Two Year,No,Credit Card,No
+13,19.65,675.49,One Year,No,Bank Withdrawal,No
+72,89.85,10190.07,Two Year,Yes,Bank Withdrawal,No
+71,19.7,3003.41,Two Year,No,Credit Card,No
+11,20.45,434.17,Month-to-Month,No,Bank Withdrawal,No
+1,75.35,114.24,Month-to-Month,Yes,Credit Card,No
+1,89.15,121.5,Month-to-Month,Yes,Mailed Check,Yes
+10,36.25,374.0,Month-to-Month,Yes,Bank Withdrawal,No
+38,83.45,3252.13,Two Year,Yes,Bank Withdrawal,No
+70,19.85,4158.76,Two Year,No,Credit Card,No
+15,46.3,1003.5,Month-to-Month,Yes,Bank Withdrawal,No
+24,94.1,3162.93,Month-to-Month,Yes,Bank Withdrawal,No
+10,67.8,1023.95,Month-to-Month,Yes,Credit Card,No
+71,109.7,8611.41,Two Year,Yes,Bank Withdrawal,No
+25,61.05,1540.2,One Year,Yes,Bank Withdrawal,No
+67,87.4,7821.6,One Year,Yes,Bank Withdrawal,Yes
+55,76.25,6055.9,One Year,Yes,Bank Withdrawal,No
+52,68.75,3752.51,One Year,Yes,Bank Withdrawal,No
+21,20.5,917.38,One Year,No,Bank Withdrawal,No
+52,83.8,4709.24,Month-to-Month,Yes,Credit Card,No
+48,103.25,5342.83,One Year,Yes,Credit Card,Yes
+66,75.1,6960.0,One Year,Yes,Bank Withdrawal,No
+27,49.0,1363.98,Month-to-Month,Yes,Mailed Check,No
+56,24.95,3096.26,Two Year,No,Credit Card,No
+2,80.95,205.81,Month-to-Month,Yes,Bank Withdrawal,Yes
+61,24.2,3570.4400000000005,Two Year,No,Credit Card,No
+2,80.55,251.88,Month-to-Month,Yes,Bank Withdrawal,Yes
+28,91.0,3892.87,Month-to-Month,Yes,Bank Withdrawal,No
+28,106.15,3423.26,Month-to-Month,Yes,Bank Withdrawal,Yes
+38,19.6,1635.38,Month-to-Month,No,Bank Withdrawal,No
+72,88.05,7900.209999999999,Two Year,Yes,Credit Card,No
+1,19.1,24.12,Month-to-Month,No,Mailed Check,No
+44,20.0,2482.69,One Year,No,Bank Withdrawal,No
+2,80.65,175.85,Month-to-Month,Yes,Bank Withdrawal,Yes
+56,105.45,6056.95,Month-to-Month,Yes,Bank Withdrawal,No
+47,20.45,1253.67,Two Year,No,Bank Withdrawal,No
+25,75.5,2012.55,Month-to-Month,Yes,Bank Withdrawal,No
+24,90.55,3144.87,Month-to-Month,Yes,Credit Card,Yes
+71,24.25,2315.86,Two Year,No,Credit Card,No
+24,55.65,1676.31,Month-to-Month,Yes,Bank Withdrawal,Yes
+33,95.8,4476.15,One Year,Yes,Bank Withdrawal,Yes
+68,19.95,2646.25,Two Year,No,Bank Withdrawal,No
+44,20.05,2921.26,Two Year,No,Credit Card,No
+50,94.4,5793.9,Month-to-Month,Yes,Credit Card,No
+31,19.55,1591.12,Month-to-Month,No,Credit Card,Yes
+43,100.0,6044.46,One Year,Yes,Bank Withdrawal,Yes
+72,87.1,7095.54,Two Year,Yes,Bank Withdrawal,No
+71,104.1,7723.94,One Year,Yes,Credit Card,No
+36,20.35,1153.77,One Year,No,Credit Card,No
+7,19.85,390.97,Two Year,No,Credit Card,No
+48,100.05,4845.51,Month-to-Month,Yes,Credit Card,No
+62,20.45,1413.29,Two Year,No,Bank Withdrawal,No
+13,96.65,1465.76,Month-to-Month,Yes,Bank Withdrawal,Yes
+5,21.05,285.15,Month-to-Month,No,Credit Card,Yes
+43,33.45,1540.25,Two Year,Yes,Credit Card,No
+7,71.35,865.6099999999999,Month-to-Month,Yes,Credit Card,No
+1,19.2,55.08,Month-to-Month,No,Credit Card,No
+38,20.05,2323.44,Two Year,No,Credit Card,No
+9,65.0,720.1999999999999,Month-to-Month,Yes,Mailed Check,Yes
+47,54.25,4382.95,Month-to-Month,Yes,Bank Withdrawal,No
+53,20.9,3462.6800000000003,Two Year,No,Credit Card,No
+9,20.45,561.46,Month-to-Month,No,Credit Card,No
+20,24.9,505.95,Month-to-Month,Yes,Credit Card,No
+5,24.3,100.2,Month-to-Month,Yes,Credit Card,No
+58,55.5,3166.9,Two Year,Yes,Credit Card,No
+23,57.75,1579.09,One Year,Yes,Credit Card,No
+58,92.85,8071.07,Month-to-Month,Yes,Bank Withdrawal,No
+2,25.05,56.35,Month-to-Month,Yes,Bank Withdrawal,Yes
+13,84.05,1460.29,Month-to-Month,Yes,Bank Withdrawal,Yes
+33,107.55,5285.27,Month-to-Month,Yes,Bank Withdrawal,No
+67,111.2,10275.12,Two Year,Yes,Bank Withdrawal,No
+60,105.9,8713.85,Month-to-Month,Yes,Bank Withdrawal,No
+19,106.6,2491.38,Month-to-Month,Yes,Bank Withdrawal,Yes
+22,20.55,1437.19,Month-to-Month,No,Bank Withdrawal,No
+67,60.4,5412.09,Two Year,Yes,Bank Withdrawal,No
+15,94.0,1734.65,Month-to-Month,Yes,Credit Card,No
+2,54.35,168.67,Month-to-Month,Yes,Credit Card,No
+66,29.45,1983.15,One Year,Yes,Credit Card,No
+72,19.9,3828.61,Two Year,No,Credit Card,No
+29,94.45,2834.9,Month-to-Month,Yes,Bank Withdrawal,Yes
+2,95.85,272.56,Month-to-Month,Yes,Bank Withdrawal,Yes
+67,107.05,9719.99,One Year,Yes,Credit Card,No
+2,70.3,147.14,Month-to-Month,Yes,Bank Withdrawal,No
+27,94.55,3024.03,Month-to-Month,Yes,Mailed Check,Yes
+42,106.15,4613.92,Month-to-Month,Yes,Bank Withdrawal,Yes
+7,73.85,698.5600000000001,Month-to-Month,Yes,Bank Withdrawal,Yes
+23,95.1,3289.29,One Year,Yes,Bank Withdrawal,No
+51,24.75,2156.17,Two Year,No,Credit Card,No
+46,94.9,5416.849999999999,One Year,Yes,Credit Card,No
+71,24.45,4024.6,Two Year,No,Credit Card,No
+10,24.5,440.25,Month-to-Month,No,Credit Card,No
+25,70.95,2410.1,Month-to-Month,Yes,Credit Card,Yes
+48,99.7,6713.84,One Year,Yes,Bank Withdrawal,No
+38,20.05,2222.52,One Year,No,Credit Card,No
+1,20.05,39.92,Month-to-Month,No,Credit Card,Yes
+9,19.6,221.52,Two Year,No,Mailed Check,No
+39,25.2,1787.06,Two Year,No,Credit Card,No
+11,70.5,1353.01,Month-to-Month,Yes,Credit Card,No
+46,20.2,3029.7700000000004,Two Year,No,Credit Card,No
+19,78.25,1875.89,Month-to-Month,Yes,Bank Withdrawal,Yes
+48,65.65,5488.89,One Year,Yes,Bank Withdrawal,No
+15,100.15,1896.05,Month-to-Month,Yes,Bank Withdrawal,No
+15,19.6,897.4499999999999,Month-to-Month,No,Credit Card,No
+70,64.55,4458.839999999999,Two Year,Yes,Bank Withdrawal,No
+40,20.6,1742.9,Two Year,No,Bank Withdrawal,No
+3,70.4,211.48,Month-to-Month,Yes,Bank Withdrawal,Yes
+12,49.4,907.33,Month-to-Month,Yes,Bank Withdrawal,No
+52,81.4,6504.13,One Year,Yes,Credit Card,No
+65,45.25,2933.95,Two Year,Yes,Credit Card,No
+72,24.55,2397.26,Two Year,No,Bank Withdrawal,No
+1,19.15,41.52,Month-to-Month,No,Credit Card,No
+3,80.5,312.93,Month-to-Month,Yes,Bank Withdrawal,No
+1,55.25,154.44,Month-to-Month,Yes,Bank Withdrawal,No
+24,74.8,2029.28,One Year,Yes,Credit Card,No
+47,103.1,5671.38,One Year,Yes,Bank Withdrawal,No

@@ -52,7 +52,7 @@ This platform enables organizations to predict churn early and recommend retenti
 | Model Explainability (SHAP) | ✅ |
 | Prediction Pipeline | ✅ |
 | FastAPI REST API | ✅ |
-| Docker Containerization | 🚧 |
+| Docker Containerization | ✅ |
 | Streamlit Dashboard | 🚧 |
 | Power BI Dashboard | 🚧 |
 | Monitoring | 🚧 |
@@ -339,7 +339,7 @@ pip install -r requirements.txt
 # Running the Complete Pipeline
 
 ```bash
-python run_pipeline.py
+python -m run_pipeline.py
 ```
 
 ---
@@ -349,7 +349,7 @@ python run_pipeline.py
 Run the API
 
 ```bash
-uvicorn app.main:app --reload
+python -m uvicorn app.main:app --reload
 ```
 
 Interactive Documentation
@@ -368,21 +368,136 @@ POST /predict
 
 # Docker
 
-Docker support has been configured for production deployment.
+Docker support has been configured for production deployment of the FastAPI application.
 
-Build image
+## Build the Docker image
 
 ```bash
 docker build -t churn-api .
 ```
 
-Run container
+---
+
+## Run the container
 
 ```bash
 docker run -p 8000:8000 churn-api
 ```
 
-> Docker configuration will be fully validated in a Docker-compatible environment.
+The API will be available at:
+
+```
+http://localhost:8000
+```
+
+Swagger Documentation:
+
+```
+http://localhost:8000/docs
+```
+
+---
+
+## Check Running Containers
+
+To verify that the container is running:
+
+```bash
+docker ps
+```
+
+Example output:
+
+```text
+CONTAINER ID   IMAGE       STATUS          PORTS
+8d7b6c5e9a12   churn-api   Up 5 seconds    0.0.0.0:8000->8000/tcp
+```
+
+---
+
+## View All Containers
+
+To view both running and stopped containers:
+
+```bash
+docker ps -a
+```
+
+---
+
+## Stop a Running Container
+
+If port `8000` is already in use or you need to stop the application:
+
+```bash
+docker stop <CONTAINER_ID>
+```
+
+Example:
+
+```bash
+docker stop 8d7b6c5e9a12
+```
+
+---
+
+## Remove a Stopped Container
+
+```bash
+docker rm <CONTAINER_ID>
+```
+
+Example:
+
+```bash
+docker rm 8d7b6c5e9a12
+```
+
+---
+
+## View Container Logs
+
+If the application fails to start or throws an error:
+
+```bash
+docker logs <CONTAINER_ID>
+```
+
+---
+
+## Rebuild After Code Changes
+
+Whenever changes are made to the application source code, rebuild the Docker image before running it again:
+
+```bash
+docker build -t churn-api .
+```
+
+Then start a new container:
+
+```bash
+docker run -p 8000:8000 churn-api
+```
+
+---
+
+## Verify Deployment
+
+Once the container is running successfully:
+
+Open the API:
+
+```
+http://localhost:8000
+```
+
+Open the interactive Swagger UI:
+
+```
+http://localhost:8000/docs
+```
+
+Submit a prediction request through the `/predict` endpoint to verify the complete application is working correctly.
 
 ---
 
