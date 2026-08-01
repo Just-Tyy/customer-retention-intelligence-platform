@@ -1,5 +1,6 @@
 import pandas as pd
 
+
 def prepare_dashboard(
     prediction_df,
 ):
@@ -13,31 +14,20 @@ def prepare_dashboard(
     dashboard_df["monthly_charge"] = pd.to_numeric(
         dashboard_df["monthly_charge"],
         errors="coerce",
-    ).fillna(
-        0.0
-    )
+    ).fillna(0.0)
 
     dashboard_df["probability"] = pd.to_numeric(
         dashboard_df["probability"],
         errors="coerce",
-    ).fillna(
-        0.0
-    )
+    ).fillna(0.0)
 
     dashboard_df["priority_score"] = (
-        dashboard_df["probability"]
-        * dashboard_df["monthly_charge"]
-    ).round(
-        2
-    )
+        dashboard_df["probability"] * dashboard_df["monthly_charge"]
+    ).round(2)
 
     dashboard_df["revenue_at_risk"] = (
-        dashboard_df["monthly_charge"]
-        * dashboard_df["probability"]
-        * 12
-    ).round(
-        2
-    )
+        dashboard_df["monthly_charge"] * dashboard_df["probability"] * 12
+    ).round(2)
     return dashboard_df
 
 

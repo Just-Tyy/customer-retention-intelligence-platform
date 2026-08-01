@@ -91,10 +91,7 @@ def render_revenue_by_contract(
 
     if "revenue_at_risk" not in dashboard_df.columns:
         raise ValueError(
-            (
-                "Revenue-by-contract analysis requires "
-                "the 'revenue_at_risk' column."
-            )
+            ("Revenue-by-contract analysis requires the 'revenue_at_risk' column.")
         )
 
     exposure_column = "revenue_at_risk"
