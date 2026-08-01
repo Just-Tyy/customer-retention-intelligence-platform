@@ -12,7 +12,7 @@
 
 ## Live Application
 
-- [Live Executive Dashboard](https://customer-retention-dashboard.onrender.com)
+- [Live Executive Dashboard](https://customer-retention-dashboard-82yx.onrender.com)
 - [FastAPI Service](https://customer-retention-api.onrender.com)
 - [Interactive API Documentation](https://customer-retention-api.onrender.com/docs)
 - [ReDoc API Documentation](https://customer-retention-api.onrender.com/redoc)
@@ -606,7 +606,7 @@ https://customer-retention-api.onrender.com
 ### Dashboard Service
 
 ```text
-https://customer-retention-dashboard.onrender.com
+https://customer-retention-dashboard-82yx.onrender.com
 ```
 
 The dashboard communicates with the API using:
