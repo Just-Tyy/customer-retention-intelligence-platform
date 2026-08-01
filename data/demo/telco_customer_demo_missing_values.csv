@@ -1,0 +1,251 @@
+customer_id,gender,senior_citizen,partner,dependents,tenure_in_months,phone_service,multiple_lines,internet_service,online_security,online_backup,device_protection,tech_support,streaming_tv,streaming_movies,contract,paperless_billing,payment_method,monthly_charge,total_revenue
+DEMO-1502,Female,No,Yes,No,6,Yes,Yes,Yes,No,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,50.35,570.51
+DEMO-2587,Male,Yes,No,No,21,Yes,No,Yes,No,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,96.8,2907.77
+DEMO-2654,Male,No,No,No,1,Yes,No,Yes,No,,Yes,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,84.85,120.92
+DEMO-1056,Male,Yes,Yes,No,23,Yes,No,No,No,No,No,No,No,No,One Year,Yes,Bank Withdrawal,20.75,1501.65
+DEMO-0706,Female,No,Yes,Yes,48,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,20.0,1404.86
+DEMO-0107,Female,No,No,No,14,Yes,No,Yes,No,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,86.3,1601.15
+DEMO-0590,Male,No,No,No,4,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,19.4,183.56
+DEMO-2469,Female,No,Yes,Yes,71,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,114.6,8448.86
+DEMO-2414,Female,No,No,No,47,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,103.7,4845.75
+DEMO-1601,Male,No,Yes,Yes,5,Yes,Yes,Yes,,Yes,No,Yes,No,No,Month-to-Month,No,,64.4,403.75
+DEMO-2465,Female,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Mailed Check,70.8,101.4
+DEMO-0229,Female,No,Yes,,4,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Month-to-Month,Yes,,91.65,452.64
+DEMO-0916,Female,No,No,No,43,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,One Year,No,Credit Card,85.1,3799.32
+DEMO-0795,Male,No,Yes,No,18,Yes,Yes,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,73.15,1607.99
+DEMO-3022,Female,No,Yes,No,48,Yes,No,Yes,No,No,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Credit Card,100.05,4845.51
+DEMO-3544,Female,No,No,No,17,Yes,No,Yes,No,Yes,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,83.55,1713.52
+DEMO-1074,Female,Yes,No,,1,Yes,Yes,Yes,No,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,85.05,101.42
+DEMO-3352,Female,No,,Yes,24,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Two Year,No,Bank Withdrawal,64.35,2675.61
+DEMO-1745,Male,No,No,No,2,Yes,No,Yes,No,No,Yes,Yes,No,No,Month-to-Month,Yes,Bank Withdrawal,79.85,184.73
+DEMO-1085,Male,No,No,No,6,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Mailed Check,18.95,275.39
+DEMO-0927,Male,No,Yes,Yes,33,Yes,No,No,No,No,No,No,No,No,One Year,Yes,Bank Withdrawal,19.45,793.63
+DEMO-3050,Female,No,Yes,Yes,48,No,No,Yes,Yes,No,Yes,No,No,Yes,One Year,No,Credit Card,45.0,2196.3
+DEMO-1118,Female,Yes,No,No,26,Yes,Yes,Yes,No,Yes,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,89.15,2513.99
+DEMO-0643,Male,No,No,No,48,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.4,4644.5
+DEMO-4768,Male,No,No,No,47,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,103.1,5671.38
+DEMO-0502,Male,No,No,No,56,Yes,Yes,No,No,No,No,No,No,No,One Year,No,,24.9,1478.48
+DEMO-4067,Female,No,Yes,No,12,No,No,Yes,No,Yes,No,,No,No,Month-to-Month,No,Mailed Check,29.2,309.1
+DEMO-0334,Female,No,Yes,Yes,20,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.5,2690.4
+DEMO-4685,Female,No,No,No,1,Yes,No,Yes,No,Yes,No,No,Yes,No,Month-to-Month,No,Bank Withdrawal,84.3,95.93
+DEMO-0487,Male,No,No,No,1,Yes,No,Yes,,No,No,No,,No,Month-to-Month,Yes,Bank Withdrawal,71.65,89.19
+DEMO-1963,Female,No,No,No,3,Yes,No,Yes,Yes,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,74.55,263.95
+DEMO-0394,Male,Yes,Yes,No,7,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,95.6,797.72
+DEMO-4843,Female,No,No,No,4,Yes,Yes,Yes,No,,No,Yes,Yes,No,Month-to-Month,Yes,Credit Card,64.4,257.4
+DEMO-4867,Male,No,No,No,1,Yes,No,Yes,No,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,55.0,102.22
+DEMO-1756,Female,No,No,No,25,Yes,No,Yes,No,Yes,,No,Yes,Yes,Month-to-Month,Yes,,99.5,3560.05
+DEMO-2516,Male,No,Yes,Yes,57,Yes,No,Yes,No,Yes,Yes,No,Yes,Yes,One Year,Yes,Credit Card,97.55,5836.26
+DEMO-3586,Male,No,,Yes,1,Yes,No,No,No,No,No,No,No,No,One Year,No,Credit Card,19.85,67.31
+DEMO-4316,Male,No,No,No,26,Yes,No,No,No,No,No,,No,No,Month-to-Month,No,Credit Card,20.9,1343.28
+DEMO-4967,Female,No,,,67,Yes,No,No,No,No,No,No,No,No,One Year,No,Bank Withdrawal,20.55,2861.91
+DEMO-2100,Male,No,No,No,1,Yes,No,Yes,No,Yes,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,50.75,93.78
+DEMO-3600,Male,No,No,Yes,48,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,One Year,Yes,Bank Withdrawal,64.4,4294.87
+DEMO-4122,Female,No,No,No,1,Yes,Yes,Yes,No,No,,No,No,Yes,Month-to-Month,No,Credit Card,85.8,120.27
+DEMO-0030,Male,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,69.35,91.38
+DEMO-0066,Male,No,Yes,No,13,Yes,Yes,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Credit Card,74.4,934.71
+DEMO-0839,Female,No,Yes,No,46,Yes,Yes,Yes,Yes,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,55.0,3042.86
+DEMO-3907,Male,Yes,Yes,No,7,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Two Year,No,Bank Withdrawal,64.2,497.33
+DEMO-3774,Female,Yes,No,No,5,Yes,No,Yes,No,No,,No,No,No,Month-to-Month,Yes,Credit Card,75.55,561.3
+DEMO-4636,Female,Yes,No,No,2,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,93.85,209.39
+DEMO-3162,Female,No,Yes,No,10,Yes,No,Yes,No,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Credit Card,67.8,1023.95
+DEMO-2660,Female,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Credit Card,44.55,67.59
+DEMO-4616,Male,No,Yes,No,66,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,One Year,No,Bank Withdrawal,95.3,7978.179999999999
+DEMO-4629,Male,Yes,No,No,19,Yes,Yes,Yes,Yes,No,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,,2194.28
+DEMO-2452,Female,No,No,No,35,No,No,Yes,No,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,24.15,852.5
+DEMO-2847,Female,Yes,No,No,50,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,106.8,5877.95
+DEMO-1145,Female,No,Yes,Yes,11,Yes,No,No,No,No,No,No,No,No,One Year,Yes,Credit Card,20.0,737.4399999999999
+DEMO-3079,Male,No,No,No,72,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,104.95,9961.84
+DEMO-1104,Male,No,Yes,No,24,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,93.0,3413.8900000000003
+DEMO-0169,Female,Yes,No,No,53,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,One Year,Yes,,96.75,7039.29
+DEMO-1671,Female,No,No,No,23,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,93.5,2758.3100000000004
+DEMO-2571,Male,No,No,No,1,Yes,No,No,No,,No,No,No,No,Month-to-Month,Yes,Credit Card,19.9,27.66
+DEMO-2378,Male,No,No,No,6,Yes,No,Yes,No,No,No,,No,No,Month-to-Month,No,Bank Withdrawal,44.75,527.91
+DEMO-4396,Female,No,Yes,Yes,10,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,20.15,407.0
+DEMO-4258,Male,No,No,No,1,Yes,No,Yes,No,No,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,80.55,146.48000000000002
+DEMO-3863,Male,Yes,Yes,No,60,Yes,Yes,Yes,No,Yes,Yes,No,,Yes,One Year,Yes,Bank Withdrawal,104.35,7675.22
+DEMO-0024,Female,No,No,No,1,Yes,Yes,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,74.5,88.11
+DEMO-2634,Female,Yes,No,No,26,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,95.0,3795.58
+DEMO-3341,Male,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,45.1,56.16
+DEMO-2216,Female,No,Yes,No,26,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,One Year,Yes,Credit Card,90.1,2931.1400000000003
+DEMO-3683,Female,No,No,No,54,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Month-to-Month,No,Bank Withdrawal,111.1,8588.810000000001
+DEMO-4725,Male,No,No,No,1,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,20.5,40.35
+DEMO-1908,Female,No,No,Yes,19,Yes,No,Yes,No,No,No,Yes,No,No,Month-to-Month,No,Credit Card,48.8,1030.22
+DEMO-0085,Female,No,Yes,Yes,6,Yes,No,No,No,No,No,,No,No,One Year,No,Credit Card,19.0,285.56
+DEMO-0228,Male,No,No,No,53,Yes,No,No,No,No,No,No,No,No,Two Year,No,Bank Withdrawal,19.75,2441.48
+DEMO-0297,Female,No,No,No,8,Yes,No,Yes,No,No,Yes,Yes,No,Yes,Month-to-Month,No,Mailed Check,64.1,874.3699999999999
+DEMO-1002,Female,No,,No,41,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,One Year,Yes,Credit Card,78.35,3983.64
+DEMO-2139,Male,No,No,No,2,Yes,Yes,Yes,Yes,No,No,No,No,Yes,Month-to-Month,No,Credit Card,90.75,229.09
+DEMO-0712,Female,No,No,No,4,Yes,No,Yes,No,No,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,79.0,413.43
+DEMO-2802,Female,No,No,No,34,Yes,No,Yes,No,Yes,No,No,No,No,Month-to-Month,Yes,Credit Card,73.95,2577.15
+DEMO-2528,Female,No,,No,1,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.9,31.11
+DEMO-3753,Male,No,Yes,Yes,16,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,19.75,825.24
+DEMO-3322,Female,Yes,No,,18,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Month-to-Month,Yes,Bank Withdrawal,85.45,1548.33
+DEMO-3182,Male,No,No,No,2,No,No,Yes,No,,Yes,Yes,No,No,Month-to-Month,Yes,Credit Card,40.4,77.15
+DEMO-4184,Male,Yes,,No,61,Yes,Yes,No,No,No,No,No,No,No,Two Year,No,Bank Withdrawal,25.0,2669.29
+DEMO-1616,Female,No,Yes,,3,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,19.3,85.09
+DEMO-3025,Male,No,No,No,5,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Month-to-Month,No,,104.1,736.3499999999999
+DEMO-1414,Male,No,No,No,38,Yes,No,Yes,No,No,Yes,Yes,No,Yes,One Year,Yes,Credit Card,62.3,4110.780000000001
+DEMO-0764,Male,No,Yes,No,25,Yes,No,Yes,Yes,Yes,Yes,,,No,One Year,Yes,Bank Withdrawal,61.6,1727.35
+DEMO-0656,Female,No,Yes,Yes,69,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,One Year,Yes,Bank Withdrawal,108.75,10798.1
+DEMO-4798,Male,No,No,No,1,Yes,Yes,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,50.45,78.7
+DEMO-3850,Male,No,Yes,Yes,61,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,One Year,No,Bank Withdrawal,84.9,6040.42
+DEMO-4154,Female,No,No,No,8,Yes,Yes,Yes,Yes,No,No,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,71.15,948.77
+DEMO-0469,Female,No,Yes,,34,Yes,,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,20.65,1044.84
+DEMO-0158,Male,No,Yes,Yes,1,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,19.95,27.98
+DEMO-1296,Female,No,Yes,Yes,46,Yes,No,No,No,No,No,No,No,No,Two Year,No,Bank Withdrawal,20.25,2162.25
+DEMO-0498,Male,No,No,No,8,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,100.85,845.7099999999999
+DEMO-4741,Male,No,Yes,Yes,10,Yes,Yes,No,No,No,No,No,No,No,Two Year,No,Credit Card,25.35,617.2
+DEMO-2941,Male,Yes,No,No,22,Yes,Yes,Yes,No,No,No,Yes,Yes,No,Month-to-Month,Yes,Bank Withdrawal,90.5,2925.02
+DEMO-3457,Female,No,Yes,Yes,69,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,93.3,8366.62
+DEMO-0374,Female,No,Yes,Yes,53,Yes,No,No,No,No,,No,No,No,Two Year,No,Credit Card,20.9,3462.6800000000003
+DEMO-0080,Male,No,No,No,19,Yes,No,Yes,No,,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,78.25,1875.89
+DEMO-1554,Male,Yes,No,No,1,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,93.55,123.72
+DEMO-1670,Female,No,Yes,Yes,3,No,No,Yes,No,No,No,Yes,No,No,Month-to-Month,Yes,Credit Card,31.0,115.05
+DEMO-2132,Female,No,Yes,No,25,No,No,Yes,No,,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,34.0,853.0
+DEMO-4440,Female,No,No,No,1,Yes,No,No,No,No,,,No,No,Month-to-Month,Yes,Bank Withdrawal,20.2,63.72
+DEMO-0466,Female,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,No,Credit Card,43.95,89.54
+DEMO-0249,Female,No,No,No,23,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Credit Card,98.7,2581.45
+DEMO-0932,Male,No,No,No,45,No,No,Yes,Yes,No,Yes,Yes,No,No,One Year,No,Bank Withdrawal,42.3,1840.75
+DEMO-1336,Male,No,No,No,1,Yes,No,Yes,Yes,No,No,No,No,,Month-to-Month,Yes,Credit Card,48.55,59.9
+DEMO-4525,Male,No,No,No,59,Yes,No,Yes,No,No,Yes,No,No,Yes,One Year,Yes,Bank Withdrawal,61.35,4217.8
+DEMO-1339,Female,No,No,,42,Yes,No,Yes,Yes,Yes,No,Yes,No,Yes,One Year,Yes,Credit Card,67.7,4533.6900000000005
+DEMO-1407,Male,No,Yes,No,22,Yes,No,Yes,No,No,Yes,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,87.0,2921.61
+DEMO-1091,Male,Yes,No,No,38,Yes,No,Yes,No,Yes,Yes,Yes,Yes,No,One Year,Yes,Credit Card,70.15,2715.85
+DEMO-4210,Male,No,Yes,Yes,25,Yes,No,Yes,No,No,No,Yes,Yes,No,Month-to-Month,No,Bank Withdrawal,85.9,2493.8
+DEMO-0743,Male,Yes,No,No,20,Yes,No,Yes,No,No,No,No,Yes,Yes,Two Year,No,Bank Withdrawal,89.95,2617.65
+DEMO-2324,Female,No,No,No,39,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,103.45,5349.31
+DEMO-3602,Male,Yes,No,No,20,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,98.55,2851.6
+DEMO-2124,Female,Yes,Yes,No,43,Yes,Yes,Yes,Yes,Yes,No,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,94.5,4314.18
+DEMO-2095,Male,No,Yes,No,31,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Month-to-Month,Yes,Credit Card,90.55,3624.77
+DEMO-0241,Female,No,Yes,Yes,37,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,95.25,3373.35
+DEMO-2352,Female,No,Yes,Yes,72,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Two Year,Yes,Bank Withdrawal,79.5,8008.18
+DEMO-1371,Female,No,Yes,No,5,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Month-to-Month,Yes,Mailed Check,88.9,662.0
+DEMO-1058,Female,No,No,No,39,No,No,Yes,No,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,50.75,2011.4
+DEMO-4817,Male,No,Yes,Yes,38,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Month-to-Month,Yes,Credit Card,101.15,4877.06
+DEMO-0200,Male,No,No,No,30,Yes,No,Yes,Yes,Yes,Yes,No,No,No,Month-to-Month,Yes,Credit Card,84.3,3310.5
+DEMO-2281,Female,No,No,No,38,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,103.65,5038.6
+DEMO-4750,Male,No,No,No,17,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,No,Month-to-Month,Yes,Bank Withdrawal,106.65,2331.36
+DEMO-2221,Female,No,No,No,5,Yes,No,Yes,No,Yes,No,No,,Yes,Month-to-Month,Yes,Bank Withdrawal,96.25,673.0500000000001
+DEMO-4772,Female,No,Yes,Yes,13,Yes,No,No,No,No,No,No,No,No,Month-to-Month,Yes,Credit Card,20.45,467.7
+DEMO-2820,Female,No,,Yes,25,Yes,No,Yes,No,Yes,No,Yes,No,No,One Year,Yes,Credit Card,54.75,2248.09
+DEMO-3151,Female,No,No,No,4,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Month-to-Month,No,Bank Withdrawal,84.05,500.43
+DEMO-4257,Male,No,Yes,Yes,68,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,82.85,7652.57
+DEMO-3108,Male,No,No,No,26,No,No,Yes,Yes,No,No,Yes,Yes,Yes,One Year,No,Credit Card,54.55,1362.85
+DEMO-1974,Male,No,No,No,10,Yes,Yes,Yes,,No,No,No,No,No,Month-to-Month,Yes,Credit Card,54.5,908.0
+DEMO-1376,Male,No,No,No,3,Yes,No,Yes,No,Yes,No,No,,Yes,Month-to-Month,No,Bank Withdrawal,84.3,276.21000000000004
+DEMO-3969,Male,No,Yes,No,2,Yes,No,Yes,No,No,No,No,,Yes,Month-to-Month,Yes,Bank Withdrawal,89.55,203.27
+DEMO-4063,Female,No,No,No,6,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,,93.55,799.1999999999999
+DEMO-4446,Female,No,No,No,2,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,69.7,166.54
+DEMO-3558,Female,Yes,Yes,No,67,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,One Year,Yes,,107.05,9719.99
+DEMO-0965,Male,No,Yes,No,50,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,One Year,Yes,Bank Withdrawal,69.65,4158.15
+DEMO-0180,Male,No,No,No,1,Yes,No,Yes,No,No,No,Yes,No,No,Month-to-Month,Yes,Bank Withdrawal,49.3,74.27
+DEMO-3699,Male,No,No,No,1,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,,101.29
+DEMO-3822,Female,No,No,No,35,Yes,Yes,Yes,Yes,No,,Yes,Yes,Yes,One Year,Yes,Credit Card,85.95,3418.1
+DEMO-4879,Male,No,No,No,44,Yes,No,Yes,No,Yes,No,Yes,Yes,Yes,Month-to-Month,No,Bank Withdrawal,100.55,6286.629999999999
+DEMO-3900,Male,No,Yes,Yes,58,Yes,No,Yes,No,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,92.85,8071.07
+DEMO-4488,Female,No,Yes,No,63,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,100.55,6781.09
+DEMO-3239,Male,Yes,Yes,No,70,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,102.95,8307.76
+DEMO-2975,Male,No,Yes,No,3,Yes,No,Yes,No,No,Yes,Yes,No,No,Month-to-Month,Yes,Mailed Check,55.8,167.12
+DEMO-3581,Male,No,No,No,1,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,20.15,53.73
+DEMO-2888,Male,No,Yes,No,71,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,93.25,8645.21
+DEMO-2576,Male,No,No,No,27,Yes,No,No,No,No,No,No,No,No,One Year,No,Credit Card,20.3,1179.87
+DEMO-1420,Female,No,No,No,5,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Mailed Check,93.9,719.1
+DEMO-3908,Female,No,No,No,12,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,98.9,1539.99
+DEMO-4674,Male,No,No,No,10,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,95.2,1286.7
+DEMO-4903,Male,No,Yes,Yes,44,Yes,No,Yes,No,Yes,No,Yes,No,No,Month-to-Month,Yes,Bank Withdrawal,54.9,4726.86
+DEMO-1861,Female,No,No,No,41,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Month-to-Month,No,Bank Withdrawal,98.05,5187.389999999999
+DEMO-0009,Male,No,Yes,Yes,72,Yes,No,No,No,No,No,No,No,No,Two Year,No,Bank Withdrawal,19.95,1937.01
+DEMO-2895,Male,No,No,No,1,Yes,,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,19.75,49.08
+DEMO-2848,Female,No,Yes,,18,Yes,No,No,No,,No,No,No,No,Month-to-Month,No,Credit Card,20.45,619.8
+DEMO-3665,Female,No,No,No,55,Yes,No,Yes,No,Yes,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,81.55,5738.2
+DEMO-0145,Male,No,Yes,No,72,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,115.8,11529.54
+DEMO-2105,Female,No,No,No,1,Yes,No,Yes,No,Yes,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,82.3,115.71
+DEMO-3144,Male,No,Yes,Yes,28,No,No,Yes,Yes,No,Yes,Yes,Yes,No,One Year,No,Credit Card,50.8,1386.8
+DEMO-0842,Female,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,70.85,97.9
+DEMO-1129,Female,No,Yes,Yes,10,Yes,Yes,No,No,No,No,No,No,No,Two Year,No,Credit Card,26.1,411.25
+DEMO-0152,Male,No,Yes,Yes,53,Yes,No,Yes,Yes,Yes,No,Yes,Yes,No,Two Year,Yes,Credit Card,69.7,5409.17
+DEMO-3592,Male,No,Yes,No,38,Yes,No,Yes,Yes,Yes,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,79.45,4396.87
+DEMO-1053,Male,No,Yes,Yes,24,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,One Year,Yes,Mailed Check,84.8,2807.47
+DEMO-1591,Female,No,No,No,2,Yes,,Yes,No,Yes,No,No,No,No,Month-to-Month,Yes,Credit Card,49.6,157.26
+DEMO-3009,Female,No,Yes,No,19,Yes,Yes,Yes,No,No,No,No,Yes,No,Month-to-Month,Yes,,86.85,1713.36
+DEMO-2030,Female,No,Yes,No,68,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Two Year,Yes,Bank Withdrawal,84.7,6246.21
+DEMO-3419,Male,No,No,No,1,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.2,62.35
+DEMO-1808,Male,No,,No,13,Yes,No,No,No,No,No,No,No,No,One Year,No,Credit Card,19.3,809.76
+DEMO-2697,Female,No,No,No,10,Yes,Yes,No,No,No,No,No,No,No,Month-to-Month,Yes,Credit Card,24.5,440.25
+DEMO-3040,Female,No,Yes,Yes,72,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,19.7,4838.68
+DEMO-0473,Male,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,69.9,115.4
+DEMO-3290,Female,No,No,No,29,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,19.4,990.99
+DEMO-4075,Female,Yes,Yes,No,68,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,100.2,8302.09
+DEMO-3497,Female,No,Yes,Yes,5,Yes,No,Yes,Yes,No,No,No,No,No,Month-to-Month,Yes,Mailed Check,49.4,477.85
+DEMO-0280,Female,No,No,No,47,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,106.4,6818.54
+DEMO-1742,Female,Yes,Yes,No,55,Yes,Yes,Yes,No,Yes,Yes,No,No,No,Month-to-Month,Yes,Bank Withdrawal,85.45,7319.799999999999
+DEMO-4625,Male,No,Yes,No,53,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,One Year,No,Bank Withdrawal,77.4,6676.099999999999
+DEMO-2887,Female,No,No,No,1,Yes,No,Yes,No,No,No,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,79.7,113.58
+DEMO-1942,Male,No,No,Yes,17,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,One Year,No,Bank Withdrawal,80.85,2276.59
+DEMO-0101,Male,No,Yes,No,18,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,94.75,2306.96
+DEMO-2805,Male,No,Yes,Yes,69,Yes,Yes,Yes,No,No,No,Yes,Yes,Yes,Two Year,Yes,Bank Withdrawal,99.35,7440.19
+DEMO-3571,Male,No,No,No,30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Month-to-Month,Yes,Credit Card,95.0,2938.5
+DEMO-3685,Male,No,No,No,3,Yes,No,Yes,Yes,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,86.05,299.63
+DEMO-3662,Female,No,No,No,2,Yes,No,Yes,Yes,Yes,No,Yes,No,No,Month-to-Month,Yes,Bank Withdrawal,86.25,255.27
+DEMO-0531,Male,No,No,,69,Yes,No,No,No,No,No,No,No,No,Two Year,Yes,Bank Withdrawal,19.3,2671.96
+DEMO-1887,Male,No,No,No,9,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,20.25,258.69
+DEMO-0682,Female,No,Yes,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,69.8,80.88
+DEMO-3795,Female,No,No,No,41,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,One Year,Yes,Bank Withdrawal,68.6,4391.18
+DEMO-3945,Female,No,No,No,11,Yes,Yes,Yes,No,No,No,No,No,Yes,Month-to-Month,Yes,Credit Card,58.95,941.87
+DEMO-4667,Male,No,No,No,63,Yes,No,No,No,No,No,No,No,No,One Year,No,Credit Card,20.5,3539.5800000000004
+DEMO-2019,Male,No,No,No,14,Yes,Yes,Yes,No,Yes,No,No,No,No,Month-to-Month,Yes,Credit Card,55.5,1026.27
+DEMO-1097,Female,No,Yes,No,6,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,105.3,709.84
+DEMO-0830,Female,No,Yes,Yes,6,Yes,No,No,No,No,No,No,No,No,One Year,No,Credit Card,19.7,359.23
+DEMO-2806,Male,No,No,No,28,Yes,No,Yes,No,No,Yes,Yes,No,Yes,Month-to-Month,No,Bank Withdrawal,91.0,3892.87
+DEMO-3830,Male,No,No,No,21,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,,20.0,1139.89
+DEMO-4382,Female,No,No,No,9,Yes,No,Yes,Yes,No,No,No,,No,Month-to-Month,Yes,Bank Withdrawal,74.85,825.6500000000001
+DEMO-3892,Male,Yes,Yes,No,29,Yes,Yes,Yes,No,No,No,No,No,Yes,Two Year,Yes,Bank Withdrawal,84.3,3423.5
+DEMO-0765,Male,No,No,No,35,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,19.25,826.3
+DEMO-2768,Male,No,No,No,41,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,,2279.56
+DEMO-4329,Female,No,,No,1,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,94.6,95.77
+DEMO-3296,Male,No,No,No,2,Yes,No,Yes,No,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,85.85,195.58
+DEMO-2195,Female,No,No,Yes,5,Yes,No,Yes,No,No,No,,No,No,Month-to-Month,No,Mailed Check,46.0,341.15
+DEMO-2358,Male,No,Yes,No,54,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Two Year,No,Bank Withdrawal,109.75,8383.06
+DEMO-3426,Male,No,No,No,35,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Bank Withdrawal,20.75,1367.1
+DEMO-3980,Male,No,Yes,Yes,59,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Two Year,Yes,Credit Card,,9275.1
+DEMO-0912,Male,No,No,Yes,1,Yes,Yes,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,50.05,93.1
+DEMO-3146,Male,No,Yes,No,1,Yes,No,Yes,No,No,Yes,No,No,No,Month-to-Month,No,Credit Card,75.35,114.24
+DEMO-1000,Female,No,No,Yes,1,Yes,No,Yes,No,No,Yes,No,No,Yes,Month-to-Month,No,Bank Withdrawal,59.2,72.78
+DEMO-3654,Male,Yes,No,No,39,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,95.65,5544.32
+DEMO-2484,Female,No,No,No,1,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Mailed Check,20.15,47.74
+DEMO-4077,Female,No,Yes,No,48,No,No,Yes,Yes,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,,2285.0
+DEMO-2371,Female,No,No,No,7,Yes,Yes,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,75.1,685.88
+DEMO-4839,Female,No,Yes,No,71,No,No,Yes,Yes,Yes,Yes,Yes,No,No,Two Year,Yes,Bank Withdrawal,47.6,3377.8
+DEMO-0034,Male,No,Yes,No,58,Yes,No,Yes,Yes,Yes,Yes,No,No,No,One Year,No,Credit Card,60.3,4562.56
+DEMO-3790,Female,No,Yes,No,51,No,No,Yes,No,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,49.65,2553.35
+DEMO-1021,Female,No,Yes,Yes,72,Yes,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Two Year,No,,107.45,7771.82
+DEMO-1648,Male,No,No,No,7,Yes,No,Yes,No,No,No,No,Yes,No,Month-to-Month,No,Mailed Check,54.85,409.67
+DEMO-0734,Male,No,No,Yes,2,Yes,Yes,Yes,Yes,Yes,No,No,No,No,Month-to-Month,No,Bank Withdrawal,60.95,164.36
+DEMO-4583,Female,Yes,No,No,31,Yes,Yes,Yes,No,Yes,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,99.95,4406.81
+DEMO-3275,Male,No,Yes,No,41,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,One Year,Yes,Bank Withdrawal,73.0,3653.51
+DEMO-1621,Female,No,Yes,,71,Yes,No,No,No,No,No,No,No,,Two Year,No,Bank Withdrawal,19.85,2521.99
+DEMO-3136,Female,Yes,No,No,22,Yes,No,No,No,No,No,No,No,No,One Year,Yes,Credit Card,20.05,1173.58
+DEMO-2690,Male,No,No,No,4,Yes,No,No,No,No,No,No,No,No,Month-to-Month,Yes,,20.7,191.91
+DEMO-2708,Male,Yes,No,No,2,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,94.0,223.68
+DEMO-0298,Male,No,No,No,17,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,19.45,1037.8300000000002
+DEMO-2340,Male,No,Yes,No,61,Yes,Yes,Yes,No,Yes,No,Yes,Yes,No,Two Year,Yes,Bank Withdrawal,94.1,7281.64
+DEMO-0654,Male,No,No,No,58,Yes,No,No,,No,No,No,No,No,Two Year,No,Credit Card,20.8,4055.41
+DEMO-3775,Female,No,No,Yes,19,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Month-to-Month,Yes,Credit Card,75.9,1527.98
+DEMO-1256,Male,No,Yes,Yes,52,Yes,No,No,No,No,No,No,No,No,Two Year,No,Credit Card,19.2,3174.27
+DEMO-4521,Female,No,Yes,No,58,No,No,Yes,No,No,Yes,Yes,Yes,Yes,Two Year,Yes,Credit Card,55.5,3166.9
+DEMO-0231,Female,Yes,,No,4,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Month-to-Month,Yes,Bank Withdrawal,99.6,397.5
+DEMO-3277,Male,No,No,No,1,Yes,No,Yes,No,No,No,No,No,No,Month-to-Month,No,Mailed Check,44.6,89.88
+DEMO-3231,Female,No,Yes,Yes,72,Yes,Yes,Yes,Yes,,No,No,,No,Two Year,Yes,Bank Withdrawal,95.1,8192.43
+DEMO-0692,Male,No,No,No,18,No,No,Yes,No,No,No,No,No,No,Month-to-Month,No,Credit Card,25.15,476.8
+DEMO-2755,Male,No,No,,9,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,19.85,545.46
+DEMO-4864,Male,No,Yes,Yes,72,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Two Year,Yes,Credit Card,97.75,8488.48
+DEMO-0970,Male,No,Yes,No,33,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Month-to-Month,Yes,Bank Withdrawal,72.75,3078.08
+DEMO-0634,Female,Yes,No,No,66,Yes,Yes,Yes,,No,No,No,Yes,Yes,Two Year,Yes,Bank Withdrawal,,7161.55
+DEMO-4093,Male,No,Yes,Yes,27,Yes,Yes,Yes,No,Yes,No,Yes,No,No,Month-to-Month,Yes,Credit Card,85.2,3482.19
+DEMO-4078,Male,No,Yes,Yes,12,Yes,No,No,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,21.15,712.8499999999999
+DEMO-1322,Male,No,Yes,No,46,Yes,No,No,No,No,No,No,No,No,One Year,Yes,Bank Withdrawal,20.2,1062.72
+DEMO-1832,Female,No,No,No,6,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Month-to-Month,Yes,Credit Card,109.9,791.61
+DEMO-2179,Female,Yes,No,No,1,Yes,,Yes,No,No,No,No,No,No,Month-to-Month,Yes,Bank Withdrawal,69.25,98.93
+DEMO-1418,Female,No,No,No,1,Yes,No,No,No,No,No,No,No,No,Month-to-Month,No,Credit Card,19.85,36.32
+DEMO-1783,Male,No,No,No,8,Yes,No,Yes,Yes,No,Yes,No,No,Yes,Month-to-Month,Yes,Bank Withdrawal,66.7,908.04
+DEMO-4716,Female,No,Yes,No,35,Yes,No,Yes,Yes,No,No,,Yes,No,One Year,Yes,Bank Withdrawal,62.15,3074.0

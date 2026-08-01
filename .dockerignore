@@ -1,0 +1,62 @@
+# Version control
+.git
+.github
+.gitignore
+
+# Python cache and virtual environments
+__pycache__
+**/__pycache__
+*.py[cod]
+venv
+.venv
+env
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Test and quality-tool caches
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.coverage
+htmlcov
+
+# IDE and operating-system files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+
+# Notebooks and local experimentation
+.ipynb_checkpoints
+notebooks
+**/*.ipynb
+
+# Logs and temporary files
+logs
+*.log
+*.tmp
+*.bak
+
+# Local reports and exports not required at runtime
+exports
+output
+reports/generated
+artifacts/predictions
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Development-only files
+requirements-dev.txt
+requirements-dev-lock.txt
+requirements-full-backup.txt
+
+# Documentation not required in the runtime image
+docs
+README.md
+LICENSE

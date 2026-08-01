@@ -1,0 +1,3 @@
+"""
+Executive PDF reporting package.
+"""

@@ -1,0 +1,49 @@
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+exclude = [
+    "venv",
+    ".venv",
+    ".git",
+    ".github",
+    "__pycache__",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".ipynb_checkpoints",
+    "data",
+    "models",
+    "artifacts",
+    "reports",
+    "notebooks",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "W",
+]
+
+ignore = [
+    "E501",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = [
+    "app",
+    "dashboard",
+    "src",
+    "scripts",
+]
+
+[tool.pytest.ini_options]
+testpaths = [
+    "tests",
+]

@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Ruff, pytest and coverage
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated prediction and report exports
+exports/
+output/
+artifacts/predictions/
+reports/generated/
+
+# Temporary generated documents
+*.xlsx
+*.xls
+*.pdf
+
+# Keep intentionally committed portfolio assets
+!docs/**/*.pdf
+!docs/**/*.xlsx
+!docs/**/*.xls
+
+# Local dependency backups
+requirements-full-backup.txt
+requirements-current.txt
+
+# Docker overrides
+docker-compose.override.yml
+
+
+catboost_info/

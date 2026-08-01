@@ -1,0 +1,25 @@
+{
+    "numerical_columns": [
+        "tenure_in_months",
+        "monthly_charge",
+        "total_revenue"
+    ],
+    "categorical_columns": [
+        "contract",
+        "internet_service",
+        "payment_method"
+    ],
+    "feature_order": [
+        "tenure_in_months",
+        "monthly_charge",
+        "total_revenue",
+        "contract_Month-to-Month",
+        "contract_One Year",
+        "contract_Two Year",
+        "internet_service_No",
+        "internet_service_Yes",
+        "payment_method_Bank Withdrawal",
+        "payment_method_Credit Card",
+        "payment_method_Mailed Check"
+    ]
+}

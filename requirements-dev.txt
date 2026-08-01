@@ -1,0 +1,16 @@
+-r requirements.txt
+
+# Testing
+pytest
+pytest-cov
+
+# Linting and formatting
+ruff
+
+# Data validation
+great-expectations
+pandera
+
+# Notebook development
+jupyter
+ipykernel

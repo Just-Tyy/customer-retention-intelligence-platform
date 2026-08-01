@@ -1,0 +1,41 @@
+# Core API and dashboard
+fastapi
+uvicorn[standard]
+streamlit
+pydantic
+python-multipart
+python-dotenv
+
+# Data processing
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+joblib
+
+# Machine-learning models
+xgboost
+lightgbm
+catboost
+
+# Explainability and visualization
+shap
+plotly
+matplotlib
+seaborn
+
+# Reporting and exports
+openpyxl
+reportlab
+tabulate
+
+# HTTP and external AI providers
+requests
+httpx
+google-generativeai
+groq
+
+# Database and utilities
+SQLAlchemy
+loguru
+statsmodels
