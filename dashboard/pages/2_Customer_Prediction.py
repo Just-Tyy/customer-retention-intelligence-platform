@@ -53,6 +53,11 @@ render_page_header(
     title="Customer Prediction",
     subtitle="Predict churn risk for an individual customer.",
 )
+from dashboard.config.settings import settings
+
+st.caption(
+    f"Connected API: {settings.API_BASE_URL}"
+)
 
 customer = render_customer_form()
 
