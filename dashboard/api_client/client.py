@@ -13,8 +13,9 @@ class APIClient:
     Wrapper around the FastAPI service.
     """
 
-    def __init__(self):
-
+    def __init__(
+        self,
+    ):
         self.base_url = settings.API_BASE_URL
 
     def predict_customer(
@@ -22,13 +23,13 @@ class APIClient:
         payload: dict,
     ) -> dict:
         """
-        Send prediction request.
+        Send an individual prediction request.
         """
 
         response = requests.post(
-            f"{self.base_url}/api/v1/predict",
+            (f"{self.base_url}/api/v1/predict"),
             json=payload,
-            timeout=settings.REQUEST_TIMEOUT,
+            timeout=(settings.REQUEST_TIMEOUT),
         )
 
         response.raise_for_status()
@@ -40,8 +41,10 @@ class APIClient:
         file,
     ) -> dict:
         """
-        Send batch prediction request.
+        Send a batch prediction request.
         """
+
+        file.seek(0)
 
         files = {
             "file": (
@@ -52,9 +55,9 @@ class APIClient:
         }
 
         response = requests.post(
-            f"{self.base_url}/api/v1/predict/batch",
+            (f"{self.base_url}/api/v1/predict/batch"),
             files=files,
-            timeout=settings.REQUEST_TIMEOUT,
+            timeout=(settings.REQUEST_TIMEOUT),
         )
 
         response.raise_for_status()

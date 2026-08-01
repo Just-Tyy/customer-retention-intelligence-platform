@@ -406,9 +406,7 @@ if uploaded_file is not None:
                 # 3. Revenue at Risk by Contract Type
                 highest_contract = render_revenue_by_contract(
                     dashboard_df,
-                )
-
-                # FINANCIAL EXPOSURE
+                )                
 
                 # 4. Revenue Exposure by Risk Level
                 render_risk_revenue(
@@ -427,7 +425,6 @@ if uploaded_file is not None:
                     dashboard_df,
                 )
 
-                # CUSTOMER BEHAVIOUR
 
                 # 7. Customer Tenure Distribution
                 render_customer_tenure_distribution(

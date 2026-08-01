@@ -77,11 +77,14 @@ if customer is not None:
                     "total_revenue",
                     0,
                 ),
-                "revenue_at_risk": customer.get(
-                    "monthly_charge",
-                    0,
-                )
-                * result["probability"],
+                "revenue_at_risk": (
+                    customer.get(
+                        "monthly_charge",
+                        0,
+                    )
+                    * result["probability"]
+                    * 12
+                ),
                 "customers_at_risk": 1,
                 "portfolio_health_score": round(100 - (result["probability"] * 100)),
                 "average_customer_value": customer.get(
@@ -132,8 +135,6 @@ if customer is not None:
             st.divider()
 
             render_customer_ai_summary(ai_summary)
-
-            st.divider()
 
             # SHAP MODEL EXPLAINABILITY
             st.divider()

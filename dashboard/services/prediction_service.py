@@ -8,7 +8,6 @@ the dashboard and the FastAPI backend.
 import requests
 
 from dashboard.api_client.client import client
-from dashboard.config.settings import settings
 
 
 class PredictionService:
@@ -19,44 +18,50 @@ class PredictionService:
     @staticmethod
     def predict(
         customer_data: dict,
-    ):
+    ) -> dict:
         """
-        Send one customer to the existing
-        FastAPI single-prediction endpoint.
+        Send one customer to the FastAPI
+        individual-prediction endpoint.
         """
 
-        return client.predict_customer(customer_data)
+        try:
+            return client.predict_customer(customer_data)
+
+        except requests.RequestException as error:
+            raise RuntimeError(
+                (f"Unable to connect to the prediction API.\n\nDetails: {error}")
+            ) from error
 
     @staticmethod
     def predict_batch(
         file,
-    ):
+    ) -> dict:
         """
-        Upload a CSV file to the existing
-        FastAPI batch-prediction endpoint.
+        Upload a customer CSV to the FastAPI
+        batch-prediction endpoint.
         """
 
-        files = {
-            "file": (
-                file.name,
-                file,
-                "text/csv",
-            )
-        }
+        try:
+            return client.predict_batch(file)
 
-        response = requests.post(
-            (f"{settings.API_BASE_URL}/api/v1/predict/batch"),
-            files=files,
-            timeout=settings.REQUEST_TIMEOUT,
-        )
+        except requests.HTTPError as error:
+            response = error.response
 
-        if not response.ok:
             try:
-                error = response.json()
+                error_details = response.json()
 
-            except Exception:
-                error = response.text
+            except ValueError:
+                error_details = response.text
 
-            raise Exception(f"FastAPI Error:\n\n{error}")
+            raise RuntimeError(
+                (
+                    "The FastAPI batch prediction "
+                    "request failed.\n\n"
+                    f"Details: {error_details}"
+                )
+            ) from error
 
-        return response.json()
+        except requests.RequestException as error:
+            raise RuntimeError(
+                (f"Unable to connect to the batch-prediction API.\n\nDetails: {error}")
+            ) from error
