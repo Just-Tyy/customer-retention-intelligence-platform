@@ -43,11 +43,12 @@ from dashboard.styling.theme import load_theme
 st.set_page_config(
     page_title="Customer Prediction",
     layout="wide",
+    initial_sidebar_state="auto",
 )
 
 load_theme()
 
-render_sidebar()
+render_sidebar(active_page="Customer Prediction")
 
 render_page_header(
     title="Customer Prediction",
@@ -253,7 +254,7 @@ if customer is not None:
                 data=pdf_report,
                 file_name="customer_churn_report.pdf",
                 mime="application/pdf",
-                width="stretch",
+                use_container_width=True,
             )
 
         except Exception as e:

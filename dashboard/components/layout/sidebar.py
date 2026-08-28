@@ -1,13 +1,38 @@
 """
-Enterprise dashboard sidebar.
+Product / Intelligence focused dashboard sidebar.
 """
 
 import html
 
 import requests
 import streamlit as st
+import streamlit.components.v1 as components
 
 from dashboard.config.settings import settings
+from dashboard.styling.theme import (
+    get_theme_preference,
+    render_theme_switcher,
+)
+
+
+_NAV_ITEMS = {
+    "Home": {
+        "href": "/",
+        "icon": "home",
+    },
+    "Executive Dashboard": {
+        "href": "/Executive_Dashboard",
+        "icon": "analytics",
+    },
+    "Customer Prediction": {
+        "href": "/Customer_Prediction",
+        "icon": "user-search",
+    },
+    "Batch Prediction": {
+        "href": "/Batch_Prediction",
+        "icon": "users",
+    },
+}
 
 
 @st.cache_data(
@@ -33,7 +58,11 @@ def _get_platform_status() -> dict:
 
         return {
             "api": "Connected",
-            "model": ("Loaded" if health.get("model_loaded") else "Unavailable"),
+            "model": (
+                "Loaded"
+                if health.get("model_loaded")
+                else "Unavailable"
+            ),
             "version": health.get(
                 "version",
                 "1.0.0",
@@ -48,105 +77,495 @@ def _get_platform_status() -> dict:
         }
 
 
-def _render_section_label(
+def _render_section(
     label: str,
 ) -> None:
     """
-    Render a sidebar navigation section label.
+    Render a sidebar section heading.
     """
 
-    safe_label = html.escape(label)
+    st.html(
+        f"""
+        <div class="selected-sidebar-section">
+            {html.escape(label)}
+        </div>
+        """
+    )
 
-    st.html(f'<div class="sidebar-section-label">{safe_label}</div>')
 
-
-def render_sidebar() -> None:
+def _render_nav_item(
+    label: str,
+    active_page: str,
+) -> None:
     """
-    Render branded sidebar navigation.
+    Render a navigation item using the selected icon system.
     """
 
-    platform_status = _get_platform_status()
+    item = _NAV_ITEMS[label]
 
-    api_status = html.escape(platform_status["api"])
+    theme = get_theme_preference().lower()
 
-    model_status = html.escape(platform_status["model"])
+    active_class = (
+        " selected-nav--active"
+        if label == active_page
+        else ""
+    )
 
-    version = html.escape(str(platform_status["version"]))
+    aria_current = (
+        'aria-current="page"'
+        if label == active_page
+        else ""
+    )
+
+    st.html(
+        f"""
+        <a
+            class="selected-nav{active_class}"
+            href="{item['href']}?appearance={theme}"
+            target="_self"
+            {aria_current}
+        >
+
+            <span
+                class="
+                    selected-nav__icon
+                    selected-icon
+                    selected-icon--{item['icon']}
+                "
+                aria-hidden="true"
+            ></span>
+
+            <span class="selected-nav__label">
+                {html.escape(label)}
+            </span>
+
+            <span
+                class="selected-nav__signal"
+                aria-hidden="true"
+            ></span>
+
+        </a>
+        """
+    )
+
+
+
+def _render_sidebar_client_controller() -> None:
+    """
+    Provide reliable sidebar controls without depending on Streamlit's icon DOM.
+
+    - Desktop/tablet: custom controls proxy Streamlit's native open/close state.
+    - Mobile: sidebar is a true overlay drawer and closes immediately after a
+      page link is selected.
+    """
+
+    components.html(
+        """
+        <script>
+        (() => {
+            const w = window.parent;
+            const d = w.document;
+
+            const MOBILE = "(max-width: 700px)";
+            const ROOT_CLASS = "retention-sidebar-client-ready";
+            const MOBILE_HIDDEN = "retention-mobile-sidebar-hidden";
+            const PENDING_KEY = "retention-mobile-close-after-nav";
+
+            const isMobile = () => w.matchMedia(MOBILE).matches;
+
+            const app = () => d.querySelector('[data-testid="stApp"]');
+            const sidebar = () => d.querySelector('[data-testid="stSidebar"]');
+
+            const scanNativeButtons = () => {
+                const buttons = [...d.querySelectorAll("button")];
+                let open = null;
+                let close = null;
+
+                for (const button of buttons) {
+                    const wrapper = button.closest("[data-testid]");
+                    const testid = (wrapper?.getAttribute("data-testid") || "").toLowerCase();
+                    const aria = (button.getAttribute("aria-label") || "").toLowerCase();
+                    const title = (button.getAttribute("title") || "").toLowerCase();
+                    const text = (button.textContent || "").trim();
+
+                    if (
+                        testid.includes("stsidebarcollapsedcontrol") ||
+                        aria.includes("open sidebar") ||
+                        aria.includes("expand sidebar") ||
+                        text === "»" ||
+                        text === "›"
+                    ) {
+                        open = button;
+                    }
+
+                    if (
+                        testid.includes("stsidebarcollapsebutton") ||
+                        aria.includes("close sidebar") ||
+                        aria.includes("collapse sidebar") ||
+                        text === "«" ||
+                        text === "‹"
+                    ) {
+                        close = button;
+                    }
+                }
+
+                return {open, close};
+            };
+
+            const ensureControls = () => {
+                let openButton = d.getElementById("retention-sidebar-open");
+                let closeButton = d.getElementById("retention-sidebar-close");
+
+                if (!openButton) {
+                    openButton = d.createElement("button");
+                    openButton.id = "retention-sidebar-open";
+                    openButton.type = "button";
+                    openButton.setAttribute("aria-label", "Open navigation");
+                    openButton.innerHTML = "<span></span>";
+                    d.body.appendChild(openButton);
+                }
+
+                if (!closeButton) {
+                    closeButton = d.createElement("button");
+                    closeButton.id = "retention-sidebar-close";
+                    closeButton.type = "button";
+                    closeButton.setAttribute("aria-label", "Close navigation");
+                    closeButton.innerHTML = "<span></span>";
+                }
+
+                /*
+                 * Keep the close control physically inside the sidebar so
+                 * its absolute positioning is anchored to the rail on every
+                 * viewport. If an older render put it in <body>, move it.
+                 */
+                const side = sidebar();
+
+                if (side && closeButton.parentElement !== side) {
+                    side.appendChild(closeButton);
+                }
+
+                return {openButton, closeButton};
+            };
+
+            const setMobileHidden = (hidden) => {
+                const root = app();
+                if (!root) return;
+
+                root.classList.toggle(MOBILE_HIDDEN, hidden);
+            };
+
+            const sync = () => {
+                const root = app();
+                const side = sidebar();
+                if (!root || !side) return;
+
+                root.classList.add(ROOT_CLASS);
+
+                const {open, close} = scanNativeButtons();
+                const {openButton, closeButton} = ensureControls();
+
+                if (isMobile()) {
+                    const hidden = root.classList.contains(MOBILE_HIDDEN);
+                    openButton.hidden = !hidden;
+                    closeButton.hidden = hidden;
+                    return;
+                }
+
+                const manuallyCollapsed = root.classList.contains(
+                    "retention-sidebar-manually-collapsed"
+                );
+
+                if (manuallyCollapsed) {
+                    openButton.hidden = false;
+                    closeButton.hidden = true;
+                    return;
+                }
+
+                // Initial desktop/tablet state still follows Streamlit.
+                const sidebarIsCollapsed = Boolean(open) && !Boolean(close);
+
+                openButton.hidden = !sidebarIsCollapsed;
+                closeButton.hidden = sidebarIsCollapsed;
+            };
+
+            const bind = () => {
+                const {openButton, closeButton} = ensureControls();
+
+                const setSidebarCollapsed = (collapsed) => {
+                    const root = app();
+
+                    if (!root) {
+                        return;
+                    }
+
+                    root.classList.toggle(
+                        "retention-sidebar-manually-collapsed",
+                        collapsed
+                    );
+
+                    if (isMobile()) {
+                        setMobileHidden(collapsed);
+                    }
+
+                    openButton.hidden = !collapsed;
+                    closeButton.hidden = collapsed;
+                };
+
+                if (!openButton.dataset.bound) {
+                    openButton.dataset.bound = "1";
+                    openButton.addEventListener("click", () => {
+                        setSidebarCollapsed(false);
+                    });
+                }
+
+                if (!closeButton.dataset.bound) {
+                    closeButton.dataset.bound = "1";
+                    closeButton.addEventListener("click", () => {
+                        setSidebarCollapsed(true);
+                    });
+                }
+
+                if (!d.documentElement.dataset.retentionNavBound) {
+                    d.documentElement.dataset.retentionNavBound = "1";
+
+                    d.addEventListener(
+                        "click",
+                        (event) => {
+                            const link = event.target.closest(
+                                '[data-testid="stSidebar"] a.selected-nav'
+                            );
+
+                            if (!link || !isMobile()) return;
+
+                            // The destination page will render with the drawer
+                            // already visually hidden.
+                            w.sessionStorage.setItem(PENDING_KEY, "1");
+                        },
+                        true
+                    );
+                }
+            };
+
+            // If a mobile navigation just occurred, close the overlay before
+            // the user has to tap anything.
+            if (isMobile() && w.sessionStorage.getItem(PENDING_KEY) === "1") {
+                w.sessionStorage.removeItem(PENDING_KEY);
+                setMobileHidden(true);
+            }
+
+            bind();
+            sync();
+
+            const observer = new MutationObserver(() => {
+                sync();
+            });
+
+            observer.observe(d.documentElement, {
+                childList: true,
+                subtree: true
+            });
+
+            w.setTimeout(() => observer.disconnect(), 20000);
+        })();
+        </script>
+        """,
+        height=0,
+        width=0,
+    )
+
+
+def render_sidebar(
+    active_page: str | None = None,
+) -> None:
+    """
+    Render the complete enterprise sidebar.
+    """
+
+    status = _get_platform_status()
+
+    api_state = (
+        "ok"
+        if status["api"] == "Connected"
+        else "bad"
+    )
+
+    model_state = (
+        "ok"
+        if status["model"] == "Loaded"
+        else "warn"
+    )
 
     with st.sidebar:
-        st.html(
-            '<div class="sidebar-brand">'
-            '<div class="sidebar-brand__eyebrow">'
-            "Enterprise Decision AI"
-            "</div>"
-            '<div class="sidebar-brand__title">'
-            "Customer Retention "
-            "Intelligence Platform"
-            "</div>"
-            '<div class="sidebar-brand__subtitle">'
-            "Predict, explain and act on "
-            "customer churn risk."
-            "</div>"
-            "</div>"
-        )
-
-        _render_section_label("Overview")
-
-        st.page_link(
-            "home.py",
-            label="Home",
-            width="stretch",
-        )
-
-        st.page_link(
-            "pages/1_Executive_Dashboard.py",
-            label="Executive Dashboard",
-            width="stretch",
-        )
-
-        _render_section_label("Decision Tools")
-
-        st.page_link(
-            "pages/2_Customer_Prediction.py",
-            label="Customer Prediction",
-            width="stretch",
-        )
-
-        st.page_link(
-            "pages/3_Batch_Prediction.py",
-            label="Batch Prediction",
-            width="stretch",
-        )
-
-        st.html('<div class="sidebar-divider"></div>')
-
-        _render_section_label("Platform")
 
         st.html(
-            '<div class="sidebar-status">'
-            '<div class="sidebar-status-row">'
-            '<span class="sidebar-status-label">'
-            "API"
-            "</span>"
-            '<span class="sidebar-status-value">'
-            f"{api_status}"
-            "</span>"
-            "</div>"
-            '<div class="sidebar-status-row">'
-            '<span class="sidebar-status-label">'
-            "Prediction model"
-            "</span>"
-            '<span class="sidebar-status-value">'
-            f"{model_status}"
-            "</span>"
-            "</div>"
-            '<div class="sidebar-status-row">'
-            '<span class="sidebar-status-label">'
-            "Platform version"
-            "</span>"
-            '<span class="sidebar-status-value">'
-            f"{version}"
-            "</span>"
-            "</div>"
-            "</div>"
+            """
+            <div class="selected-brand">
+
+                <div
+                    class="selected-brand__mark"
+                    aria-hidden="true"
+                >
+                    <span
+                        class="
+                            selected-brand__orbit
+                            selected-brand__orbit--a
+                        "
+                    ></span>
+
+                    <span
+                        class="
+                            selected-brand__orbit
+                            selected-brand__orbit--b
+                        "
+                    ></span>
+
+                    <span
+                        class="selected-brand__core"
+                    ></span>
+                </div>
+
+                <div class="selected-brand__copy">
+
+                    <div class="selected-brand__name">
+                        Retention Intelligence
+                    </div>
+
+                    <div class="selected-brand__tagline">
+                        Protect revenue. Retain growth.
+                    </div>
+
+                </div>
+
+            </div>
+            """
         )
+
+        _render_section("Overview")
+
+        _render_nav_item(
+            "Home",
+            active_page or "",
+        )
+
+        _render_nav_item(
+            "Executive Dashboard",
+            active_page or "",
+        )
+
+        _render_section("Decision Tools")
+
+        _render_nav_item(
+            "Customer Prediction",
+            active_page or "",
+        )
+
+        _render_nav_item(
+            "Batch Prediction",
+            active_page or "",
+        )
+
+        st.html(
+            '<div class="selected-sidebar-divider"></div>'
+        )
+
+        _render_section("Appearance")
+
+        render_theme_switcher()
+
+        _render_section("Platform Status")
+
+        st.html(
+            f"""
+            <section class="selected-status">
+
+                <div class="selected-status__row">
+
+                    <span class="selected-status__identity">
+
+                        <span
+                            class="
+                                selected-icon
+                                selected-icon--server
+                            "
+                            aria-hidden="true"
+                        ></span>
+
+                        <span>API</span>
+
+                    </span>
+
+                    <span
+                        class="
+                            selected-status__value
+                            selected-status__value--{api_state}
+                        "
+                    >
+                        {html.escape(status["api"])}
+                    </span>
+
+                </div>
+
+
+                <div class="selected-status__row">
+
+                    <span class="selected-status__identity">
+
+                        <span
+                            class="
+                                selected-icon
+                                selected-icon--brain
+                            "
+                            aria-hidden="true"
+                        ></span>
+
+                        <span>Model</span>
+
+                    </span>
+
+                    <span
+                        class="
+                            selected-status__value
+                            selected-status__value--{model_state}
+                        "
+                    >
+                        {html.escape(status["model"])}
+                    </span>
+
+                </div>
+
+
+                <div class="selected-status__row">
+
+                    <span class="selected-status__identity">
+
+                        <span
+                            class="
+                                selected-icon
+                                selected-icon--cube
+                            "
+                            aria-hidden="true"
+                        ></span>
+
+                        <span>Version</span>
+
+                    </span>
+
+                    <span class="selected-status__version">
+                        {html.escape(str(status["version"]))}
+                    </span>
+
+                </div>
+
+            </section>
+            """
+        )
+
+        st.html(
+            """
+            <div class="selected-sidebar-footer">
+                © 2026 Retention Intelligence
+            </div>
+            """
+        )
+
+    _render_sidebar_client_controller()

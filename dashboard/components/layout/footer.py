@@ -9,7 +9,7 @@ import streamlit as st
 
 def render_footer() -> None:
     """
-    Render a consistent product footer.
+    Render the compact product footer.
     """
 
     current_year = datetime.now(timezone.utc).year
@@ -21,10 +21,8 @@ def render_footer() -> None:
                 <span class="enterprise-footer__brand">
                     Customer Retention Intelligence Platform
                 </span>
-
                 <span>
-                    Developed by AbdulFattah Komolafe
-                    Â· {current_year}
+                    Developed by AbdulFattah Komolafe · {current_year}
                 </span>
             </div>
         </footer>

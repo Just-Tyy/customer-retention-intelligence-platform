@@ -133,14 +133,15 @@ from dashboard.utils.dataset_normalizer import (
 
 st.set_page_config(
     page_title="Batch Prediction",
-    layout="wide",
+    layout="wide",    initial_sidebar_state="auto",
+
 )
 
 load_theme()
 
 load_dotenv()
 
-render_sidebar()
+render_sidebar(active_page="Batch Prediction")
 
 render_page_header(
     title="Batch Prediction",
@@ -202,7 +203,7 @@ if uploaded_file is not None:
     # Run Prediction
     run_prediction = st.button(
         "Run Batch Prediction",
-        width="stretch",
+        use_container_width=True,
         type="primary",
     )
 
@@ -598,7 +599,7 @@ if uploaded_file is not None:
                         data=pdf_file,
                         file_name=("Customer_Retention_Report.pdf"),
                         mime="application/pdf",
-                        width="stretch",
+                        use_container_width=True,
                     )
 
                 else:
