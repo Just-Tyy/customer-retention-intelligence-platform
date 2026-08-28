@@ -6641,9 +6641,9 @@ body:has([data-testid="stSidebar"] .appearance-mode--active[href*="dark"]),
 }
 
 
-/* ==========================================================
+/*
    SELECTED PRODUCT / INTELLIGENCE ICON SYSTEM
-   ========================================================== */
+*/
 
 .selected-icon {
     display: inline-block;
@@ -6746,9 +6746,9 @@ body:has([data-testid="stSidebar"] .appearance-mode--active[href*="dark"]),
         url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff813a' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z'/%3E%3Cpath d='m4 7.5 8 4.5 8-4.5M12 12v9'/%3E%3C/svg%3E");
 }
 
-/* ==========================================================
+/*
    SELECTED SIDEBAR
-   ========================================================== */
+*/
 
 .selected-brand {
     display: grid;
@@ -7083,9 +7083,9 @@ body:has([data-testid="stSidebar"] .appearance-mode--active[href*="dark"]),
         );
 }
 
-/* ==========================================================
+/*
    SELECTED APPEARANCE
-   ========================================================== */
+*/
 
 .selected-appearance {
     padding: 9px;
@@ -7288,9 +7288,9 @@ body:has([data-testid="stSidebar"] .appearance-mode--active[href*="dark"]),
         );
 }
 
-/* ==========================================================
+/*
    SELECTED PLATFORM STATUS
-   ========================================================== */
+*/
 
 .selected-status {
     padding:
@@ -7405,9 +7405,9 @@ body:has([data-testid="stSidebar"] .appearance-mode--active[href*="dark"]),
     text-align: center;
 }
 
-/* ==========================================================
+/*
    MODERN ELEVATED HEADER
-   ========================================================== */
+*/
 
 .selected-elevated-header {
     position: relative;
@@ -7735,9 +7735,9 @@ span:nth-child(3) {
         var(--border-strong);
 }
 
-/* ==========================================================
+/*
    RESPONSIVE
-   ========================================================== */
+*/
 
 
 /* LAPTOP / SMALL DESKTOP */
@@ -7885,9 +7885,9 @@ span:nth-child(3) {
             52px;
     }
 }
-/* ==========================================================
+/*
    FINAL UI POLISH — SAFE WORKSPACE TOP + ICON CONSISTENCY
-   ========================================================== */
+*/
 
 /*
    Streamlit's fixed header occupies the top application region.
@@ -7931,10 +7931,10 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    FINAL RESPONSIVE BALANCE PASS
    Balanced masthead position + cross-device layout behavior
-   ========================================================== */
+*/
 
 /* Desktop / large laptop:
    keep the workspace clear of Streamlit chrome without the oversized gap. */
@@ -8214,9 +8214,9 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    MOBILE SIDEBAR DRAWER UX — AUTO-CLOSE + PREMIUM TOGGLE
-   ========================================================== */
+*/
 
 @media (max-width: 1100px) {
     [data-testid="stSidebarCollapseButton"] button,
@@ -8317,10 +8317,10 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    FINAL DARK READABILITY PASS — CRISP SECONDARY TYPOGRAPHY
    Uses semantic theme tokens so explicit Dark AND System-dark match.
-   ========================================================== */
+*/
 
 /*
    Custom product surfaces: secondary copy should remain secondary,
@@ -8467,10 +8467,10 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    FINAL SIDEBAR RESET
    One clean behavior model: desktop/tablet choice + mobile auto-close.
-   ========================================================== */
+*/
 
 /* Hide Streamlit's native chevrons. They remain in the DOM so the custom
    controls can proxy their real open/close behavior on desktop/tablet. */
@@ -8677,11 +8677,11 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    FINAL LIGHT READABILITY PASS
    Match Dark mode's crisp hierarchy without flattening contrast.
    Applies to explicit Light and to System when the device is light.
-   ========================================================== */
+*/
 
 /* Core product copy */
 .selected-elevated-header__subtitle,
@@ -8849,11 +8849,11 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    SURGICAL SIDEBAR RECOVERY
    Keep the known-good mobile behavior. Only fix button placement/contrast
    and tablet desktop-like composition.
-   ========================================================== */
+*/
 
 /* Keep the SAME button visual language from the known-good reset:
    dark navy surface + cyan/white icon. No new gradients or white tile. */
@@ -8947,10 +8947,10 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    LOCKED UI — FORCE PRIMARY ACTION TEXT WHITE
    Final specificity override for Light + System-light
-   ========================================================== */
+*/
 
 [data-testid="stApp"]
 [data-testid="stMainBlockContainer"]
@@ -8975,10 +8975,10 @@ span:nth-child(3) {
     opacity: 1 !important;
 }
 
-/* ==========================================================
+/*
    LOCKED UI — UNIVERSAL SIDEBAR TOGGLE DESIGN
    Same product control on desktop, tablet and mobile
-   ========================================================== */
+*/
 
 /*
    Shared visual treatment.
@@ -9035,9 +9035,9 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    CLOSED SIDEBAR — THREE HORIZONTAL LINES
-   ========================================================== */
+*/
 
 #retention-sidebar-open span,
 #retention-sidebar-open .retention-menu-lines {
@@ -9056,9 +9056,9 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    OPEN SIDEBAR — X
-   ========================================================== */
+*/
 
 #retention-sidebar-close span,
 #retention-sidebar-close .retention-close-mark {
@@ -9107,10 +9107,10 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    OPEN CONTROL POSITION
    Same visual control on every viewport.
-   ========================================================== */
+*/
 
 #retention-sidebar-open {
     position: fixed !important;
@@ -9122,10 +9122,10 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    CLOSE CONTROL
    Always stays INSIDE the sidebar.
-   ========================================================== */
+*/
 
 [data-testid="stSidebar"] {
     position: relative;
@@ -9144,9 +9144,9 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    REMOVE ANY REMAINING DEVICE-SPECIFIC COLOR OVERRIDES
-   ========================================================== */
+*/
 
 @media (min-width: 1101px) {
 
@@ -9181,10 +9181,10 @@ span:nth-child(3) {
 
 }
 
-/* ==========================================================
+/*
    LOCKED UI — SIDEBAR TOGGLE STATE + PLACEMENT FIX
    Surgical only: one visible control, X inside rail, existing behavior kept.
-   ========================================================== */
+*/
 
 /*
    Earlier universal styling forced both controls to display:grid !important,
@@ -9245,10 +9245,10 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    LOCKED UI — SIDEBAR CLICK BEHAVIOR FIX
    Existing visuals stay unchanged; custom buttons now control the rail.
-   ========================================================== */
+*/
 
 @media (min-width: 701px) {
     .retention-sidebar-manually-collapsed [data-testid="stSidebar"] {
@@ -9287,10 +9287,10 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    LOCKED UI — FINAL DESKTOP CANVAS EXPANSION
    Desktop only. Tablet and mobile remain untouched.
-   ========================================================== */
+*/
 
 @media (min-width: 1101px) {
 
@@ -9364,16 +9364,16 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    LOCKED UI — FINAL CLOSED MENU BUTTON THEME
    Light = default
    Dark/System-dark = explicit override
-   ========================================================== */
+*/
 
 
-/* ----------------------------------------------------------
+/*
    LIGHT — DEFAULT
-   ---------------------------------------------------------- */
+*/
 
 #retention-sidebar-open {
     background: #eefbfb !important;
@@ -9413,9 +9413,9 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    EXPLICIT DARK
-   ========================================================== */
+*/
 
 [data-testid="stApp"]:has(
     [data-testid="stSidebar"]
@@ -9452,9 +9452,9 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    SYSTEM → DARK DEVICE
-   ========================================================== */
+*/
 
 @media (prefers-color-scheme: dark) {
 
@@ -9496,9 +9496,9 @@ span:nth-child(3) {
 
 
 
-/* ==========================================================
+/*
    DARK — RESTORE ORIGINAL DARK DESIGN
-   ========================================================== */
+*/
 
 [data-testid="stApp"]:has(
     [data-testid="stSidebar"]
@@ -9531,9 +9531,9 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    SYSTEM — LIGHT DEVICE
-   ========================================================== */
+*/
 
 @media (prefers-color-scheme: light) {
 
@@ -9569,9 +9569,9 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    SYSTEM — DARK DEVICE
-   ========================================================== */
+*/
 
 @media (prefers-color-scheme: dark) {
 
@@ -9606,10 +9606,10 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    LOCKED UI — RELIABLE SIDEBAR MENU THEME
    Theme detection no longer depends on sidebar contents.
-   ========================================================== */
+*/
 
 #retention-theme-marker {
     display: none !important;
@@ -9725,10 +9725,10 @@ span:nth-child(3) {
     }
 }
 
-/* ==========================================================
+/*
    LOCKED UI — FINAL MENU BUTTON COLOR ONLY
    No behavior, positioning, sidebar, or responsive changes.
-   ========================================================== */
+*/
 
 /*
    Use the active theme tokens themselves.
@@ -9786,11 +9786,11 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    DARK SURFACE CORRECTION
    Detect the actual rendered dark application surface,
    not the hidden/collapsed sidebar controls.
-   ========================================================== */
+*/
 
 [data-testid="stApp"]:has(
     [data-testid="stAppViewContainer"][style*="dark"]
@@ -9832,9 +9832,9 @@ span:nth-child(3) {
 
 }
 
-/* ==========================================================
+/*
    LOCKED UI — SIDEBAR MENU HOVER ONLY
-   ========================================================== */
+*/
 
 #retention-sidebar-open:hover {
     transform: translateY(-1px) scale(1.02) !important;
@@ -9914,13 +9914,13 @@ span:nth-child(3) {
 
 }
 
-/* ==========================================================
+/*
    LOCKED UI — UNIVERSAL PAGE HEADER VERTICAL POSITION
    Applies to desktop, tablet, and mobile.
-   ========================================================== */
+*/
 
 [data-testid="stMainBlockContainer"] {
-    padding-top: 1.7rem !important;
+    padding-top: 0.3rem !important;
 }
 
 .selected-elevated-header,
@@ -9930,10 +9930,10 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    LOCKED UI — FILE UPLOADER FILE TEXT READABILITY
    Keeps uploaded filename/size readable on the white file chip.
-   ========================================================== */
+*/
 
 [data-testid="stFileUploaderFile"] {
     color: #142938 !important;
@@ -9960,10 +9960,10 @@ span:nth-child(3) {
     -webkit-text-fill-color: #526575 !important;
 }
 
-/* ==========================================================
+/*
    LOCKED UI — MANAGEMENT / INSIGHT CARD HOVER POLISH
    Theme-safe for Light, Dark, and System.
-   ========================================================== */
+*/
 
 /* Main report / management cards */
 .executive-report-card,
@@ -9978,10 +9978,10 @@ span:nth-child(3) {
         background 180ms ease !important;
 }
 
-/* ==========================================================
+/*
    LOCKED UI — STRONGER COLORED HOVER STATES
    Light / Dark / System safe.
-   ========================================================== */
+*/
 
 /* Main report / management cards */
 .executive-report-card:hover,
@@ -10125,10 +10125,10 @@ span:nth-child(3) {
 }
 
 
-/* ==========================================================
+/*
    LOCKED UI — PREMIUM CARD TYPOGRAPHY HIERARCHY
    Better visual separation across Light / Dark / System.
-   ========================================================== */
+*/
 
 /* Small section labels / eyebrows */
 .executive-report-card__label,
@@ -10231,10 +10231,10 @@ span:nth-child(3) {
         ) !important;
 }
 
-/* ==========================================================
+/*
    LOCKED UI — METRIC CARD HEADING WEIGHT
    Makes card labels visually strong across all themes.
-   ========================================================== */
+*/
 
 .executive-report-card__metric-label {
     font-weight: 820 !important;
@@ -10248,3 +10248,1270 @@ span:nth-child(3) {
 .enterprise-card__label {
     font-weight: 800 !important;
 }
+
+/*
+   TOP BAR — STEP 1
+   Premium theme-aware application surface only.
+   No sidebar/menu behavior changes.
+*/
+
+[data-testid="stHeader"] {
+    height: 4rem !important;
+
+    background:
+        linear-gradient(
+            90deg,
+            color-mix(
+                in srgb,
+                var(--surface-header) 96%,
+                var(--accent-teal) 4%
+            ),
+            var(--surface-header)
+        ) !important;
+
+    border-bottom:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--accent-teal) 24%,
+            var(--border-soft)
+        ) !important;
+
+    box-shadow:
+        0 5px 18px
+        color-mix(
+            in srgb,
+            var(--text-primary) 5%,
+            transparent
+        ) !important;
+
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+}
+
+
+/* Thin branded accent at the bottom of the top bar */
+[data-testid="stHeader"]::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 2px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--accent-teal),
+            color-mix(
+                in srgb,
+                var(--accent-blue) 72%,
+                var(--accent-teal)
+            ),
+            transparent 68%
+        );
+
+    opacity: 0.72;
+
+    pointer-events: none;
+}
+
+/*
+   TOP BAR — STEP 2
+   Product identity in unused header space.
+*/
+
+[data-testid="stHeader"]::before {
+    content: "RETENTION INTELLIGENCE";
+
+    position: absolute;
+    left: 5.7rem;
+    top: 60%;
+
+    transform: translateY(-50%);
+
+    color:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 76%,
+            var(--text-primary)
+        );
+
+    font-size: 0.72rem;
+    font-weight: 850;
+
+    letter-spacing: 0.11em;
+    line-height: 1;
+
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    pointer-events: none;
+}
+
+/*
+   TOP BAR — STEP 3
+   Light / Dark / System appearance controls.
+   Uses existing sun / moon / monitor icon family.
+*/
+
+.retention-topbar-theme {
+    position: fixed;
+
+    top: 0.65rem;
+    right: 5.7rem;
+
+    z-index: 100050;
+
+    display: flex;
+    align-items: center;
+
+    gap: 0.35rem;
+
+    height: 2.65rem;
+
+    padding: 0.22rem;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--accent-teal) 18%,
+            var(--border-soft)
+        );
+
+    border-radius: 0.8rem;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--surface-card) 88%,
+            transparent
+        );
+
+    box-shadow:
+        0 4px 14px
+        color-mix(
+            in srgb,
+            var(--text-primary) 5%,
+            transparent
+        );
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+
+/* Individual Light / Dark / System card */
+.retention-topbar-theme__option {
+    position: relative;
+
+    min-width: 4.2rem;
+    height: 2.2rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 0.38rem;
+
+    padding: 0 0.55rem;
+
+    box-sizing: border-box;
+
+    border: 1px solid transparent;
+    border-radius: 0.62rem;
+
+    color: var(--text-secondary);
+
+    text-decoration: none !important;
+
+    transition:
+        transform 160ms ease,
+        color 160ms ease,
+        background 160ms ease,
+        border-color 160ms ease,
+        box-shadow 160ms ease;
+}
+
+
+.retention-topbar-theme__option:hover {
+    transform: translateY(-1px);
+
+    color: var(--accent-teal);
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 8%,
+            var(--surface-card)
+        );
+
+    border-color:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 38%,
+            var(--border-medium)
+        );
+}
+
+
+/* Selected theme */
+.retention-topbar-theme__option--active {
+    color: var(--accent-teal);
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 9%,
+            var(--surface-card)
+        );
+
+    border-color:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 56%,
+            var(--border-medium)
+        );
+
+    box-shadow:
+        0 5px 14px
+        color-mix(
+            in srgb,
+            var(--accent-teal) 9%,
+            transparent
+        );
+}
+
+
+/* Same approved icons */
+.retention-topbar-theme__icon {
+    width: 1.05rem;
+    height: 1.05rem;
+
+    flex: 0 0 auto;
+
+    color: currentColor;
+}
+
+
+/* Labels */
+.retention-topbar-theme__label {
+    font-size: 0.68rem;
+    font-weight: 800;
+
+    line-height: 1;
+
+    white-space: nowrap;
+}
+
+
+/* Active underline like the sidebar version */
+.retention-topbar-theme__signal {
+    position: absolute;
+
+    left: 50%;
+    bottom: 0.12rem;
+
+    width: 1rem;
+    height: 2px;
+
+    transform: translateX(-50%);
+
+    border-radius: 999px;
+
+    background: transparent;
+}
+
+
+.retention-topbar-theme__option--active
+.retention-topbar-theme__signal {
+    background: var(--accent-teal);
+}
+
+
+/*
+   TABLET
+*/
+
+@media (max-width: 1100px) {
+
+    .retention-topbar-theme {
+        right: 6.7rem !important;
+
+        gap: 4px !important;
+
+        padding: 4px !important;
+    }
+
+    .retention-topbar-theme
+    .selected-theme-option {
+        min-width: 60px !important;
+        min-height: 45px !important;
+
+        padding:
+            4px
+            5px !important;
+    }
+
+    .retention-topbar-theme
+    .selected-theme-option__label {
+        font-size: 0.49rem !important;
+    }
+}
+
+
+/*
+   MOBILE
+   Preserve exact icons and active styling.
+   Labels disappear only to protect available width.
+*/
+
+@media (max-width: 700px) {
+
+    .retention-topbar-theme {
+        right: 4.4rem !important;
+        top: 0.55rem !important;
+
+        gap: 4px !important;
+
+        padding: 4px !important;
+    }
+
+    .retention-topbar-theme
+    .selected-theme-option {
+        width: 40px !important;
+        min-width: 40px !important;
+
+        min-height: 42px !important;
+
+        padding: 4px !important;
+    }
+
+    .retention-topbar-theme
+    .selected-theme-option__label {
+        display: none !important;
+    }
+
+    .retention-topbar-theme
+    .selected-theme-option
+    .selected-icon {
+        width: 21px !important;
+        height: 21px !important;
+    }
+}
+
+
+/*
+   SMALL PHONE
+*/
+
+@media (max-width: 430px) {
+
+    [data-testid="stHeader"]::before {
+        display: none !important;
+    }
+
+    .retention-topbar-theme {
+        right: 3.8rem !important;
+    }
+
+    .retention-topbar-theme
+    .selected-theme-option {
+        width: 36px !important;
+        min-width: 36px !important;
+    }
+}
+
+
+/*
+   TOP BAR — UNIFIED VERTICAL ALIGNMENT
+   Centers hamburger, product identity and theme switcher
+   within the same header height.
+*/
+
+[data-testid="stHeader"] {
+    height: 4rem !important;
+}
+
+
+
+/* Product identity */
+[data-testid="stHeader"]::before {
+    top: 50% !important;
+
+    transform:
+        translateY(-50%) !important;
+}
+
+
+/* Theme switcher */
+.retention-topbar-theme {
+    top: 50% !important;
+
+    transform:
+        translateY(-50%) !important;
+}
+
+/*
+   TOP BAR — HAMBURGER VERTICAL ALIGNMENT
+   Centers the existing menu control without changing
+   its visibility or transform behavior.
+*/
+
+#retention-sidebar-open {
+    top: calc((4rem - 42px) / 2) !important;
+}
+
+/*
+   TOP BAR — RIGHT EDGE FINISH
+   Theme switcher owns the right side of the application bar.
+*/
+
+/* Hide Streamlit's native Deploy / toolbar area */
+[data-testid="stToolbar"] {
+    display: none !important;
+}
+
+
+/* Move appearance controls to the far-right edge */
+.retention-topbar-theme {
+    right: 0.85rem !important;
+}
+
+/*
+   MENU BUTTON — CONSISTENT ACROSS ALL DEVICES
+   Same Light / Dark / System appearance everywhere.
+*/
+
+#retention-sidebar-open {
+    border-radius: 12px !important;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--accent-teal) 58%,
+            var(--border-medium)
+        ) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 7%,
+            var(--surface-card)
+        ) !important;
+
+    color: var(--accent-teal) !important;
+
+    box-shadow:
+        0 6px 16px
+        color-mix(
+            in srgb,
+            var(--accent-teal) 12%,
+            transparent
+        ) !important;
+
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+
+    transition:
+        transform 160ms ease,
+        border-color 160ms ease,
+        background 160ms ease,
+        box-shadow 160ms ease !important;
+}
+
+
+/* Hamburger lines */
+#retention-sidebar-open span,
+#retention-sidebar-open span::before,
+#retention-sidebar-open span::after {
+    background: var(--accent-teal) !important;
+}
+
+
+/* Hover — same behavior on devices that support hover */
+#retention-sidebar-open:hover {
+    transform: translateY(-1px) !important;
+
+    border-color: var(--accent-teal) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 12%,
+            var(--surface-card)
+        ) !important;
+
+    box-shadow:
+        0 8px 20px
+        color-mix(
+            in srgb,
+            var(--accent-teal) 18%,
+            transparent
+        ) !important;
+}
+
+
+/*
+   EXPLICIT DARK MODE
+*/
+
+.retention-theme-dark #retention-sidebar-open {
+    background:
+        linear-gradient(
+            180deg,
+            #0b2435,
+            #071c2a
+        ) !important;
+
+    border-color:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 64%,
+            #244b61
+        ) !important;
+
+    color: var(--accent-teal) !important;
+
+    box-shadow:
+        0 7px 18px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255,255,255,0.035) !important;
+}
+
+
+/*
+   SYSTEM MODE — DARK OS
+*/
+
+@media (prefers-color-scheme: dark) {
+
+    .retention-theme-system #retention-sidebar-open {
+        background:
+            linear-gradient(
+                180deg,
+                #0b2435,
+                #071c2a
+            ) !important;
+
+        border-color:
+            color-mix(
+                in srgb,
+                var(--accent-teal) 64%,
+                #244b61
+            ) !important;
+
+        color: var(--accent-teal) !important;
+
+        box-shadow:
+            0 7px 18px rgba(0, 0, 0, 0.28),
+            inset 0 1px 0 rgba(255,255,255,0.035) !important;
+    }
+}
+
+
+/*
+   TOP BAR — LIVE PLATFORM STATUS
+   Real API/model health state.
+*/
+
+.retention-topbar-status {
+    position: fixed !important;
+
+    top: 50% !important;
+    right: 15.4rem !important;
+
+    transform: translateY(-50%) !important;
+
+    z-index: 100049 !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+
+    gap: 0.42rem !important;
+
+    min-height: 2.15rem !important;
+
+    padding:
+        0.38rem
+        0.68rem !important;
+
+    border:
+        1px solid
+        var(--border-soft) !important;
+
+    border-radius: 999px !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--surface-card) 94%,
+            transparent
+        ) !important;
+
+    color: var(--text-secondary) !important;
+
+    box-shadow:
+        0 5px 15px
+        color-mix(
+            in srgb,
+            var(--text-primary) 5%,
+            transparent
+        ) !important;
+
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+
+    white-space: nowrap !important;
+}
+
+
+.retention-topbar-status__dot {
+    width: 7px !important;
+    height: 7px !important;
+
+    flex: 0 0 7px !important;
+
+    border-radius: 50% !important;
+}
+
+
+.retention-topbar-status__label {
+    font-size: 0.62rem !important;
+    font-weight: 900 !important;
+
+    line-height: 1 !important;
+}
+
+
+/* Healthy */
+.retention-topbar-status--online {
+    color:
+        color-mix(
+            in srgb,
+            var(--accent-green) 76%,
+            var(--text-primary)
+        ) !important;
+
+    border-color:
+        color-mix(
+            in srgb,
+            var(--accent-green) 30%,
+            var(--border-soft)
+        ) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-green) 5%,
+            var(--surface-card)
+        ) !important;
+}
+
+
+.retention-topbar-status--online
+.retention-topbar-status__dot {
+    background: var(--accent-green) !important;
+
+    box-shadow:
+        0 0 0 4px
+        color-mix(
+            in srgb,
+            var(--accent-green) 11%,
+            transparent
+        ),
+        0 0 9px
+        color-mix(
+            in srgb,
+            var(--accent-green) 38%,
+            transparent
+        ) !important;
+}
+
+
+/* API/model problem */
+.retention-topbar-status--attention {
+    color: var(--accent-orange) !important;
+
+    border-color:
+        color-mix(
+            in srgb,
+            var(--accent-orange) 34%,
+            var(--border-soft)
+        ) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-orange) 5%,
+            var(--surface-card)
+        ) !important;
+}
+
+
+.retention-topbar-status--attention
+.retention-topbar-status__dot {
+    background: var(--accent-orange) !important;
+
+    box-shadow:
+        0 0 0 4px
+        color-mix(
+            in srgb,
+            var(--accent-orange) 10%,
+            transparent
+        ) !important;
+}
+
+
+/* Desktop wording */
+.retention-topbar-status__label--mobile {
+    display: none !important;
+}
+
+
+/*
+   TABLET
+*/
+
+@media (max-width: 900px) {
+
+    .retention-topbar-status {
+        right: 14.7rem !important;
+
+        padding:
+            0.35rem
+            0.55rem !important;
+    }
+
+    .retention-topbar-status__label {
+        font-size: 0.58rem !important;
+    }
+}
+
+
+/*
+   MOBILE
+   Platform Online -> Online
+*/
+
+@media (max-width: 700px) {
+
+    .retention-topbar-status {
+        right: 9.7rem !important;
+
+        min-height: 2rem !important;
+
+        padding:
+            0.32rem
+            0.48rem !important;
+
+        gap: 0.34rem !important;
+    }
+
+    .retention-topbar-status__label--desktop {
+        display: none !important;
+    }
+
+    .retention-topbar-status__label--mobile {
+        display: inline !important;
+    }
+
+    .retention-topbar-status__label {
+        font-size: 0.55rem !important;
+    }
+
+    .retention-topbar-status__dot {
+        width: 6px !important;
+        height: 6px !important;
+
+        flex-basis: 6px !important;
+    }
+}
+
+
+/* Very narrow phone */
+@media (max-width: 390px) {
+
+    .retention-topbar-status {
+        right: 9rem !important;
+
+        padding:
+            0.3rem
+            0.4rem !important;
+    }
+}
+
+/*
+   TOP BAR — SIDEBAR-AWARE BRAND POSITION
+   Gives status + appearance controls more breathing room
+   when the sidebar is open.
+*/
+
+/* Sidebar open */
+[data-testid="stApp"]:not(.retention-sidebar-manually-collapsed)
+[data-testid="stHeader"]::before {
+    left: 1.35rem !important;
+}
+
+
+/* Sidebar manually collapsed */
+[data-testid="stApp"].retention-sidebar-manually-collapsed
+[data-testid="stHeader"]::before {
+    left: 5.7rem !important;
+}
+
+
+/* Mobile drawer closed */
+[data-testid="stApp"].retention-mobile-sidebar-hidden
+[data-testid="stHeader"]::before {
+    left: 5.7rem !important;
+}
+
+/*
+   TOP BAR — STATUS / THEME RESPONSIVE SPACING
+   Adds consistent breathing room between Platform status
+   and the appearance switcher across all screen sizes.
+*/
+
+/* Desktop */
+.retention-topbar-status {
+    right: 18.4rem !important;
+}
+
+
+/* Smaller desktop / tablet */
+@media (max-width: 1100px) {
+
+    .retention-topbar-status {
+        right: 17.6rem !important;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    .retention-topbar-status {
+        right: 17rem !important;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 700px) {
+
+    .retention-topbar-status {
+        right: 11.8rem !important;
+    }
+}
+
+
+/* Small mobile */
+@media (max-width: 430px) {
+
+    .retention-topbar-status {
+        right: 11.1rem !important;
+    }
+}
+
+
+/* Very narrow phones */
+@media (max-width: 360px) {
+
+    .retention-topbar-status {
+        right: 10.6rem !important;
+    }
+}
+
+
+/*
+   FORMS — SHARPER INPUT / SELECT / NUMBER CONTROL BORDERS
+   Improves clarity on light backgrounds across all forms.
+*/
+
+/* Text, number, select, textarea */
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-baseweb="select"] > div,
+[data-baseweb="base-input"] {
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--accent-blue) 34%,
+            var(--border-strong)
+        ) !important;
+
+    background: var(--surface-input) !important;
+
+    color: var(--text-primary) !important;
+
+    box-shadow:
+        0 1px 2px
+        color-mix(
+            in srgb,
+            var(--text-primary) 4%,
+            transparent
+        ) !important;
+
+    transition:
+        border-color 150ms ease,
+        box-shadow 150ms ease,
+        background 150ms ease !important;
+}
+
+
+/*
+   NUMBER INPUT WRAPPER
+   Ensures +/- controls and number field feel like one unit.
+*/
+
+[data-testid="stNumberInput"] > div {
+    border-radius: 10px !important;
+}
+
+[data-testid="stNumberInput"] button {
+    border-color:
+        color-mix(
+            in srgb,
+            var(--accent-blue) 25%,
+            var(--border-medium)
+        ) !important;
+
+    color: var(--text-secondary) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--surface-subtle) 82%,
+            var(--surface-card)
+        ) !important;
+}
+
+
+[data-testid="stNumberInput"] button:hover {
+    color: var(--accent-teal) !important;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 8%,
+            var(--surface-card)
+        ) !important;
+}
+
+
+/*
+   HOVER
+*/
+
+[data-testid="stTextInput"] input:hover,
+[data-testid="stNumberInput"] input:hover,
+[data-testid="stTextArea"] textarea:hover,
+[data-baseweb="select"] > div:hover,
+[data-baseweb="base-input"]:hover {
+    border-color:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 58%,
+            var(--border-strong)
+        ) !important;
+}
+
+
+/*
+   FOCUS / ACTIVE
+*/
+
+[data-testid="stTextInput"] input:focus,
+[data-testid="stNumberInput"] input:focus,
+[data-testid="stTextArea"] textarea:focus,
+[data-baseweb="select"] > div:focus-within,
+[data-baseweb="base-input"]:focus-within {
+    border-color: var(--accent-teal) !important;
+
+    box-shadow:
+        0 0 0 3px
+        color-mix(
+            in srgb,
+            var(--accent-teal) 12%,
+            transparent
+        ),
+        0 2px 6px
+        color-mix(
+            in srgb,
+            var(--text-primary) 5%,
+            transparent
+        ) !important;
+}
+
+
+/*
+   FORM LABELS
+   Slightly stronger hierarchy above each field.
+*/
+
+label[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] p {
+    color: var(--text-secondary) !important;
+
+    font-weight: 740 !important;
+
+    letter-spacing: -0.005em !important;
+}
+
+
+/*
+   LIGHT MODE EXTRA SHARPNESS
+*/
+
+.retention-theme-light
+[data-baseweb="select"] > div,
+.retention-theme-light
+[data-testid="stTextInput"] input,
+.retention-theme-light
+[data-testid="stNumberInput"] input,
+.retention-theme-light
+[data-testid="stTextArea"] textarea {
+    border-color: #9fb7c7 !important;
+
+    box-shadow:
+        0 1px 3px rgba(18, 45, 64, 0.06) !important;
+}
+
+
+/*
+   SYSTEM + LIGHT OS
+*/
+
+@media (prefers-color-scheme: light) {
+
+    .retention-theme-system
+    [data-baseweb="select"] > div,
+
+    .retention-theme-system
+    [data-testid="stTextInput"] input,
+
+    .retention-theme-system
+    [data-testid="stNumberInput"] input,
+
+    .retention-theme-system
+    [data-testid="stTextArea"] textarea {
+        border-color: #9fb7c7 !important;
+
+        box-shadow:
+            0 1px 3px rgba(18, 45, 64, 0.06) !important;
+    }
+}
+
+
+/*
+   DATASET PREVIEW — FINAL PRODUCT POLISH
+*/
+
+.dataset-preview-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    margin:
+        0.2rem
+        0
+        0.72rem;
+}
+
+
+.dataset-preview-header__copy {
+    min-width: 0;
+}
+
+
+.dataset-preview-header__eyebrow {
+    color: var(--accent-teal);
+
+    font-size: 0.58rem;
+    font-weight: 830;
+
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+
+.dataset-preview-header__title {
+    margin-top: 0.18rem;
+
+    color: var(--text-primary);
+
+    font-size: 1.02rem;
+    font-weight: 830;
+
+    letter-spacing: -0.025em;
+}
+
+
+.dataset-preview-header__badge {
+    flex: 0 0 auto;
+
+    padding:
+        0.3rem
+        0.55rem;
+
+    color:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 80%,
+            var(--text-primary)
+        );
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--accent-teal) 30%,
+            var(--border-soft)
+        );
+
+    border-radius: 999px;
+
+    background:
+        color-mix(
+            in srgb,
+            var(--accent-teal) 5%,
+            var(--surface-card)
+        );
+
+    font-size: 0.52rem;
+    font-weight: 770;
+
+    box-shadow:
+        0 4px 12px
+        color-mix(
+            in srgb,
+            var(--text-primary) 3%,
+            transparent
+        );
+}
+
+
+/* Sharper dataframe shell */
+[data-testid="stDataFrame"] {
+    overflow: hidden !important;
+
+    border:
+        1px solid
+        color-mix(
+            in srgb,
+            var(--accent-teal) 18%,
+            var(--border-medium)
+        ) !important;
+
+    border-radius: 14px !important;
+
+    background:
+        var(--surface-card) !important;
+
+    box-shadow:
+        0 10px 26px
+        color-mix(
+            in srgb,
+            var(--text-primary) 6%,
+            transparent
+        ) !important;
+}
+
+
+/* Footer metadata */
+.dataset-preview-meta {
+    display: flex;
+    align-items: center;
+
+    gap: 0.68rem;
+
+    margin-top: 0.62rem;
+
+    padding:
+        0.48rem
+        0.12rem;
+
+    color: var(--text-muted);
+}
+
+
+.dataset-preview-meta__item {
+    display: inline-flex;
+    align-items: baseline;
+
+    gap: 0.3rem;
+}
+
+
+.dataset-preview-meta__label {
+    color: var(--text-faint);
+
+    font-size: 0.56rem;
+    font-weight: 760;
+
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+}
+
+
+.dataset-preview-meta__item strong {
+    color: var(--text-secondary);
+
+    font-size: 0.72rem;
+    font-weight: 830;
+}
+
+
+.dataset-preview-meta__divider {
+    width: 1px;
+    height: 15px;
+
+    background: var(--border-medium);
+}
+
+
+.dataset-preview-meta__spacer {
+    flex: 1;
+}
+
+
+.dataset-preview-meta__hint {
+    color: var(--text-faint);
+
+    font-size: 0.58rem;
+    font-weight: 620;
+
+    white-space: nowrap;
+}
+
+
+/* Mobile */
+@media (max-width: 700px) {
+
+    .dataset-preview-header__badge {
+        display: none;
+    }
+
+    .dataset-preview-meta {
+        flex-wrap: wrap;
+    }
+
+    .dataset-preview-meta__spacer {
+        display: none;
+    }
+
+    .dataset-preview-meta__hint {
+        width: 100%;
+
+        white-space: normal;
+    }
+}
+

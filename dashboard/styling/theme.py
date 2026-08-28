@@ -9,6 +9,7 @@ surface colors to the browser's prefers-color-scheme media query.
 from pathlib import Path
 
 import streamlit as st
+import streamlit.components.v1 as components
 
 CURRENT_DIRECTORY = Path(__file__).resolve().parent
 CSS_FILE = CURRENT_DIRECTORY / "custom.css"
@@ -180,6 +181,147 @@ def render_theme_switcher() -> None:
 
         </section>
         """
+    )
+    
+
+def render_topbar_theme_switcher() -> None:
+    """
+    Mount Light / Dark / System controls directly into Streamlit's
+    native application header.
+
+    This keeps the existing theme engine untouched while avoiding
+    positioning limitations from normal Streamlit content containers.
+    """
+
+    current = get_theme_preference()
+
+    active_theme = current.lower()
+
+    components.html(
+        f"""
+        <script>
+        (() => {{
+            const w = window.parent;
+            const d = w.document;
+
+            const ACTIVE_THEME = "{active_theme}";
+
+            const iconMap = {{
+                light: "sun",
+                dark: "moon",
+                system: "monitor"
+            }};
+
+            const labelMap = {{
+                light: "Light",
+                dark: "Dark",
+                system: "System"
+            }};
+
+            const mount = () => {{
+                const header = d.querySelector(
+                    '[data-testid="stHeader"]'
+                );
+
+                if (!header) {{
+                    return false;
+                }}
+
+                /*
+                 * Remove any previous instance created by a Streamlit rerun.
+                 */
+                const existing = d.getElementById(
+                    "retention-topbar-theme"
+                );
+
+                if (existing) {{
+                    existing.remove();
+                }}
+
+                const switcher = d.createElement("div");
+
+                switcher.id = "retention-topbar-theme";
+                switcher.className = "retention-topbar-theme";
+                switcher.setAttribute(
+                    "aria-label",
+                    "Appearance"
+                );
+
+                ["light", "dark", "system"].forEach((theme) => {{
+                    const option = d.createElement("a");
+
+                    option.className =
+                        "retention-topbar-theme__option" +
+                        (
+                            theme === ACTIVE_THEME
+                                ? " retention-topbar-theme__option--active"
+                                : ""
+                        );
+
+                    option.href = "?appearance=" + theme;
+                    option.target = "_self";
+
+                    option.setAttribute(
+                        "aria-label",
+                        "Use " + labelMap[theme] + " appearance"
+                    );
+
+                    option.setAttribute(
+                        "title",
+                        labelMap[theme]
+                    );
+
+                    option.innerHTML = `
+                        <span
+                            class="
+                                retention-topbar-theme__icon
+                                selected-icon
+                                selected-icon--${{iconMap[theme]}}
+                            "
+                            aria-hidden="true"
+                        ></span>
+
+                        <span
+                            class="retention-topbar-theme__label"
+                        >
+                            ${{labelMap[theme]}}
+                        </span>
+
+                        <span
+                            class="retention-topbar-theme__signal"
+                            aria-hidden="true"
+                        ></span>
+                    `;
+
+                    switcher.appendChild(option);
+                }});
+
+                header.appendChild(switcher);
+
+                return true;
+            }};
+
+
+            /*
+             * Streamlit may create its header slightly after this component.
+             * Try immediately and then retry briefly if necessary.
+             */
+            if (!mount()) {{
+                let attempts = 0;
+
+                const timer = w.setInterval(() => {{
+                    attempts += 1;
+
+                    if (mount() || attempts >= 20) {{
+                        w.clearInterval(timer);
+                    }}
+                }}, 100);
+            }}
+        }})();
+        </script>
+        """,
+        height=0,
+        width=0,
     )
     
 def _theme_tokens(theme: str) -> str:

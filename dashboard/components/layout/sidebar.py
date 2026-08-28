@@ -11,7 +11,7 @@ import streamlit.components.v1 as components
 from dashboard.config.settings import settings
 from dashboard.styling.theme import (
     get_theme_preference,
-    render_theme_switcher,
+    render_topbar_theme_switcher,
 )
 
 
@@ -374,6 +374,112 @@ def _render_sidebar_client_controller() -> None:
     )
 
 
+def _render_topbar_platform_status(
+    status: dict,
+) -> None:
+    """
+    Mount the real platform health state inside the native Streamlit header.
+    """
+
+    platform_ok = (
+        status["api"] == "Connected"
+        and status["model"] == "Loaded"
+    )
+
+    state_class = (
+        "retention-topbar-status--online"
+        if platform_ok
+        else "retention-topbar-status--attention"
+    )
+
+    desktop_label = (
+        "Platform Online"
+        if platform_ok
+        else "Platform Attention"
+    )
+
+    mobile_label = (
+        "Online"
+        if platform_ok
+        else "Attention"
+    )
+
+    components.html(
+        f"""
+        <script>
+        (() => {{
+            const w = window.parent;
+            const d = w.document;
+
+            const mount = () => {{
+                const header = d.querySelector(
+                    '[data-testid="stHeader"]'
+                );
+
+                if (!header) {{
+                    return false;
+                }}
+
+                const existing = d.getElementById(
+                    "retention-topbar-status"
+                );
+
+                if (existing) {{
+                    existing.remove();
+                }}
+
+                const status = d.createElement("div");
+
+                status.id = "retention-topbar-status";
+
+                status.className =
+                    "retention-topbar-status {state_class}";
+
+                status.innerHTML = `
+                    <span
+                        class="retention-topbar-status__dot"
+                        aria-hidden="true"
+                    ></span>
+
+                    <span
+                        class="retention-topbar-status__label
+                               retention-topbar-status__label--desktop"
+                    >
+                        {desktop_label}
+                    </span>
+
+                    <span
+                        class="retention-topbar-status__label
+                               retention-topbar-status__label--mobile"
+                    >
+                        {mobile_label}
+                    </span>
+                `;
+
+                header.appendChild(status);
+
+                return true;
+            }};
+
+            if (!mount()) {{
+                let attempts = 0;
+
+                const timer = w.setInterval(() => {{
+                    attempts += 1;
+
+                    if (mount() || attempts >= 20) {{
+                        w.clearInterval(timer);
+                    }}
+                }}, 100);
+            }}
+        }})();
+        </script>
+        """,
+        height=0,
+        width=0,
+    )
+
+
 def render_sidebar(
     active_page: str | None = None,
 ) -> None:
@@ -382,6 +488,9 @@ def render_sidebar(
     """
 
     status = _get_platform_status()
+    
+    render_topbar_theme_switcher()
+    _render_topbar_platform_status(status)
 
     api_state = (
         "ok"
@@ -467,10 +576,6 @@ def render_sidebar(
         st.html(
             '<div class="selected-sidebar-divider"></div>'
         )
-
-        _render_section("Appearance")
-
-        render_theme_switcher()
 
         _render_section("Platform Status")
 
